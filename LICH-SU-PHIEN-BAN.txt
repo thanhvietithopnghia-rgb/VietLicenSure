@@ -1,15 +1,15 @@
 ﻿# Lịch sử phát triển VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống
 
-Tài liệu tóm tắt các thay đổi cốt lõi của toàn bộ phiên bản được ghi nhận, từ bản đầu tiên đến bản phát hành kỹ thuật hiện tại. Nội dung v5.0 được cập nhật đến ngày 08/11/2026; số phiên bản công khai vẫn giữ nguyên là v5.0.
+Tài liệu tóm tắt các thay đổi cốt lõi của toàn bộ phiên bản được ghi nhận, từ bản đầu tiên đến bản phát hành kỹ thuật hiện tại. Nội dung v5.0 được cập nhật đến ngày 17/11/2026; số phiên bản công khai vẫn giữ nguyên là v5.0.
 
 Cập nhật bảo trì 08/11/2026: chặn đích phục hồi chồng lấn; báo lỗi dịch vụ thay vì thành công giả; kiểm quyền Windows SID tại các đường quản trị Enterprise; cấp cấu hình policy được bảo vệ; lưu nội dung hồ sơ tài sản có hash và xuất bản từ kho; cô lập plugin audit bằng worker có thời hạn cưỡng chế. Chưa bật broker cho người dùng được ủy quyền, chưa nghiệm thu đủ 21 chức năng/triển khai đội máy. Các thao tác quản trị vẫn cần quyền Windows phù hợp. Bằng chứng QA hiện hành phải gắn đúng hash EXE mới.
 
 Trang công khai:
 https://thanhvietithopnghia-rgb.github.io/VietLicenSure/
 
-## v5.0 — cập nhật 05/11/2026 (phát hành lần đầu 08/09/2026)
+## v5.0 — cập nhật 17/11/2026 (phát hành lần đầu 08/09/2026)
 
-- Bản bảo trì v5.0 đã phát hành ngày 05/11/2026 gồm tiền kiểm khôi phục toàn kế hoạch có xác thực, kiểm soát tác vụ/dịch vụ, nguồn bằng chứng thận trọng, giới hạn duyệt/plugin, lịch sử tài sản và bảo vệ ghi đồng thời, xuất báo cáo ngữ nghĩa, ResultCenter gắn với cài đặt và giải thích chỉ đọc Việt–Anh. ALL21 vẫn PARTIAL: ground truth giấy phép/subscription, chứng từ bền vững, RBAC cá nhân, quy mô LAN thực tế, UI E2E đầy đủ và DPI/đa màn hình rộng chưa được nghiệm thu. Independent review vẫn NotReviewed; không suy ra public trust hay zero Critical/High.
+- Bản bảo trì v5.0 đã phát hành ngày 17/11/2026 gồm tiền kiểm khôi phục toàn kế hoạch có xác thực, kiểm soát tác vụ/dịch vụ, nguồn bằng chứng thận trọng, giới hạn duyệt/plugin, lịch sử tài sản và bảo vệ ghi đồng thời, xuất báo cáo ngữ nghĩa, ResultCenter gắn với cài đặt và giải thích chỉ đọc Việt–Anh. ALL21 vẫn PARTIAL: ground truth giấy phép/subscription, chứng từ bền vững, RBAC cá nhân, quy mô LAN thực tế, UI E2E đầy đủ và DPI/đa màn hình rộng chưa được nghiệm thu. Independent review vẫn NotReviewed; không suy ra public trust hay zero Critical/High.
 - Bản bảo trì UI/Trợ lý bổ sung reflow thẻ, ngữ cảnh vai trò/màn hình/Build ID, tải tri thức và giấy phép nền có hủy, phục hồi cửa sổ và vùng nút Enterprise cố định. Trạng thái phát hành theo manifest/chữ ký của đúng EXE và QA artifact-bound, không theo ngày tri thức; DPI/đa màn hình vật lý rộng vẫn NotEstablished.
 
 Củng cố QA/chẩn đoán: tách nhãn integrity luôn nhìn thấy, phân biệt Readable/IntegrityVerified, lưu mã lỗi đọc dữ liệu đối soát; SSOT giới hạn mọi gate theo artifact/evidence thực tế.

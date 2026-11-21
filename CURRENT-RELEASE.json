@@ -6,14 +6,16 @@
   "ReleaseVersion": "5.0",
   "ReleaseTag": "v5.0",
   "PublicChannel": "Official Self-Signed",
-  "TechnicalTrustMode": "OfficialSelfSigned",
+  "TechnicalTrustMode": "ManagedSigned",
   "ReleaseBuildDate": "2026-10-25",
-  "PublicUpdateDate": "2026-11-17",
-  "BuildId": "5.0-production-20261117-r1",
+  "PublicUpdateDate": "2026-11-21",
+  "ArtifactBuildDate": "2026-11-21",
+  "BuildId": "5.0-production-20261121-r1",
+  "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
   "Artifact": {
     "FileName": "VietLicenSure-v5.0.exe",
-    "Sha256": "0EBD9CC9375679843A01F1A40FD8A2523C49656F22CAEFA04A80097D7AE2DBF5",
-    "SizeBytes": 999104,
+    "Sha256": "4BE9E7B2320E27ECF2370E4BE6B8311636E9675A9C049EC391412B17C924F18B",
+    "SizeBytes": 995520,
     "AuthenticodeStatus": "OfficialSelfSigned",
     "HostAuthenticodeObservation": "UnknownError",
     "AuthenticodeSigner": "CN=Thanh Viet - VietLicenSure Code Signing",
@@ -24,8 +26,8 @@
     "TimestampThumbprintSha1": "51D9ABDA034973D84F4266ACA48248E6B369C439"
   },
   "Source": {
-    "SourceCommit": "339e72e0fce24d3b9778e9714ca8341a49baf9c1",
-    "BundleCommit": "5478837a4c3823b83b037bd4bf7bdc28a4b2cd6b"
+    "SourceCommit": "329a31030312582b4c8632cc30cab08e82ce0523",
+    "BundleCommit": "7937426b74538f9f28226adfd2fbbb02b293d19d"
   },
   "ContentCmsSigner": {
     "SignerType": "ContentCMS",
@@ -33,41 +35,33 @@
     "CertificateSha256": "A42B00D863D4770B47F21FFF756545249D58DD59691AD9E05C02048C104F9FC9"
   },
   "QualityAssurance": {
-    "ExactHashStatus": "Passed",
+    "ExactHashStatus": "ScopedPassed",
     "ArtifactHashBound": true,
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "EC33A377835714C1D95CD00CD437347C3619FAB7AC021F956ABB0FE1ACFB2612",
-    "Platform": "Windows 11 24H2",
-    "AccountType": "AdminLimited / Medium disposable lab",
-    "Culture": "vi-VN",
+    "EvidenceSha256": "8CA9F90328FE529607AE958C0C999B42D05028205807B1E01442167CABD91E21",
+    "Platform": "Windows11 24H2",
+    "AccountType": "AdminElevated / High",
+    "Culture": [
+      "vi-VN",
+      "en-US"
+    ],
     "NetworkMode": "Offline",
-    "DpiPercent": 150,
-    "Scope": "Signed candidate only: one offline W11 24H2 vi-VN AdminLimited dashboard at150%/1920x1200; keyboard/UIA/MSAA; not all21 or nonadmin broker",
-    "All21Acceptance": "Partial",
-    "ReleaseEvidenceAsset": "QA-EVIDENCE.json"
+    "DpiPercent": 100,
+    "Scope": "Scoped exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: Assistant, Result Center integrity dialogs, report Stop and normal PDF/HTML/JSON/XML; 31-page PDF overview and selected original pages; r63 clean dashboard at96DPI/1424x840. Not all OS/DPI/theme/functionality/LAN/remediation/entitlement acceptance.",
+    "All21Acceptance": "Partial"
   },
   "IndependentSecurityReview": {
     "Status": "NotReviewed",
     "CriticalHighClaimAllowed": false
   },
-  "EnterpriseTransportSecurity": {
-    "Transport": "HTTPS with mutual TLS, exact server certificate pinning and enrolled client certificate pinning",
-    "EquivalentToTlsOrMtls": true,
-    "PublicInternetAllowed": false,
-    "AllowedNetworkScope": "PrivateManagedLanOrLoopbackOnly",
-    "RequiresExplicitLanEnablement": true,
-    "ProductionTransportAssurance": "NotRevalidatedForCurrentArtifact",
-    "MigrationTarget": "Source implementation retained; current maintenance QA offline, not LAN/mTLS deployment acceptance",
-    "CoverageBoundary": "Loopback/private managed LAN only; not a public-Internet or independent security review claim."
-  },
-  "PublicReleaseUrl": "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0",
   "Packaging": {
-    "Revision": "20261117-closeicon-r21",
+    "Revision": "20261121-stabilization-r65",
+    "BuiltExecutableUnchangedByPackaging": true,
+    "PrivateEvidenceNotPublicAssets": true,
     "ContextFile": "PACKAGING-CONTEXT.json",
-    "SignatureFile": "PACKAGING-CONTEXT.json.p7s",
-    "BuiltExecutableUnchangedByPackaging": true
+    "SignatureFile": "PACKAGING-CONTEXT.json.p7s"
   },
-  "ArtifactBuildDate": "2026-11-17",
+  "PublicationState": "VerificationRecordedSeparately",
   "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed.",
-  "ArtifactRelativePath": "VietLicenSure-v5.0.exe"
+  "PreviousPublicUpdateDate": "2026-11-17"
 }

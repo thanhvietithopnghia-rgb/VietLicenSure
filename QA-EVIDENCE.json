@@ -1,26 +1,14 @@
 {
-  "schemaVersion": "1.4",
   "result": "PASS",
-  "artifactSha256": "0EBD9CC9375679843A01F1A40FD8A2523C49656F22CAEFA04A80097D7AE2DBF5",
-  "buildId": "5.0-production-20261117-r1",
-  "sourceSnapshot": "339e72e0fce24d3b9778e9714ca8341a49baf9c1",
-  "bundleCommit": "5478837a4c3823b83b037bd4bf7bdc28a4b2cd6b",
-  "channel": "Official Self-Signed",
+  "artifactSha256": "4BE9E7B2320E27ECF2370E4BE6B8311636E9675A9C049EC391412B17C924F18B",
+  "sourceSnapshot": "329a31030312582b4c8632cc30cab08e82ce0523",
+  "bundleCommit": "7937426b74538f9f28226adfd2fbbb02b293d19d",
+  "buildId": "5.0-production-20261121-r1",
   "independentReview": "NotReviewed",
-  "all21Acceptance": "Partial",
-  "coverageBoundary": "Signed candidate only: one offline W11 24H2 vi-VN AdminLimited dashboard at150%/1920x1200; keyboard/UIA/MSAA; not all21 or nonadmin broker",
-  "visualReview": {
-    "result": "PASS",
-    "scope": "Parent opened original splash, warning and dashboard: complete title/text/OK, unclipped Close icon/caption/footer at DPI144"
-  },
-  "guestTrust": "Temporary pinned self-issued signer, removed by checkpoint restore; not public trust",
-  "notEstablishedForThisHash": [
-    "VI/EN Assistant modal cycles",
-    "ResultCenter integrity fixture matrix",
-    "GUI report normal/Stop/PDF generation",
-    "Windows10/other builds/high contrast",
-    "production fleet/LAN, nonadmin broker, entitlement ground truth, independent review"
-  ],
-  "priorArtifactEvidence": "Historical only; never copied as current acceptance",
-  "evidenceSummary": "Maintainer scoped exact-hash QA passed; raw lab records and source remain private."
+  "coverageBoundary": "Scoped exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: Assistant, Result Center integrity dialogs, report Stop and normal PDF/HTML/JSON/XML; 31-page PDF overview and selected original pages; r63 clean dashboard at96DPI/1424x840. Not all OS/DPI/theme/functionality/LAN/remediation/entitlement acceptance.",
+  "All21Acceptance": "Partial",
+  "AtomicRestore": false,
+  "visualReview": "Maintainer inspection under actual recorded scope; no independent security attestation",
+  "FullVerifier": "Fresh full verifier on accepted compiled inputs: native0,0errors,3warnings. Metadata-only packaging retains original verifier scope.",
+  "evidenceSummary": "Maintainer scoped exact-hash VI/EN QA; private evidence retained separately; independent security review NotReviewed."
 }

@@ -1,13 +1,15 @@
 # VietLicenSure v5.0 — Official Self-Signed
 
-Maintenance update: 2026-11-17. Build: 5.0-production-20261117-r1.
-EXE SHA-256: 0EBD9CC9375679843A01F1A40FD8A2523C49656F22CAEFA04A80097D7AE2DBF5; size: 999104 bytes.
-Source snapshot: 339e72e0fce24d3b9778e9714ca8341a49baf9c1; signed bundle: 5478837a4c3823b83b037bd4bf7bdc28a4b2cd6b.
+Maintenance update: 2026-11-21. Build: 5.0-production-20261121-r1.
+EXE SHA-256: 4BE9E7B2320E27ECF2370E4BE6B8311636E9675A9C049EC391412B17C924F18B; size: 995520 bytes.
+Tested source snapshot: 329a31030312582b4c8632cc30cab08e82ce0523; signed bundle: 7937426b74538f9f28226adfd2fbbb02b293d19d.
 
-Fixed the dashboard Close/Stop footer text-and-icon sizing at high DPI and narrow widths. The executable is unchanged from the verified signed build; this package adds signed post-QA documentation only.
+Stabilization update: report export/cancellation and recovery/enterprise workflow hardening, lossless icon size optimization, synchronized history-date checks. The signed executable and all runtime members are unchanged from the accepted build; this package adds signed post-QA metadata only.
 
-Current exact-hash runtime QA: offline Windows11 24H2, vi-VN, AdminLimited/Medium, dashboard/startup/environment warning/keyboard at150% DPI, actual image review and clean checkpoint restore. No current-hash Assistant/PDF/ResultCenter/EN/Windows10/fleet/LAN/nonadmin-broker or entitlement ground-truth acceptance is claimed. Prior-build QA remains historical, not acceptance of these bytes. ALL21 Partial; independent review NotReviewed; no zero Critical/High finding claim.
+Current exact-hash QA: offline Windows11 24H2 AdminElevated/High, itam, VI and EN; Assistant, Result Center integrity dialogs, Stop and normal PDF/HTML/JSON/XML exports. PDF review covers a 31-page overview and selected original pages, not an exhaustive review of every page. Clean original dashboard captures reviewed at100%/96DPI,1424x840. Fresh cleanup receipts: VM Off, offline, valid VHD, temporary trust/users/tasks/files removed, video restored1920x1200. Earlier failed lanes are retained privately; passing split-lane evidence does not erase them.
 
-The signer is self-issued; not public-CA/EV/Store. SmartScreen may warn. Host Authenticode UnknownError is retained; guest Valid required temporary pinned lab trust which was removed. Do not disable Defender/SmartScreen or install a host root merely to suppress warnings.
+Coverage is scoped, not all functions/OS/DPI/themes/production LAN/remediation/entitlement-ground-truth acceptance. ALL21 Partial; AtomicRestore=false; independent security review NotReviewed; no zero Critical/High claim.
 
-Run VERIFY-PACKAGING.ps1, then VERIFY-DISTRIBUTION.ps1. PACKAGING-CONTEXT binds the unchanged runtime and current post-QA docs; source remains private, with only the previously approved partial-source subset public. The original immutable source/build documents are historical context, not broader current QA authority.
+Official Self-Signed / ManagedSigned: self-issued pinned signer, not public-CA/EV/Store. SmartScreen may warn. Host trust UnknownError is retained; guest Valid used temporary pinned lab trust removed by restore. Do not install host roots or disable protections to suppress warnings.
+
+Run VERIFY-PACKAGING.ps1 (includes VERIFY-DISTRIBUTION.ps1). Full source and raw lab evidence remain private; only the approved 12-file proprietary partial-source disclosure is public (OpenSource=false). Original immutable embedded/source documents retain historical context; root CURRENT-RELEASE/QA-EVIDENCE and signed PACKAGING-CONTEXT bind current metadata. Publication/delivery is verified separately.
