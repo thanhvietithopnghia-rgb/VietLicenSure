@@ -8,7 +8,7 @@
   "PublicChannel": "Official Self-Signed",
   "TechnicalTrustMode": "ManagedSigned",
   "ReleaseBuildDate": "2026-10-25",
-  "PublicUpdateDate": "2026-11-28",
+  "PublicUpdateDate": "2026-11-29",
   "ArtifactBuildDate": "2026-11-28",
   "BuildId": "5.0-production-20261123-r1",
   "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
@@ -38,7 +38,7 @@
     "ExactHashStatus": "ScopedPassed",
     "ArtifactHashBound": true,
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "FE35E6775002B0556B912D402D24D95325A4D25D058B8166066F8877EF94D1C1",
+    "EvidenceSha256": "12107F0C8C0EEDBDFD5D142F0FE9676DF4FD8C50E0EB6B7052A3DFAB3FADB517",
     "Platform": "Windows11 24H2",
     "AccountType": "AdminElevated / High",
     "Culture": [
@@ -55,7 +55,7 @@
     "CriticalHighClaimAllowed": false
   },
   "Packaging": {
-    "Revision": "20261128-report-shape-r93",
+    "Revision": "20261129-update-notes-r97",
     "BuiltExecutableUnchangedByPackaging": true,
     "PrivateEvidenceNotPublicAssets": true,
     "ContextFile": "PACKAGING-CONTEXT.json",
@@ -63,5 +63,5 @@
   },
   "PublicationState": "VerificationRecordedSeparately",
   "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed.",
-  "PreviousPublicUpdateDate": "2026-11-21"
+  "PreviousPublicUpdateDate": "2026-11-28"
 }

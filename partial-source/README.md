@@ -15,3 +15,7 @@ ALL21 Partial; AtomicRestore=false; independent security review NotReviewed; no 
 Official Self-Signed / ManagedSigned: self-issued pinned signer, not public-CA/EV/Store. SmartScreen may warn. Host Authenticode UnknownError retained; managed guest Valid used temporary lab trust, removed by checkpoint restore. Do not install host roots or disable protections to suppress warnings.
 
 Run VERIFY-PACKAGING.ps1 (includes VERIFY-DISTRIBUTION.ps1). Only the approved 12-file proprietary partial-source disclosure is public (OpenSource=false). Full source/raw lab evidence remain private. Immutable embedded/source documents retain historical context; root CURRENT-RELEASE/QA-EVIDENCE and signed PACKAGING-CONTEXT bind current metadata. Archive/SourceSnapshot contains the immutable signed bundle including a historical predecessor executable; it is not current runtime authority. Publication/delivery is verified separately.
+
+## Signed update-note metadata correction — 2026-11-29
+
+All 22 original change entries per language are regrouped into 20 entries without removing any text, to satisfy the unchanged production updater limit (20 entries,400 characters each). Only Changes is altered in the signed update manifest; artifact/version/channel/URLs/pins/policy/date and the EXE/embedded inputs remain unchanged. This is post-QA human-readable Online metadata, not a rebuilt executable. Original compiled/as-built metadata and prior failures remain immutable. New metadata is independently CMS/contract/field-diff verified; original runtime QA retains its exact scope.

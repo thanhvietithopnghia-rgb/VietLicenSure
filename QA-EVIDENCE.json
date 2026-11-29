@@ -13,5 +13,11 @@
   "MachineReceipts": {
     "Bilingual": "79065FA00F1D3B3CDD690A6F72FAC5330ED4FBEE0C38120EAAF8DD126D9F5FE6",
     "FileEntry": "52E46E762ECC310ED36926258C99ED0A6E940C35B97F6F0278142FEA5D15DF67"
+  },
+  "MetadataCorrection": {
+    "Scope": "Changes regrouping only; original executable/runtime QA unchanged",
+    "Date": "2026-11-29",
+    "OriginalFailure": "r96 actual production updatecheck22 entries rejected20limit",
+    "Verification": "New CMS/field diff/real parser and Online evidence recorded separately"
   }
 }

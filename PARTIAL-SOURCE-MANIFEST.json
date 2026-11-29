@@ -1,6 +1,6 @@
 {
   "SchemaVersion": "1.0",
-  "PublicationDate": "2026-11-28",
+  "PublicationDate": "2026-11-29",
   "DisclosureClass": "ProprietarySourceAvailable",
   "OpenSource": false,
   "License": "PARTIAL-SOURCE-LICENSE.txt",
@@ -14,8 +14,8 @@
   "Files": [
     {
       "Path": "partial-source/README.md",
-      "Size": 2696,
-      "Sha256": "089FFB9B3C1E1E22C16DC436F905D7762A19D9189F1E896919D184704C2150D5",
+      "Size": 3348,
+      "Sha256": "EA43AC85E6093C2C6758DBE8ECA538765FF75082544E5B87C00D6E41232D316A",
       "Category": "DisclosureDocumentation"
     },
     {
@@ -85,5 +85,5 @@
       "Category": "DocumentationVerifier"
     }
   ],
-  "PublicMetadataBaseCommit": "208962ffb8869dab1ff5cf7c4aa18710f43f939a"
+  "PublicMetadataBaseCommit": "685e394ae2045e18b94459a9c33c8ef61135e9d9"
 }
