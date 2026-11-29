@@ -1,0 +1,30 @@
+param([string]$Root=(Split-Path -Parent (Split-Path -Parent $PSScriptRoot)))
+$ErrorActionPreference='Stop';Set-StrictMode -Version 2
+Add-Type -AssemblyName System.Security
+function Check-Cms([string]$Path){
+ $cms=[Security.Cryptography.Pkcs.SignedCms]::new([Security.Cryptography.Pkcs.ContentInfo]::new([IO.File]::ReadAllBytes($Path)),$true)
+ $cms.Decode([IO.File]::ReadAllBytes($Path+'.p7s'))
+ if($cms.SignerInfos.Count-ne1-or$cms.SignerInfos[0].DigestAlgorithm.Value-cne'2.16.840.1.101.3.4.2.1'){throw 'Wrong CMS count/digest'}
+ $sha=[Security.Cryptography.SHA256]::Create()
+ try{$pin=([BitConverter]::ToString($sha.ComputeHash($cms.SignerInfos[0].Certificate.RawData))).Replace('-','')}finally{$sha.Dispose()}
+ if($pin-cne'A42B00D863D4770B47F21FFF756545249D58DD59691AD9E05C02048C104F9FC9'){throw 'Wrong pinned signer'}
+ $cms.CheckSignature($true)
+}
+Check-Cms (Join-Path $Root 'PACKAGING-CONTEXT.json')
+$context=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $Root 'PACKAGING-CONTEXT.json')|ConvertFrom-Json
+$pairs=@('software-license-catalog-v1.0.json','tool-assistant-knowledge-v1.1.json','update-manifest-v1.json')
+foreach($name in $pairs){
+ foreach($member in @($name,($name+'.p7s'))){
+  $rows=@($context.StableDistributionFiles|Where-Object Path -CEQ $member)
+  $path=Join-Path $Root $member
+  if($rows.Count-ne1-or(Get-Item -LiteralPath $path).Length-ne$rows[0].Size-or(Get-FileHash -LiteralPath $path).Hash-cne$rows[0].Sha256){throw ('Payload/signature differs from signed package: '+$member)}
+ }
+ Check-Cms (Join-Path $Root $name)
+ $doc=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $Root $name)|ConvertFrom-Json
+ switch($name){
+  'software-license-catalog-v1.0.json'{if($doc.SchemaVersion-cne'1.0'-or$doc.Products.Count-lt1){throw 'Invalid catalog JSON contract'}}
+  'tool-assistant-knowledge-v1.1.json'{if($doc.SchemaVersion-cne'1.1'-or$doc.Entries.Count-lt1){throw 'Invalid knowledge JSON contract'}}
+  'update-manifest-v1.json'{if($doc.SchemaVersion-cne'1.0'-or$doc.DownloadSha256-cne$context.ArtifactSha256-or$doc.DownloadSize-ne$context.ArtifactBytes){throw 'Wrong update artifact contract'}}
+ }
+}
+'RUNTIME PAIRS: PASS (3 JSON contracts, 6 exact signed-package members, pinned detached CMS; production freshness/update paths verified separately)'

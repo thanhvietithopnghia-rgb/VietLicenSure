@@ -335,6 +335,35 @@ try {
             }
         }
     }
+    # Exercise actual production transforms, not a mocked shape normalizer.
+    foreach ($name in @('ConvertTo-ReportLocalizedExportObject','Get-ReportLiteralTranslationMap','Get-ReportPresentationTextForCulture','Get-ReportPresentationText')) {
+        $definition = $inventoryAst.Find({param($node) $node -is [Management.Automation.Language.FunctionDefinitionAst] -and $node.Name -eq $name}, $true)
+        if (-not $definition) { throw ('Missing production function '+$name) }
+        Invoke-Expression ($definition.Extent.Text -replace ('^function\s+'+[regex]::Escape($name)),('function script:'+$name))
+    }
+    $script:reportPresentationCache = @{}; $script:reportLiteralTranslationMaps = @{}
+    foreach ($Culture in @('vi-VN','en-US')) {
+        foreach ($script:RedactSensitive in @($true,$false)) {
+            $collectionFixture = [pscustomobject]@{Empty=[object[]]@();Single=[object[]]@('item');Pair=[object[]]@('one','two');Mixed=[object[]]@(7,$true,$null);Nested=[object[]]@(,[object[]]@())}
+            $prepared = ConvertTo-ReportRedactedObject (ConvertTo-ReportLocalizedExportObject $collectionFixture)
+            $json = ConvertTo-Json -InputObject $prepared -Depth 12 -Compress
+            $parsed = ConvertFrom-Json -InputObject $json
+            foreach ($field in @('Empty','Single','Pair','Mixed','Nested')) {
+                if ($prepared.$field -isnot [array] -or $parsed.$field -isnot [array]) { throw ('Collection type collapsed: '+$field) }
+            }
+            if ($parsed.Empty.Count -ne 0 -or $parsed.Single.Count -ne 1 -or $parsed.Single[0] -cne 'item' -or $parsed.Pair.Count -ne 2 -or
+                $parsed.Mixed.Count -ne 3 -or $parsed.Mixed[0] -ne 7 -or $parsed.Mixed[1] -isnot [bool] -or -not $parsed.Mixed[1] -or $null -ne $parsed.Mixed[2] -or
+                $parsed.Nested.Count -ne 1 -or $parsed.Nested[0] -isnot [array] -or $parsed.Nested[0].Count -ne 0) { throw 'Collection contents/cardinality changed' }
+            $stringBuilder = New-Object Text.StringBuilder
+            $writer = [Xml.XmlWriter]::Create($stringBuilder)
+            try { $writer.WriteStartElement('Fixture'); foreach ($field in @('Empty','Single','Pair','Mixed','Nested')) { Write-ToolXmlNode -Writer $writer -Name $field -Value $prepared.$field }; $writer.WriteEndElement(); $writer.Flush() } finally { $writer.Dispose() }
+            [xml]$xml = $stringBuilder.ToString()
+            foreach ($field in @('Empty','Single','Pair','Mixed','Nested')) { if ($xml.Fixture.$field.type -cne 'array') { throw ('XML collection type collapsed: '+$field) } }
+            if (@($xml.Fixture.Empty.SelectNodes('Item')).Count -ne 0 -or @($xml.Fixture.Single.SelectNodes('Item')).Count -ne 1 -or
+                $xml.Fixture.Mixed.Item[0].type -cne 'number' -or $xml.Fixture.Mixed.Item[1].type -cne 'boolean' -or $xml.Fixture.Mixed.Item[2].type -cne 'null' -or
+                $xml.Fixture.Nested.Item.type -cne 'array') { throw 'XML collection contents/cardinality changed' }
+        }
+    }
     $script:RedactSensitive = $true
     $redactionFixture = ConvertTo-ReportRedactedObject ([pscustomobject][ordered]@{
         Software='FormatFactory 5.13.0.0'

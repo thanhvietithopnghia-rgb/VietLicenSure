@@ -1,4 +1,6 @@
-﻿# Bắt đầu nhanh với VietLicenSure v5.0
+> Published metadata baseline: 21/11/2026. Source build preparation on 23/11/2026 has no new artifact acceptance.
+
+# Bắt đầu nhanh với VietLicenSure v5.0
 
 **Tên đầy đủ:** VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống
 **Phiên bản:** `v5.0`

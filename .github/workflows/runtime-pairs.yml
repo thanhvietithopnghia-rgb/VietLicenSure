@@ -1,0 +1,15 @@
+name: Signed runtime payload pairs
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify catalog, knowledge and update pairs
+        shell: powershell
+        run: ./.github/scripts/Verify-RuntimePairs.ps1

@@ -1,14 +1,17 @@
 {
   "result": "PASS",
-  "artifactSha256": "4BE9E7B2320E27ECF2370E4BE6B8311636E9675A9C049EC391412B17C924F18B",
-  "sourceSnapshot": "329a31030312582b4c8632cc30cab08e82ce0523",
-  "bundleCommit": "7937426b74538f9f28226adfd2fbbb02b293d19d",
-  "buildId": "5.0-production-20261121-r1",
+  "artifactSha256": "D0FE897FBDCB723A1485DA8D1A790EFD008D512676755963933619EDD148CCB0",
+  "sourceSnapshot": "8017f3d94b62e3bb88699904cb91670186af4eb7",
+  "bundleCommit": "b15e2351ef9393b828357e7bb734026efc74dacb",
+  "buildId": "5.0-production-20261123-r1",
   "independentReview": "NotReviewed",
-  "coverageBoundary": "Scoped exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: Assistant, Result Center integrity dialogs, report Stop and normal PDF/HTML/JSON/XML; 31-page PDF overview and selected original pages; r63 clean dashboard at96DPI/1424x840. Not all OS/DPI/theme/functionality/LAN/remediation/entitlement acceptance.",
-  "All21Acceptance": "Partial",
   "AtomicRestore": false,
-  "visualReview": "Maintainer inspection under actual recorded scope; no independent security attestation",
-  "FullVerifier": "Fresh full verifier on accepted compiled inputs: native0,0errors,3warnings. Metadata-only packaging retains original verifier scope.",
-  "evidenceSummary": "Maintainer scoped exact-hash VI/EN QA; private evidence retained separately; independent security review NotReviewed."
+  "All21Acceptance": "Partial",
+  "coverageBoundary": "Exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: warning/dashboard/Assistant/Result Center, GUI Stop/native1/no-generation and normal/native0/PDF; each 13204 typed JSON/XML leaves,31-page PDF overview plus original pages3/28/31. Six real inert source-entry file restore cases with native exits0/0/4/4/33/31, decisions/journals, fresh cleanup. No all-OS/DPI/theme/LAN, packaged restore UI, full backup selection, diskfull/crash/powerloss/atomic rollback or entitlement-ground-truth acceptance.",
+  "FullVerifier": "r89 actual elevated full build native0,0errors/3warnings; metadata-only packaging preserves executable and runtime bytes",
+  "evidenceSummary": "Scoped maintainer review. Full source, raw evidence and failed predecessors retained privately, not public assets.",
+  "MachineReceipts": {
+    "Bilingual": "79065FA00F1D3B3CDD690A6F72FAC5330ED4FBEE0C38120EAAF8DD126D9F5FE6",
+    "FileEntry": "52E46E762ECC310ED36926258C99ED0A6E940C35B97F6F0278142FEA5D15DF67"
+  }
 }

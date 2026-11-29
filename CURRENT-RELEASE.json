@@ -8,14 +8,14 @@
   "PublicChannel": "Official Self-Signed",
   "TechnicalTrustMode": "ManagedSigned",
   "ReleaseBuildDate": "2026-10-25",
-  "PublicUpdateDate": "2026-11-21",
-  "ArtifactBuildDate": "2026-11-21",
-  "BuildId": "5.0-production-20261121-r1",
+  "PublicUpdateDate": "2026-11-28",
+  "ArtifactBuildDate": "2026-11-28",
+  "BuildId": "5.0-production-20261123-r1",
   "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
   "Artifact": {
     "FileName": "VietLicenSure-v5.0.exe",
-    "Sha256": "4BE9E7B2320E27ECF2370E4BE6B8311636E9675A9C049EC391412B17C924F18B",
-    "SizeBytes": 995520,
+    "Sha256": "D0FE897FBDCB723A1485DA8D1A790EFD008D512676755963933619EDD148CCB0",
+    "SizeBytes": 997568,
     "AuthenticodeStatus": "OfficialSelfSigned",
     "HostAuthenticodeObservation": "UnknownError",
     "AuthenticodeSigner": "CN=Thanh Viet - VietLicenSure Code Signing",
@@ -26,8 +26,8 @@
     "TimestampThumbprintSha1": "51D9ABDA034973D84F4266ACA48248E6B369C439"
   },
   "Source": {
-    "SourceCommit": "329a31030312582b4c8632cc30cab08e82ce0523",
-    "BundleCommit": "7937426b74538f9f28226adfd2fbbb02b293d19d"
+    "SourceCommit": "8017f3d94b62e3bb88699904cb91670186af4eb7",
+    "BundleCommit": "b15e2351ef9393b828357e7bb734026efc74dacb"
   },
   "ContentCmsSigner": {
     "SignerType": "ContentCMS",
@@ -38,7 +38,7 @@
     "ExactHashStatus": "ScopedPassed",
     "ArtifactHashBound": true,
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "8CA9F90328FE529607AE958C0C999B42D05028205807B1E01442167CABD91E21",
+    "EvidenceSha256": "FE35E6775002B0556B912D402D24D95325A4D25D058B8166066F8877EF94D1C1",
     "Platform": "Windows11 24H2",
     "AccountType": "AdminElevated / High",
     "Culture": [
@@ -47,7 +47,7 @@
     ],
     "NetworkMode": "Offline",
     "DpiPercent": 100,
-    "Scope": "Scoped exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: Assistant, Result Center integrity dialogs, report Stop and normal PDF/HTML/JSON/XML; 31-page PDF overview and selected original pages; r63 clean dashboard at96DPI/1424x840. Not all OS/DPI/theme/functionality/LAN/remediation/entitlement acceptance.",
+    "Scope": "Exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: warning/dashboard/Assistant/Result Center, GUI Stop/native1/no-generation and normal/native0/PDF; each 13204 typed JSON/XML leaves,31-page PDF overview plus original pages3/28/31. Six real inert source-entry file restore cases with native exits0/0/4/4/33/31, decisions/journals, fresh cleanup. No all-OS/DPI/theme/LAN, packaged restore UI, full backup selection, diskfull/crash/powerloss/atomic rollback or entitlement-ground-truth acceptance.",
     "All21Acceptance": "Partial"
   },
   "IndependentSecurityReview": {
@@ -55,7 +55,7 @@
     "CriticalHighClaimAllowed": false
   },
   "Packaging": {
-    "Revision": "20261121-stabilization-r65",
+    "Revision": "20261128-report-shape-r93",
     "BuiltExecutableUnchangedByPackaging": true,
     "PrivateEvidenceNotPublicAssets": true,
     "ContextFile": "PACKAGING-CONTEXT.json",
@@ -63,5 +63,5 @@
   },
   "PublicationState": "VerificationRecordedSeparately",
   "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed.",
-  "PreviousPublicUpdateDate": "2026-11-17"
+  "PreviousPublicUpdateDate": "2026-11-21"
 }

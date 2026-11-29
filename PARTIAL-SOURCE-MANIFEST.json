@@ -1,21 +1,21 @@
 {
   "SchemaVersion": "1.0",
-  "PublicationDate": "2026-11-21",
+  "PublicationDate": "2026-11-28",
   "DisclosureClass": "ProprietarySourceAvailable",
   "OpenSource": false,
   "License": "PARTIAL-SOURCE-LICENSE.txt",
   "ProductVersion": "v5.0",
-  "ArtifactSha256": "4BE9E7B2320E27ECF2370E4BE6B8311636E9675A9C049EC391412B17C924F18B",
-  "TestedSourceSnapshot": "329a31030312582b4c8632cc30cab08e82ce0523",
-  "ProvenanceBundle": "7937426b74538f9f28226adfd2fbbb02b293d19d",
+  "ArtifactSha256": "D0FE897FBDCB723A1485DA8D1A790EFD008D512676755963933619EDD148CCB0",
+  "TestedSourceSnapshot": "8017f3d94b62e3bb88699904cb91670186af4eb7",
+  "ProvenanceBundle": "b15e2351ef9393b828357e7bb734026efc74dacb",
   "IndependentReviewStatus": "NotReviewed",
   "ExternalValidity": "NotEstablished",
   "FileCount": 12,
   "Files": [
     {
       "Path": "partial-source/README.md",
-      "Size": 2116,
-      "Sha256": "0A9D710FB6D3AD4BF6475A3BCE0B71358791C50CDD2608CFDDB1CE4FD406DD1C",
+      "Size": 2696,
+      "Sha256": "089FFB9B3C1E1E22C16DC436F905D7762A19D9189F1E896919D184704C2150D5",
       "Category": "DisclosureDocumentation"
     },
     {
@@ -56,8 +56,8 @@
     },
     {
       "Path": "partial-source/verifiers/SYNC-RELEASE-PAGES.ps1",
-      "Size": 3505,
-      "Sha256": "DD55197E1FEC2BC2C622DD4B52499F72C209BB1E2EC3D7C6F870C1B472A4FD94",
+      "Size": 3555,
+      "Sha256": "E532D6123FD2D387A16C1A8888396B5A054B412E6FF3A97C24CADC5A424B2007",
       "Category": "DocumentationVerifier"
     },
     {
@@ -80,10 +80,10 @@
     },
     {
       "Path": "partial-source/verifiers/VERIFY-REPORT-SCHEMA.ps1",
-      "Size": 51556,
-      "Sha256": "5A378C2DF551994DE76825AF21C16CA135EA638F8F48A43BED552D3F1A09AC61",
+      "Size": 54590,
+      "Sha256": "4D4C77DF867489FBAB917846D545C7C39BC1C56CC8361D5DC2745446F774AFD3",
       "Category": "DocumentationVerifier"
     }
   ],
-  "PublicMetadataBaseCommit": "b8d8d3d0e4e73409710d53e0f4c884337ac46c64"
+  "PublicMetadataBaseCommit": "208962ffb8869dab1ff5cf7c4aa18710f43f939a"
 }

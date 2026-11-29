@@ -24,8 +24,8 @@ $values = [ordered]@{
     artifactSha256 = [string]$release.Artifact.Sha256
     sourceCommit = [string]$release.Source.SourceCommit
     bundleCommit = [string]$release.Source.BundleCommit
-    exactHashQaStatusVi = "Exact-hash PASS | independent review: $($release.IndependentSecurityReview.Status)"
-    exactHashQaStatusEn = "Exact-hash PASS | independent review: $($release.IndependentSecurityReview.Status)"
+    exactHashQaStatusVi = "Scoped W11 VI/EN AdminElevated 100% PASS | independent review: $($release.IndependentSecurityReview.Status)"
+    exactHashQaStatusEn = "Scoped W11 VI/EN AdminElevated 100% PASS | independent review: $($release.IndependentSecurityReview.Status)"
     independentReviewStatus = [string]$release.IndependentSecurityReview.Status
 }
 

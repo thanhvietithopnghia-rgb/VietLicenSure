@@ -1,4 +1,6 @@
-﻿# Vệ sinh phát hành và tài liệu — VietLicenSure v5.0
+> Published metadata baseline: 21/11/2026. Source build preparation on 23/11/2026 has no new artifact acceptance.
+
+# Vệ sinh phát hành và tài liệu — VietLicenSure v5.0
 
 ## Danh tính chuẩn
 
