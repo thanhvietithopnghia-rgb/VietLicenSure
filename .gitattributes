@@ -272,3 +272,6 @@ software-license-catalog-v1.0.json.p7s binary
 /tool-assistant-knowledge-v1.1.json.p7s binary
 /update-manifest-v1.json binary
 /update-manifest-v1.json.p7s binary
+
+/ONLINE-KNOWLEDGE-CONTEXT.json binary
+/online-knowledge/baseline.json binary
