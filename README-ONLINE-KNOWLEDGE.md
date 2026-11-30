@@ -1,5 +1,11 @@
 # Signed Online Assistant knowledge
 
+Contract 1.1 uses product/source-scoped keywords, avoiding duplicate bare error
+codes shared by Windows client and Server articles. The owner publisher checks
+every keyword with the unchanged production normalizer before upload. The exact
+old 1.34.0 payload is accepted as a historical predecessor only; new maintenance
+uses contract 1.1. This data correction does not itself fix an executable UI bug.
+
 The bundled application and v5.0 release ZIPs remain unchanged. Online mode can
 download a newer independently signed knowledge JSON through its existing fixed
 endpoint. Offline remains the default at each new process/session.

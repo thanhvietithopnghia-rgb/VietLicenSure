@@ -24,5 +24,10 @@ require(candidate['KnowledgeVersion'] == context['Knowledge']['Version'])
 require(sha((root / NAME).read_bytes()) == context['Knowledge']['Sha256'])
 require(sha((root / (NAME+'.p7s')).read_bytes()) == context['Knowledge']['SignatureSha256'])
 require(len((root / NAME).read_bytes()) == context['Knowledge']['Size'])
-validate_candidate(base, candidate, context['Sources'])
+version = context.get('ContractVersion', '1.0')
+if version == '1.0':
+    # Grandfather only the exact previously published 1.34.0 pair, not new legacy payloads.
+    require(candidate['KnowledgeVersion'] == '1.34.0')
+    require(sha((root / NAME).read_bytes()) == 'CADA8C9F24A8A509E50644E772A71CBC2E1A13CC0C2C7303C1E8496EB6C1A22F')
+validate_candidate(base, candidate, context['Sources'], version)
 print('ONLINE KNOWLEDGE CONTRACT: PASS; baseline preserved; fixed templates; 4 allowed Microsoft sources')

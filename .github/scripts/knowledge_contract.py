@@ -30,7 +30,7 @@ def sha(data):
 def encode(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
 
-def reference_entry(source, code=None):
+def reference_entry(source, code=None, contract_version='1.1'):
     key = source['Id'] + ('-' + code.lower() if code else '-guide')
     topic = code or source['Title']
     day = source['CheckedAtUtc'][:10]
@@ -46,19 +46,21 @@ def reference_entry(source, code=None):
           'does not prove a licensing violation. No repair is performed automatically.')
     words = ([code, source['Id'] + ' ' + code] if code else
              [source['Title'], source['Id'] + ' activation reference'])
+    if code and contract_version == '1.1':
+        words = [source['Id'] + ' ' + code, source['Id'] + ' activation ' + code]
     return {'Id': 'msref-' + key, 'TitleVi': 'Tham khảo Microsoft: ' + topic,
             'TitleEn': 'Microsoft reference: ' + topic, 'Keywords': words,
             'AnswerVi': vi, 'AnswerEn': en}
 
-def generated_entries(base, sources):
+def generated_entries(base, sources, contract_version='1.1'):
     known = {m.group().casefold() for m in CODE.finditer(json.dumps(base['Entries']))}
     result = []
     for source in sources:
-        result.append(reference_entry(source))
+        result.append(reference_entry(source, contract_version=contract_version))
         for code in source['Codes']:
             # Never compete with an existing curated answer for a known code.
             if code.casefold() not in known:
-                result.append(reference_entry(source, code))
+                result.append(reference_entry(source, code, contract_version))
     return result
 
 def validate_sources(sources):
@@ -78,12 +80,14 @@ def validate_sources(sources):
         if any(not re.fullmatch('0x[0-9A-F]{8}', x) for x in source['Codes']):
             raise ValueError('Invalid error identifier')
 
-def validate_candidate(base, candidate, sources):
+def validate_candidate(base, candidate, sources, contract_version='1.1'):
+    if contract_version not in ('1.0', '1.1'):
+        raise ValueError('Unsupported reference contract')
     validate_sources(sources)
     fixed = set(base) - {'Entries', 'UpdatedAtUtc', 'KnowledgeVersion'}
     if set(candidate) != set(base) or any(candidate[k] != base[k] for k in fixed):
         raise ValueError('Schema/scope/compatibility change is not reference maintenance')
-    expected = base['Entries'] + generated_entries(base, sources)
+    expected = base['Entries'] + generated_entries(base, sources, contract_version)
     if candidate['Entries'] != expected:
         raise ValueError('Curated entries changed or non-template advice was introduced')
     if not 20 <= len(expected) <= 500 or len(encode(candidate)) > 2 * 1024 * 1024:
