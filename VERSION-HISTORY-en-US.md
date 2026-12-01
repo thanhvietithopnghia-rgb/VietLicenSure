@@ -1,13 +1,17 @@
+## Published predecessor and packaging dates
+
+First v5.0 release date: 08/09/2026. Packaging metadata correction: 29/11/2026. The metadata correction retained the D0FE897F executable; it did not establish acceptance for a new build. The Assistant UI fix in this source tree still requires its own signed candidate and artifact-bound QA.
+
 # VietLicenSure — System License Inspection and Management Software Version History
 
-This document summarizes the core changes in every recorded version, from the first release through the current v5.0 technical release. The v5.0 entry is current through November 21, 2026; the public version remains v5.0.
+This document summarizes the core changes in every recorded version, from the first release through the current v5.0 technical release. The v5.0 entry is current through November 29, 2026; the public version remains v5.0.
 
 November 8 maintenance: overlapping restore-target rejection and honest service-failure reporting; Windows SID authorization at Enterprise boundaries and protected-policy provisioning; durable asset document content with integrity-checked export; isolated plugin-audit worker with a hard parent deadline. A general delegated-user broker and full 21-function/fleet acceptance are not enabled or claimed. Administration still requires the appropriate Windows token. New runtime claims require evidence bound to the new EXE hash.
 
 Public product page:
 <https://thanhvietithopnghia-rgb.github.io/VietLicenSure/>
 
-## v5.0 — updated November 21, 2026 (first released September 8, 2026)
+## v5.0 — updated November 29, 2026 (first released September 8, 2026)
 
 - The v5.0 maintenance published on November 21, 2026 includes authenticated whole-plan recovery preflight, service/job authorization, conservative evidence lineage, bounded traversal/plugins, asset history and concurrent-write guards, semantic exports, installation-linked ResultCenter and grounded read-only VI/EN explanations. ALL21 remains PARTIAL: actual license/subscription ground truth, durable attachment content, individual RBAC, production LAN scale, full UI E2E and broad DPI/multi-monitor acceptance remain unestablished. Independent review is NotReviewed; public trust and zero Critical/High findings are not inferred.
 - The UI/Assistant maintenance adds card reflow, role/screen/Build ID context, cancellable background knowledge and licensing loads, window recovery and pinned Enterprise actions. Release status follows the exact EXE manifest/signature and artifact-bound QA, not the knowledge date; broad physical DPI/multi-monitor acceptance remains NotEstablished.

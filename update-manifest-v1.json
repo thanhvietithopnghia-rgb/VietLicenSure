@@ -56,8 +56,8 @@
   },
   "ReleasePageUrl": "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0",
   "DownloadUrl": "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe",
-  "DownloadSha256": "D0FE897FBDCB723A1485DA8D1A790EFD008D512676755963933619EDD148CCB0",
-  "DownloadSize": 997568,
+  "DownloadSha256": "AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24",
+  "DownloadSize": 998080,
   "AuthenticodeRequired": true,
   "SignerThumbprints": [
     "575AFB8891CD8505DB9D0A733A6E5D1CEEE3FA62"

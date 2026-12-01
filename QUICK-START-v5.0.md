@@ -1,3 +1,7 @@
+## Published predecessor and packaging dates
+
+First v5.0 release date: 08/09/2026. Packaging metadata correction: 29/11/2026. The metadata correction retained the D0FE897F executable; it did not establish acceptance for a new build. The Assistant UI fix in this source tree still requires its own signed candidate and artifact-bound QA.
+
 > Published metadata baseline: 21/11/2026. Source build preparation on 23/11/2026 has no new artifact acceptance.
 
 # Bắt đầu nhanh với VietLicenSure v5.0

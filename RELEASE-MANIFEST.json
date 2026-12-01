@@ -12,7 +12,7 @@
                           "FileName":  "VietLicenSure-v5.0.exe",
                           "Architecture":  "AnyCPU",
                           "RuntimeArchitecture":  "Auto: x64 on Windows 64-bit; x86 on Windows 32-bit",
-                          "Sha256":  "D0FE897FBDCB723A1485DA8D1A790EFD008D512676755963933619EDD148CCB0",
+                          "Sha256":  "AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24",
                           "AuthenticodeStatus":  "UnknownError",
                           "AuthenticodeSigner":  "CN=Thanh Viet - VietLicenSure Code Signing",
                           "AuthenticodeThumbprint":  "575AFB8891CD8505DB9D0A733A6E5D1CEEE3FA62",
@@ -40,7 +40,7 @@
                  "FileName":  "SBOM.cdx.json",
                  "Format":  "CycloneDX",
                  "SpecVersion":  "1.5",
-                 "Sha256":  "432F59A244CBB82707FFF90BB5B9B1D3375426AFE210FFD5DE07CC39D2D5F082"
+                 "Sha256":  "CE44ECE045A2F093314BE84AE2D7BDE69B51060B60738C37DA571A0A85756250"
              },
     "PayloadCount":  75,
     "IntegrityFileCount":  73,
@@ -51,11 +51,11 @@
                                "ResourceCount":  1,
                                "PayloadCount":  75,
                                "HeaderBytes":  624,
-                               "SourceBytes":  4357065,
-                               "BundleBytes":  4357689,
-                               "EmbeddedBytes":  883168,
-                               "SavedBytes":  3473897,
-                               "SavingsPercent":  79.73,
+                               "SourceBytes":  4358270,
+                               "BundleBytes":  4358894,
+                               "EmbeddedBytes":  883789,
+                               "SavedBytes":  3474481,
+                               "SavingsPercent":  79.72,
                                "MaximumPayloadBytes":  8388608,
                                "MaximumPayloadDataBytes":  16777216,
                                "MaximumCompressedBytes":  16777216,
@@ -134,7 +134,7 @@
     "CompatibilityCatalogSchemaVersion":  "1.1",
     "CompatibilityCatalogVersion":  "1.1.5.0",
     "CompatibilityCatalogReviewedAtUtc":  "2026-11-10T06:57:02.0000000Z",
-    "CompatibilityCatalogAgeDays":  18,
+    "CompatibilityCatalogAgeDays":  20,
     "CompatibilityCatalogHealth":  "Fresh",
     "CompatibilityCatalogFresh":  true,
     "CompatibilityCatalogReviewWarningAgeDays":  30,
@@ -179,7 +179,7 @@
     "SoftwareLicenseCatalogGeneratedAtUtc":  "2026-11-27T06:17:31Z",
     "SoftwareLicenseCatalogFreshnessStatus":  "Fresh",
     "SoftwareLicenseCatalogFreshForDecisiveEvidence":  true,
-    "SoftwareLicenseCatalogAgeDays":  1.061,
+    "SoftwareLicenseCatalogAgeDays":  3.78,
     "SoftwareLicenseCatalogFreshnessWarningAgeDays":  30,
     "SoftwareLicenseCatalogFreshnessMaximumAgeDays":  45,
     "SoftwareLicenseCatalogProductRules":  96,
@@ -450,5 +450,5 @@
                              "Status":  "NotClaimed",
                              "Reason":  "Launcher la managed IL; CSC khong tao CFG instrumentation/load-config native. Khong gan co GUARD_CF gia."
                          },
-    "BuiltAtUtc":  "2026-11-28T07:46:06.2347696Z"
+    "BuiltAtUtc":  "2026-12-01T01:01:02.6315700Z"
 }

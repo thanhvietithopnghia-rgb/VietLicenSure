@@ -8,14 +8,14 @@
   "PublicChannel": "Official Self-Signed",
   "TechnicalTrustMode": "ManagedSigned",
   "ReleaseBuildDate": "2026-10-25",
-  "PublicUpdateDate": "2026-11-29",
-  "ArtifactBuildDate": "2026-11-28",
+  "PublicUpdateDate": "2026-12-01",
+  "ArtifactBuildDate": "2026-12-01",
   "BuildId": "5.0-production-20261123-r1",
   "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
   "Artifact": {
     "FileName": "VietLicenSure-v5.0.exe",
-    "Sha256": "D0FE897FBDCB723A1485DA8D1A790EFD008D512676755963933619EDD148CCB0",
-    "SizeBytes": 997568,
+    "Sha256": "AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24",
+    "SizeBytes": 998080,
     "AuthenticodeStatus": "OfficialSelfSigned",
     "HostAuthenticodeObservation": "UnknownError",
     "AuthenticodeSigner": "CN=Thanh Viet - VietLicenSure Code Signing",
@@ -26,8 +26,8 @@
     "TimestampThumbprintSha1": "51D9ABDA034973D84F4266ACA48248E6B369C439"
   },
   "Source": {
-    "SourceCommit": "8017f3d94b62e3bb88699904cb91670186af4eb7",
-    "BundleCommit": "b15e2351ef9393b828357e7bb734026efc74dacb"
+    "SourceCommit": "e4caf0789d2cab4c3ecf340e0b4f91e9fcc944ea",
+    "BundleCommit": "c3dd086ff900b5a5cbf270892d7d909ab1ae3755"
   },
   "ContentCmsSigner": {
     "SignerType": "ContentCMS",
@@ -38,7 +38,7 @@
     "ExactHashStatus": "ScopedPassed",
     "ArtifactHashBound": true,
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "12107F0C8C0EEDBDFD5D142F0FE9676DF4FD8C50E0EB6B7052A3DFAB3FADB517",
+    "EvidenceSha256": "E122292AF4226E81D52030F201ECE14C1AAE37F8A181E3B41798C8E5CA7799CC",
     "Platform": "Windows11 24H2",
     "AccountType": "AdminElevated / High",
     "Culture": [
@@ -47,7 +47,7 @@
     ],
     "NetworkMode": "Offline",
     "DpiPercent": 100,
-    "Scope": "Exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: warning/dashboard/Assistant/Result Center, GUI Stop/native1/no-generation and normal/native0/PDF; each 13204 typed JSON/XML leaves,31-page PDF overview plus original pages3/28/31. Six real inert source-entry file restore cases with native exits0/0/4/4/33/31, decisions/journals, fresh cleanup. No all-OS/DPI/theme/LAN, packaged restore UI, full backup selection, diskfull/crash/powerloss/atomic rollback or entitlement-ground-truth acceptance.",
+    "Scope": "Actual packaged Online VI/EN8cases: two signed knowledge syncs eachlocale, one success per request, no repeated failures, normal and pending close accepted. Simulated source event-loop failure/timeout are separately scoped, not packaged network-failure observations. Exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: warning/dashboard/Assistant/Result Center, GUI Stop/native1/no-generation and normal/native0/PDF; VI13204 and EN13190 typed JSON/XML leaves,31-page PDF overview plus original pages3/28/31. Six real inert source-entry file restore cases with native exits0/0/4/4/33/31, decisions/journals, fresh cleanup. No all-OS/DPI/theme/LAN, packaged restore UI, full backup selection, diskfull/crash/powerloss/atomic rollback or entitlement-ground-truth acceptance.",
     "All21Acceptance": "Partial"
   },
   "IndependentSecurityReview": {
@@ -55,7 +55,7 @@
     "CriticalHighClaimAllowed": false
   },
   "Packaging": {
-    "Revision": "20261129-update-notes-r97",
+    "Revision": "20261201-assistant-sync-hotfix",
     "BuiltExecutableUnchangedByPackaging": true,
     "PrivateEvidenceNotPublicAssets": true,
     "ContextFile": "PACKAGING-CONTEXT.json",
@@ -63,5 +63,5 @@
   },
   "PublicationState": "VerificationRecordedSeparately",
   "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed.",
-  "PreviousPublicUpdateDate": "2026-11-28"
+  "PreviousPublicUpdateDate": "2026-11-29"
 }

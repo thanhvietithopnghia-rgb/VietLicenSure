@@ -1,23 +1,17 @@
 {
   "result": "PASS",
-  "artifactSha256": "D0FE897FBDCB723A1485DA8D1A790EFD008D512676755963933619EDD148CCB0",
-  "sourceSnapshot": "8017f3d94b62e3bb88699904cb91670186af4eb7",
-  "bundleCommit": "b15e2351ef9393b828357e7bb734026efc74dacb",
+  "artifactSha256": "AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24",
+  "sourceSnapshot": "e4caf0789d2cab4c3ecf340e0b4f91e9fcc944ea",
+  "bundleCommit": "c3dd086ff900b5a5cbf270892d7d909ab1ae3755",
   "buildId": "5.0-production-20261123-r1",
   "independentReview": "NotReviewed",
   "AtomicRestore": false,
   "All21Acceptance": "Partial",
-  "coverageBoundary": "Exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: warning/dashboard/Assistant/Result Center, GUI Stop/native1/no-generation and normal/native0/PDF; each 13204 typed JSON/XML leaves,31-page PDF overview plus original pages3/28/31. Six real inert source-entry file restore cases with native exits0/0/4/4/33/31, decisions/journals, fresh cleanup. No all-OS/DPI/theme/LAN, packaged restore UI, full backup selection, diskfull/crash/powerloss/atomic rollback or entitlement-ground-truth acceptance.",
-  "FullVerifier": "r89 actual elevated full build native0,0errors/3warnings; metadata-only packaging preserves executable and runtime bytes",
+  "coverageBoundary": "Actual packaged Online VI/EN8cases: two signed knowledge syncs eachlocale, one success per request, no repeated failures, normal and pending close accepted. Simulated source event-loop failure/timeout are separately scoped, not packaged network-failure observations. Exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: warning/dashboard/Assistant/Result Center, GUI Stop/native1/no-generation and normal/native0/PDF; VI13204 and EN13190 typed JSON/XML leaves,31-page PDF overview plus original pages3/28/31. Six real inert source-entry file restore cases with native exits0/0/4/4/33/31, decisions/journals, fresh cleanup. No all-OS/DPI/theme/LAN, packaged restore UI, full backup selection, diskfull/crash/powerloss/atomic rollback or entitlement-ground-truth acceptance.",
+  "FullVerifier": "20261201 actual elevated full build native0,0errors/3warnings; metadata-only packaging preserves executable and runtime bytes",
   "evidenceSummary": "Scoped maintainer review. Full source, raw evidence and failed predecessors retained privately, not public assets.",
   "MachineReceipts": {
-    "Bilingual": "79065FA00F1D3B3CDD690A6F72FAC5330ED4FBEE0C38120EAAF8DD126D9F5FE6",
-    "FileEntry": "52E46E762ECC310ED36926258C99ED0A6E940C35B97F6F0278142FEA5D15DF67"
-  },
-  "MetadataCorrection": {
-    "Scope": "Changes regrouping only; original executable/runtime QA unchanged",
-    "Date": "2026-11-29",
-    "OriginalFailure": "r96 actual production updatecheck22 entries rejected20limit",
-    "Verification": "New CMS/field diff/real parser and Online evidence recorded separately"
+    "Bilingual": "1EF7268EC989E8ADF98334ADE4260568C66C4711386DC9FB284F637AA40DE461",
+    "FileEntry": "5FF5B59AC54F11AA2D607DF256ADB46C897A04915F204A7957123C6A6D604E87"
   }
 }

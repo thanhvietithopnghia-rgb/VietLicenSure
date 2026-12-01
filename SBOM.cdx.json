@@ -19,7 +19,7 @@
                                        "hashes":  [
                                                       {
                                                           "alg":  "SHA-256",
-                                                          "content":  "D0FE897FBDCB723A1485DA8D1A790EFD008D512676755963933619EDD148CCB0"
+                                                          "content":  "AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24"
                                                       }
                                                   ],
                                        "licenses":  [
@@ -36,7 +36,7 @@
                                                           },
                                                           {
                                                               "name":  "tool:sourceSnapshotCommit",
-                                                              "value":  "8017f3d94b62e3bb88699904cb91670186af4eb7"
+                                                              "value":  "e4caf0789d2cab4c3ecf340e0b4f91e9fcc944ea"
                                                           },
                                                           {
                                                               "name":  "tool:releaseStatus",
