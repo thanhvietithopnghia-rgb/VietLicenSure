@@ -1,7 +1,7 @@
 {
   "SchemaVersion": "1.1",
-  "KnowledgeVersion": "1.35.0",
-  "UpdatedAtUtc": "2026-11-30T12:10:16.717764Z",
+  "KnowledgeVersion": "1.36.0",
+  "UpdatedAtUtc": "2026-12-03T02:15:11.222951Z",
   "ToolVersionMin": "5.0",
   "ToolVersionMax": "5.0.65535.65535",
   "ReleasedWithToolVersion": "5.0",
@@ -1690,8 +1690,8 @@
         "Troubleshoot volume activation of Office",
         "office-volume activation reference"
       ],
-      "AnswerVi": "Tham khảo Microsoft: Troubleshoot volume activation of Office. Phạm vi tài liệu: Office volume activation; not Microsoft 365 subscription activation. Nguồn: https://learn.microsoft.com/en-us/office/volume-license-activation/troubleshoot-volume-activation-of-office. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: Troubleshoot volume activation of Office. Article scope: Office volume activation; not Microsoft 365 subscription activation. Source: https://learn.microsoft.com/en-us/office/volume-license-activation/troubleshoot-volume-activation-of-office. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: Troubleshoot volume activation of Office. Phạm vi tài liệu: Office volume activation; not Microsoft 365 subscription activation. Nguồn: https://learn.microsoft.com/en-us/office/volume-license-activation/troubleshoot-volume-activation-of-office. Ngày đối chiếu nguồn: 2026-12-03. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: Troubleshoot volume activation of Office. Article scope: Office volume activation; not Microsoft 365 subscription activation. Source: https://learn.microsoft.com/en-us/office/volume-license-activation/troubleshoot-volume-activation-of-office. Source checked: 2026-12-03. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-office-volume-0x8004fe33",
@@ -1701,8 +1701,8 @@
         "office-volume 0x8004FE33",
         "office-volume activation 0x8004FE33"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x8004FE33. Phạm vi tài liệu: Office volume activation; not Microsoft 365 subscription activation. Nguồn: https://learn.microsoft.com/en-us/office/volume-license-activation/troubleshoot-volume-activation-of-office. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x8004FE33. Article scope: Office volume activation; not Microsoft 365 subscription activation. Source: https://learn.microsoft.com/en-us/office/volume-license-activation/troubleshoot-volume-activation-of-office. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x8004FE33. Phạm vi tài liệu: Office volume activation; not Microsoft 365 subscription activation. Nguồn: https://learn.microsoft.com/en-us/office/volume-license-activation/troubleshoot-volume-activation-of-office. Ngày đối chiếu nguồn: 2026-12-03. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x8004FE33. Article scope: Office volume activation; not Microsoft 365 subscription activation. Source: https://learn.microsoft.com/en-us/office/volume-license-activation/troubleshoot-volume-activation-of-office. Source checked: 2026-12-03. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-guide",
