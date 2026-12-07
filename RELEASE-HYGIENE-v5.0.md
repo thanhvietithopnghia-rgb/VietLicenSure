@@ -1,3 +1,21 @@
+# VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống · v5.0
+
+Published baseline: 01/12/2026 (2026-12-01); first v5.0 release: 08/09/2026.
+Current published artifact: AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24, 998080 bytes.
+CURRENT-RELEASE.json and QA-EVIDENCE.json bind only that artifact; RELEASE-STATUS-v5.0.md defines its scoped acceptance.
+Official Self-Signed / ManagedSigned; self-issued signer, SmartScreen may warn, not public-CA/EV/Store signed.
+Source reliability changes being prepared have no new executable acceptance. ALL21 Partial; independent security review NotReviewed.
+
+Published release page: https://thanhvietithopnghia-rgb.github.io/VietLicenSure/
+Direct executable: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe
+Bug reports: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose
+Discussions: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/discussions
+Private security reports: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new
+
+## Historical records — not current acceptance
+
+The inherited document below is preserved byte-for-byte. Earlier dates, preparation notices and packaging-only claims describe their original historical scope, not acceptance of the source now being prepared. Current functional instructions remain applicable unless superseded by RELEASE-STATUS-v5.0.md.
+
 ## Published predecessor and packaging dates
 
 First v5.0 release date: 08/09/2026. Packaging metadata correction: 29/11/2026. The metadata correction retained the D0FE897F executable; it did not establish acceptance for a new build. The Assistant UI fix in this source tree still requires its own signed candidate and artifact-bound QA.

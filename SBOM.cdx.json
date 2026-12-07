@@ -3,7 +3,7 @@
     "specVersion":  "1.5",
     "version":  1,
     "metadata":  {
-                     "timestamp":  "2026-11-23T00:00:00Z",
+                     "timestamp":  "2026-12-03T00:00:00Z",
                      "tools":  [
                                    {
                                        "vendor":  "Thanh Viet",
@@ -19,7 +19,7 @@
                                        "hashes":  [
                                                       {
                                                           "alg":  "SHA-256",
-                                                          "content":  "AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24"
+                                                          "content":  "341407503BAF8423E36F7F2280D41C6A0DC8245AB970214B03FAB9599EA0FDF7"
                                                       }
                                                   ],
                                        "licenses":  [
@@ -32,11 +32,11 @@
                                        "properties":  [
                                                           {
                                                               "name":  "tool:buildId",
-                                                              "value":  "5.0-production-20261123-r1"
+                                                              "value":  "5.0-production-20261203-r1"
                                                           },
                                                           {
                                                               "name":  "tool:sourceSnapshotCommit",
-                                                              "value":  "e4caf0789d2cab4c3ecf340e0b4f91e9fcc944ea"
+                                                              "value":  "039381a2a048e3dcca51432005cd589706fde686"
                                                           },
                                                           {
                                                               "name":  "tool:releaseStatus",

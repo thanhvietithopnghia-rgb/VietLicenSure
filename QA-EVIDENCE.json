@@ -1,17 +1,52 @@
 {
   "result": "PASS",
-  "artifactSha256": "AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24",
-  "sourceSnapshot": "e4caf0789d2cab4c3ecf340e0b4f91e9fcc944ea",
-  "bundleCommit": "c3dd086ff900b5a5cbf270892d7d909ab1ae3755",
-  "buildId": "5.0-production-20261123-r1",
+  "artifactSha256": "341407503BAF8423E36F7F2280D41C6A0DC8245AB970214B03FAB9599EA0FDF7",
+  "sourceSnapshot": "039381a2a048e3dcca51432005cd589706fde686",
+  "bundleCommit": "16867196e6d613c59681228cff126f63ee6a4148",
+  "buildId": "5.0-production-20261203-r1",
   "independentReview": "NotReviewed",
   "AtomicRestore": false,
+  "FullRuntimePass": false,
   "All21Acceptance": "Partial",
-  "coverageBoundary": "Actual packaged Online VI/EN8cases: two signed knowledge syncs eachlocale, one success per request, no repeated failures, normal and pending close accepted. Simulated source event-loop failure/timeout are separately scoped, not packaged network-failure observations. Exact-hash W11 24H2 offline AdminElevated/High itam VI+EN: warning/dashboard/Assistant/Result Center, GUI Stop/native1/no-generation and normal/native0/PDF; VI13204 and EN13190 typed JSON/XML leaves,31-page PDF overview plus original pages3/28/31. Six real inert source-entry file restore cases with native exits0/0/4/4/33/31, decisions/journals, fresh cleanup. No all-OS/DPI/theme/LAN, packaged restore UI, full backup selection, diskfull/crash/powerloss/atomic rollback or entitlement-ground-truth acceptance.",
-  "FullVerifier": "20261201 actual elevated full build native0,0errors/3warnings; metadata-only packaging preserves executable and runtime bytes",
-  "evidenceSummary": "Scoped maintainer review. Full source, raw evidence and failed predecessors retained privately, not public assets.",
-  "MachineReceipts": {
-    "Bilingual": "1EF7268EC989E8ADF98334ADE4260568C66C4711386DC9FB284F637AA40DE461",
-    "FileEntry": "5FF5B59AC54F11AA2D607DF256ADB46C897A04915F204A7957123C6A6D604E87"
-  }
+  "coverageBoundary": "Exact3414 W11 24H2 scoped offline QA: bilingual High100 dashboard/Assistant/ResultCenter, GUI Stop and normal report, PDF-layout and typed JSON/XML review; bilingual Medium125 dashboard/Assistant/ResultCenter and Tab/MSAA; six packaged Machine inert-folder restore cases with worker hashes/env/ACL/native exits/decision/journal/no-clobber; recovered direct Machine report timeline via production HMAC reader and broker/bridge/worker0 (prior entry/host exits unavailable, PDF descendants unaccepted); Medium EN mixed-DPI100->125->100 dashboard3frame physical move/resize/Tab/MSAA return tour, task/dashboard/launcher0 and fresh lab cleanup. No all-OS/theme/LAN, real licensing changes, arbitrary backup selection, diskfull/crash/powerloss, atomic rollback, external security review, entitlement-ground-truth or full-runtime acceptance. Published Online knowledge1.36 is preserved; predecessor EXE Online UI QA is not transferred.",
+  "FullVerifier": "Actual elevated full build Dec5 native0/0errors/3warnings; runtime bytes unchanged by metadata packaging. No new full-verifier execution claimed.",
+  "evidenceSummary": "Scoped maintainer review; full source/raw QA/failures private",
+  "MachineReceipts": [
+    {
+      "Path": "artifact-qa-3414-r1/PARENT-REVIEW-3414.json",
+      "Sha256": "7D008DE32B5F844C36575C702442195ABB33B8698E9F5DD761502E99707A9950"
+    },
+    {
+      "Path": "a11y-3414-scoped125-r1/PARENT-REVIEW-125.json",
+      "Sha256": "85E7A84207E85B8BB51E07CDC6F511668AB696E0B8A22BE96B0AA51600D28CA5"
+    },
+    {
+      "Path": "priv-machine-3414-r1/supplemental-six-r10/independent-review.json",
+      "Sha256": "36DCF68F8A0E74F314928064732EEF311169B4991BD19B6576D201B90CF95ABD"
+    },
+    {
+      "Path": "priv-machine-3414-r1/machine-timeline-r2-host-r3/scoped-review.json",
+      "Sha256": "724824C4958A394478ED401AF577DDEA9D9EC77308383A884BB22CBFA8D06736"
+    },
+    {
+      "Path": "topology-product-3414-r2/visual-review.json",
+      "Sha256": "FC7B1EBDF7DDF9FAB4C8C23600D0807ED0519CCA2F07E43A90E93A196FAC5080"
+    },
+    {
+      "Path": "priv-machine-3414-r1/supplemental-six-r10/cleanup-status.json",
+      "Sha256": "FB87E102B3001EF2683D9E0D5F3A482E2DB83D4FD4EE35D703E62BA0AD877616"
+    },
+    {
+      "Path": "priv-machine-3414-r1/cleanup-r2-recovered-r1/cleanup-resume-r2-status.json",
+      "Sha256": "2595959401301CBCCE3D9F66D3D250E27FA44E23D7EC556AC7B6CAEAEAC29A76"
+    },
+    {
+      "Path": "topology-product-3414-r2/cleanup-r6/fresh-resume/status.json",
+      "Sha256": "E5ABD75F4053A95B6C306B7611442820B9233B7EDFECFAC0E0744B1042B04B17"
+    },
+    {
+      "Path": "topology-product-3414-r2/terminal-readback.json",
+      "Sha256": "D2DA4E5080F2F687E934C52C208431867350140D49573BF9E5152A7DD8EB1ADD"
+    }
+  ]
 }

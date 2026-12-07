@@ -1,3 +1,21 @@
+# VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống
+
+Published baseline: 01/12/2026 (2026-12-01); first v5.0 release: 08/09/2026.
+Current published artifact: AA661561A8E907B50435734EFA9A21D384A240A716FDF0C12B621FC947A16D24, 998080 bytes.
+CURRENT-RELEASE.json and QA-EVIDENCE.json bind only that artifact; RELEASE-STATUS-v5.0.md defines its scoped acceptance.
+Official Self-Signed / ManagedSigned; self-issued signer, SmartScreen may warn, not public-CA/EV/Store signed.
+Source reliability changes being prepared have no new executable acceptance. ALL21 Partial; independent security review NotReviewed.
+
+Published release page: https://thanhvietithopnghia-rgb.github.io/VietLicenSure/
+Direct executable: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe
+Bug reports: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose
+Discussions: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/discussions
+Private security reports: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new
+
+## Historical records — not current acceptance
+
+The original inherited document is retained in the predecessor source snapshot; only its v5.0 summary heading date below is aligned to the published AA record (01/12/2026), not to this unaccepted source build. Earlier dates, preparation notices and packaging-only claims describe their original historical scope, not acceptance of the source now being prepared. Current functional instructions remain applicable unless superseded by RELEASE-STATUS-v5.0.md.
+
 ## Published predecessor and packaging dates
 
 First v5.0 release date: 08/09/2026. Packaging metadata correction: 29/11/2026. The metadata correction retained the D0FE897F executable; it did not establish acceptance for a new build. The Assistant UI fix in this source tree still requires its own signed candidate and artifact-bound QA.
@@ -11,7 +29,7 @@ Cập nhật bảo trì 08/11/2026: chặn đích phục hồi chồng lấn; b�
 Trang công khai:
 https://thanhvietithopnghia-rgb.github.io/VietLicenSure/
 
-## v5.0 — cập nhật 29/11/2026 (phát hành lần đầu 08/09/2026)
+## v5.0 — cập nhật 01/12/2026 (phát hành lần đầu 08/09/2026)
 
 - Bản bảo trì v5.0 đã phát hành ngày 21/11/2026 gồm tiền kiểm khôi phục toàn kế hoạch có xác thực, kiểm soát tác vụ/dịch vụ, nguồn bằng chứng thận trọng, giới hạn duyệt/plugin, lịch sử tài sản và bảo vệ ghi đồng thời, xuất báo cáo ngữ nghĩa, ResultCenter gắn với cài đặt và giải thích chỉ đọc Việt–Anh. ALL21 vẫn PARTIAL: ground truth giấy phép/subscription, chứng từ bền vững, RBAC cá nhân, quy mô LAN thực tế, UI E2E đầy đủ và DPI/đa màn hình rộng chưa được nghiệm thu. Independent review vẫn NotReviewed; không suy ra public trust hay zero Critical/High.
 - Bản bảo trì UI/Trợ lý bổ sung reflow thẻ, ngữ cảnh vai trò/màn hình/Build ID, tải tri thức và giấy phép nền có hủy, phục hồi cửa sổ và vùng nút Enterprise cố định. Trạng thái phát hành theo manifest/chữ ký của đúng EXE và QA artifact-bound, không theo ngày tri thức; DPI/đa màn hình vật lý rộng vẫn NotEstablished.
