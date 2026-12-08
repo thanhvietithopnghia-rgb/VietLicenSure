@@ -1,3 +1,22 @@
+﻿# VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống · v5.0
+
+Published predecessor: 07/12/2026 (2026-12-07); first v5.0 release: 08/09/2026.
+Published artifact SHA256: 341407503BAF8423E36F7F2280D41C6A0DC8245AB970214B03FAB9599EA0FDF7.
+CURRENT-RELEASE.json / QA-EVIDENCE.json bind that predecessor only.
+This development branch has no new executable acceptance. ALL21 Partial;
+IndependentSecurityReview=NotReviewed; AtomicRestore=false; FullRuntimePass=false.
+Official Self-Signed / ManagedSigned is not public-CA/EV/Store trust.
+
+Release page: https://thanhvietithopnghia-rgb.github.io/VietLicenSure/
+Download: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe
+Bugs: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose
+Discussions: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/discussions
+Private security reports: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new
+
+## Archived predecessor documentation
+
+Dates and acceptance statements below describe historical artifacts, not this branch.
+
 # VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống · v5.0
 
 Published baseline: 01/12/2026 (2026-12-01); first v5.0 release: 08/09/2026.

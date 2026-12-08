@@ -1,52 +1,77 @@
 {
-  "result": "PASS",
-  "artifactSha256": "341407503BAF8423E36F7F2280D41C6A0DC8245AB970214B03FAB9599EA0FDF7",
-  "sourceSnapshot": "039381a2a048e3dcca51432005cd589706fde686",
-  "bundleCommit": "16867196e6d613c59681228cff126f63ee6a4148",
-  "buildId": "5.0-production-20261203-r1",
-  "independentReview": "NotReviewed",
-  "AtomicRestore": false,
-  "FullRuntimePass": false,
+  "SchemaVersion": "1.0",
+  "ArtifactSha256": "0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7",
+  "ArtifactSize": 995008,
+  "BuildId": "5.0-production-20261208-r2",
+  "SourceSnapshot": "0cbeeff39a182945e6076ab7c8bfbbaa64dfacee",
+  "BundleCommit": "f89550791d7b64fcbe9cd00565e5aedcb80ff13f",
+  "ExactHashStatus": "ScopedPassed",
   "All21Acceptance": "Partial",
-  "coverageBoundary": "Exact3414 W11 24H2 scoped offline QA: bilingual High100 dashboard/Assistant/ResultCenter, GUI Stop and normal report, PDF-layout and typed JSON/XML review; bilingual Medium125 dashboard/Assistant/ResultCenter and Tab/MSAA; six packaged Machine inert-folder restore cases with worker hashes/env/ACL/native exits/decision/journal/no-clobber; recovered direct Machine report timeline via production HMAC reader and broker/bridge/worker0 (prior entry/host exits unavailable, PDF descendants unaccepted); Medium EN mixed-DPI100->125->100 dashboard3frame physical move/resize/Tab/MSAA return tour, task/dashboard/launcher0 and fresh lab cleanup. No all-OS/theme/LAN, real licensing changes, arbitrary backup selection, diskfull/crash/powerloss, atomic rollback, external security review, entitlement-ground-truth or full-runtime acceptance. Published Online knowledge1.36 is preserved; predecessor EXE Online UI QA is not transferred.",
-  "FullVerifier": "Actual elevated full build Dec5 native0/0errors/3warnings; runtime bytes unchanged by metadata packaging. No new full-verifier execution claimed.",
-  "evidenceSummary": "Scoped maintainer review; full source/raw QA/failures private",
-  "MachineReceipts": [
-    {
-      "Path": "artifact-qa-3414-r1/PARENT-REVIEW-3414.json",
-      "Sha256": "7D008DE32B5F844C36575C702442195ABB33B8698E9F5DD761502E99707A9950"
-    },
-    {
-      "Path": "a11y-3414-scoped125-r1/PARENT-REVIEW-125.json",
-      "Sha256": "85E7A84207E85B8BB51E07CDC6F511668AB696E0B8A22BE96B0AA51600D28CA5"
-    },
-    {
-      "Path": "priv-machine-3414-r1/supplemental-six-r10/independent-review.json",
-      "Sha256": "36DCF68F8A0E74F314928064732EEF311169B4991BD19B6576D201B90CF95ABD"
-    },
-    {
-      "Path": "priv-machine-3414-r1/machine-timeline-r2-host-r3/scoped-review.json",
-      "Sha256": "724824C4958A394478ED401AF577DDEA9D9EC77308383A884BB22CBFA8D06736"
-    },
-    {
-      "Path": "topology-product-3414-r2/visual-review.json",
-      "Sha256": "FC7B1EBDF7DDF9FAB4C8C23600D0807ED0519CCA2F07E43A90E93A196FAC5080"
-    },
-    {
-      "Path": "priv-machine-3414-r1/supplemental-six-r10/cleanup-status.json",
-      "Sha256": "FB87E102B3001EF2683D9E0D5F3A482E2DB83D4FD4EE35D703E62BA0AD877616"
-    },
-    {
-      "Path": "priv-machine-3414-r1/cleanup-r2-recovered-r1/cleanup-resume-r2-status.json",
-      "Sha256": "2595959401301CBCCE3D9F66D3D250E27FA44E23D7EC556AC7B6CAEAEAC29A76"
-    },
-    {
-      "Path": "topology-product-3414-r2/cleanup-r6/fresh-resume/status.json",
-      "Sha256": "E5ABD75F4053A95B6C306B7611442820B9233B7EDFECFAC0E0744B1042B04B17"
-    },
-    {
-      "Path": "topology-product-3414-r2/terminal-readback.json",
-      "Sha256": "D2DA4E5080F2F687E934C52C208431867350140D49573BF9E5152A7DD8EB1ADD"
-    }
-  ]
+  "FullRuntimePass": false,
+  "AtomicRestore": false,
+  "IndependentReview": "NotReviewed",
+  "FullVerifier": {
+    "NativeExit": 0,
+    "Errors": 0,
+    "Warnings": 3,
+    "ActualElevatedChild": true,
+    "Scope": "Previously accepted build r3, not re-executed during packaging"
+  },
+  "BasicQa": {
+    "Platform": "W11 24H2",
+    "Offline": true,
+    "Account": "AdminElevated",
+    "DpiPercent": 100,
+    "Locales": [
+      "vi-VN",
+      "en-US"
+    ],
+    "Accepted": "Dashboard/Assistant/Result Center, GUI Stop and normal report;18 UI frames,62 PDF pages,28760 typed JSON/XML nodes;fresh lab cleanup",
+    "SourceReceiptSha256": "C3EEA3F9C2F88B736CD3F020D2D22B494ED7BDAF5B13F54F5D3975A34150CC5B"
+  },
+  "InertMachineFolderQa": {
+    "ProductCasesExecutedOnce": [
+      "Missing",
+      "Exact",
+      "Mismatch",
+      "Partial",
+      "Extra",
+      "WrongType"
+    ],
+    "Outcomes": "Missing restored2 inert files;Exact skipped equal folder;Mismatch/Partial/Extra/WrongType native4 failed-closed and preserved targets;schema2journal/source/coreprocessbindings verified",
+    "CompleteProcessGraphAccepted": [
+      "Missing",
+      "Exact",
+      "Partial",
+      "WrongType"
+    ],
+    "CompleteProcessGraphIncomplete": [
+      "Mismatch",
+      "Extra"
+    ],
+    "ObservationStatus": "Partial;original wrapper/native failures and unknown image/environment capture retained",
+    "NoProductReplay": true,
+    "FullSixCaseProcessGraphPass": false,
+    "OriginalFailuresPreserved": true
+  },
+  "Cleanup": {
+    "GuestProbeNativeExit": 0,
+    "ManagerNativeExit": 0,
+    "IndependentHostReadbackNativeExit": 0,
+    "VmOff": true,
+    "Offline": true,
+    "VhdValidUnattached": true,
+    "TemporaryTrustUsersTasksAutologonFilesProcessesAbsent": true,
+    "Video": "Default1920x1200",
+    "FailedGuestCheckpointRetainedPrivately": true,
+    "FinalReadbackSha256": "1B89F44882414E33367C22ABCC5C76BDB53872F8930572DE3200EF89100BF6BF"
+  },
+  "Online": {
+    "PublishedKnowledgeVersion": "1.37.0",
+    "PreservePublishedKnowledge": true,
+    "NoPredecessorOnlineUiEvidenceTransferred": true
+  },
+  "Unaccepted": "No all-OS/theme/LAN/DPI125/Medium/mixed-DPI/new packaged Online UI/full backup selection/real licensing changes/diskfull/crash/powerloss/atomicrollback/entitlement ground truth or independent security review acceptance. Source-only fault/regression results remain source-only.",
+  "Trust": "Official Self-Signed / ManagedSigned; self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store-signed.",
+  "Utc": "2026-12-08T09:17:50.808534+00:00"
 }

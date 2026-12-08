@@ -7,15 +7,15 @@
   "ReleaseTag": "v5.0",
   "PublicChannel": "Official Self-Signed",
   "TechnicalTrustMode": "ManagedSigned",
-  "ReleaseBuildDate": "2026-10-25",
-  "PublicUpdateDate": "2026-12-07",
-  "ArtifactBuildDate": "2026-12-05",
-  "BuildId": "5.0-production-20261203-r1",
+  "ReleaseBuildDate": "2026-12-08",
+  "PublicUpdateDate": "2026-12-08",
+  "ArtifactBuildDate": "2026-12-08",
+  "BuildId": "5.0-production-20261208-r2",
   "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
   "Artifact": {
     "FileName": "VietLicenSure-v5.0.exe",
-    "Sha256": "341407503BAF8423E36F7F2280D41C6A0DC8245AB970214B03FAB9599EA0FDF7",
-    "SizeBytes": 998592,
+    "Sha256": "0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7",
+    "SizeBytes": 995008,
     "AuthenticodeStatus": "OfficialSelfSigned",
     "HostAuthenticodeObservation": "UnknownError",
     "AuthenticodeSigner": "CN=Thanh Viet - VietLicenSure Code Signing",
@@ -26,8 +26,8 @@
     "TimestampThumbprintSha1": "51D9ABDA034973D84F4266ACA48248E6B369C439"
   },
   "Source": {
-    "SourceCommit": "039381a2a048e3dcca51432005cd589706fde686",
-    "BundleCommit": "16867196e6d613c59681228cff126f63ee6a4148"
+    "SourceCommit": "0cbeeff39a182945e6076ab7c8bfbbaa64dfacee",
+    "BundleCommit": "f89550791d7b64fcbe9cd00565e5aedcb80ff13f"
   },
   "ContentCmsSigner": {
     "SignerType": "ContentCMS",
@@ -35,39 +35,31 @@
     "CertificateSha256": "A42B00D863D4770B47F21FFF756545249D58DD59691AD9E05C02048C104F9FC9"
   },
   "QualityAssurance": {
-    "ExactHashStatus": "ScopedPassed",
-    "ArtifactHashBound": true,
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "FABE7358247F165BF4035651B88C14F9E6DB5E08AE61DA7B8444681D54465938",
-    "Platform": "Windows11 24H2",
-    "AccountType": "High100 plus scoped Medium125 and mixed-DPI",
-    "Culture": [
+    "EvidenceSha256": "A80817FF811904BA0457160CF370478E4E6BBE473EF769C79018B72422CAACCC",
+    "ExactHashStatus": "ScopedPassed",
+    "All21Acceptance": "Partial",
+    "FullRuntimePass": false,
+    "AtomicRestore": false,
+    "IndependentReview": "NotReviewed",
+    "AccountType": "AdminElevated",
+    "DpiPercent": 100,
+    "Locales": [
       "vi-VN",
       "en-US"
     ],
-    "NetworkMode": "Offline",
-    "DpiPercent": 100,
-    "Scope": "Exact3414 W11 24H2 scoped offline QA: bilingual High100 dashboard/Assistant/ResultCenter, GUI Stop and normal report, PDF-layout and typed JSON/XML review; bilingual Medium125 dashboard/Assistant/ResultCenter and Tab/MSAA; six packaged Machine inert-folder restore cases with worker hashes/env/ACL/native exits/decision/journal/no-clobber; recovered direct Machine report timeline via production HMAC reader and broker/bridge/worker0 (prior entry/host exits unavailable, PDF descendants unaccepted); Medium EN mixed-DPI100->125->100 dashboard3frame physical move/resize/Tab/MSAA return tour, task/dashboard/launcher0 and fresh lab cleanup. No all-OS/theme/LAN, real licensing changes, arbitrary backup selection, diskfull/crash/powerloss, atomic rollback, external security review, entitlement-ground-truth or full-runtime acceptance. Published Online knowledge1.36 is preserved; predecessor EXE Online UI QA is not transferred.",
-    "All21Acceptance": "Partial",
-    "AdditionalScopedDpiPercent": 125,
-    "MixedDpiTour": [
-      100,
-      125,
-      100
-    ]
+    "RestoreObservationStatus": "Partial: product outcomes6/6, complete process graphs4/6; Mismatch/Extra incomplete"
   },
   "IndependentSecurityReview": {
     "Status": "NotReviewed",
     "CriticalHighClaimAllowed": false
   },
   "Packaging": {
-    "Revision": "20261207-resultcenter-3414-scoped",
-    "BuiltExecutableUnchangedByPackaging": true,
-    "PrivateEvidenceNotPublicAssets": true,
+    "Revision": "20261208-roadmap-0c0d-scoped-notes-r2",
     "ContextFile": "PACKAGING-CONTEXT.json",
     "SignatureFile": "PACKAGING-CONTEXT.json.p7s"
   },
   "PublicationState": "VerificationRecordedSeparately",
   "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed.",
-  "PreviousPublicUpdateDate": "2026-12-01"
+  "PreviousPublicUpdateDate": "2026-12-07"
 }

@@ -1,3 +1,22 @@
+﻿# VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống
+
+Published predecessor: 07/12/2026 (2026-12-07); first v5.0 release: 08/09/2026.
+Published artifact SHA256: 341407503BAF8423E36F7F2280D41C6A0DC8245AB970214B03FAB9599EA0FDF7.
+CURRENT-RELEASE.json / QA-EVIDENCE.json bind that predecessor only.
+This development branch has no new executable acceptance. ALL21 Partial;
+IndependentSecurityReview=NotReviewed; AtomicRestore=false; FullRuntimePass=false.
+Official Self-Signed / ManagedSigned is not public-CA/EV/Store trust.
+
+Release page: https://thanhvietithopnghia-rgb.github.io/VietLicenSure/
+Download: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe
+Bugs: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose
+Discussions: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/discussions
+Private security reports: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new
+
+## Archived predecessor documentation
+
+Dates and acceptance statements below describe historical artifacts, not this branch.
+
 # VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống
 
 Published baseline: 01/12/2026 (2026-12-01); first v5.0 release: 08/09/2026.
@@ -29,7 +48,7 @@ Cập nhật bảo trì 08/11/2026: chặn đích phục hồi chồng lấn; b�
 Trang công khai:
 https://thanhvietithopnghia-rgb.github.io/VietLicenSure/
 
-## v5.0 — cập nhật 01/12/2026 (phát hành lần đầu 08/09/2026)
+## v5.0 — cập nhật 07/12/2026 (phát hành lần đầu 08/09/2026)
 
 - Bản bảo trì v5.0 đã phát hành ngày 21/11/2026 gồm tiền kiểm khôi phục toàn kế hoạch có xác thực, kiểm soát tác vụ/dịch vụ, nguồn bằng chứng thận trọng, giới hạn duyệt/plugin, lịch sử tài sản và bảo vệ ghi đồng thời, xuất báo cáo ngữ nghĩa, ResultCenter gắn với cài đặt và giải thích chỉ đọc Việt–Anh. ALL21 vẫn PARTIAL: ground truth giấy phép/subscription, chứng từ bền vững, RBAC cá nhân, quy mô LAN thực tế, UI E2E đầy đủ và DPI/đa màn hình rộng chưa được nghiệm thu. Independent review vẫn NotReviewed; không suy ra public trust hay zero Critical/High.
 - Bản bảo trì UI/Trợ lý bổ sung reflow thẻ, ngữ cảnh vai trò/màn hình/Build ID, tải tri thức và giấy phép nền có hủy, phục hồi cửa sổ và vùng nút Enterprise cố định. Trạng thái phát hành theo manifest/chữ ký của đúng EXE và QA artifact-bound, không theo ngày tri thức; DPI/đa màn hình vật lý rộng vẫn NotEstablished.
