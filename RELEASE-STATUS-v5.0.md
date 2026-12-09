@@ -1,19 +1,21 @@
 # VietLicenSure v5.0 - Official Self-Signed
 
-Maintenance update 2026-12-09. Build 5.0-production-20261209-r5.
-EXE SHA-256 C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D; 996544 bytes.
-Tested source 2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5; signed bundle 6b625a08913f944c0fba539c549f03dcecf05e01.
+Maintenance update 2026-12-09; Build 5.0-production-20261209-r6.
+EXE SHA-256 C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768; 996544 bytes.
+Tested source 41ff86c3ef090cb089ca83bdf7cd4e2bf202816c; signed bundle 75261f922b1d5cdf17d5838f2f7dd02f7fa54b43.
 
-Compliance fix: report age/future timestamps fail closed; complete coverage requires actual source evidence, not Administrator status. Registry/Appx/profile/shortcut/portable and bounded native-process observations are retained; missing or bounded scope is Partial with unknown counters null. Windows/Office provider observations do not prove all installations or legal entitlement. Client/fleet conversion rejects incomplete evidence. New read-only recovery inspector supports schema1/2 but never authenticates or replays a journal. Supplied-label accuracy tooling is not measured field accuracy. Module extraction retains contracts; further refactoring remains a roadmap.
+ReviewFix: critical compliance freshness and evidence contracts fail closed; bounded source coverage remains Partial with unknown counters null. Supplied-label synthetic accuracy tools are not field accuracy or verified entitlement. The source-only recovery inspector never authenticates or replays a journal.
 
-Scoped NEW-hash QA: W11 24H2 offline AdminElevated100 VI/EN Dashboard, Assistant two cycles, Result Center four integrity cases, GUI Stop and normal JSON/XML/HTML/PDF reports.18 UI frames and62 PDF pages inspected;28760 typed JSON/XML nodes compared. Root traversal and inventory coverage remain limited. Source regressions and synthetic P1 controls remain source-only. No predecessor runtime or restore QA transferred.
+Own-hash scoped QA only: W11 24H2 offline AdminElevated100 VI/EN, 18 UI frames, 62 PDF pages, 28760 typed JSON/XML nodes; authenticated inert Machine Folder Missing/Exact/Mismatch/Partial/Extra/WrongType six outcomes and 12 initial/final full process graphs. This does not establish real licensing changes or full-machine inventory. Earlier startup and graph-reader failures remain preserved privately, followed by corrected observation review; no product-case replay or predecessor QA transfer.
 
-All21 Partial; FullRuntimePass=false; AtomicRestore=false; independent security review NotReviewed. No new-hash restore/enterprise UI/LAN/all-OS/theme/Medium125/mixed-DPI/packaged Online UI/full backup selection/real licensing change/diskfull/crash/powerloss/atomic rollback/entitlement-ground-truth or field accuracy acceptance. No zero Critical/High claim. Not every PDF cell/string or licensing estate was reviewed.
+Low cosmetic finding retained: Vietnamese PDF page1 long small-uppercase branding line touches/partly intersects the Offline badge border. Main title, identity, body, scope warnings and footer remain readable. No zero-overlap claim.
 
-Actual elevated build r3 native0/full verifier0errors3warnings; immutable accepted EXE, runtime, signature and timestamp. Metadata-only UpdateNotesOverlay regroups all22 original notes into20 perlocale, retaining every original text in order; only Changes and detached CMS differ. Original signed pair is embedded in the new pinned signed outer context. Immutable private source/as-built inputs are unchanged.
+All21 Partial; FullRuntimePass=false; AtomicRestore=false; independent security review NotReviewed. No fleet/field accuracy, ground truth, all-OS/theme/DPI/account matrix, packaged Online UI, real licensing change, crash/power-loss/disk-full, atomic rollback, zero Critical/High or all-cell review claim.
 
-Fresh cleanup perlocale and independent host readback: temporary trust/users/tasks/taskcache/AutoLogon/files/processes absent; VM Off/offline, valid unattached VHD, Default1920x1200.
+Actual elevated owner build r2 native0/full verifier0 errors3 warnings retained. EXE, embedded payload, runtime, Authenticode/timestamp and original signed update pair are byte-identical. Each locale has 6 original update notes within production limits (20 entries/400 characters); NO UpdateNotesOverlay or update re-signing. Metadata-only signed outer wrapper, not a new runtime test.
 
-Official Self-Signed / ManagedSigned: self-issued pinned signer; SmartScreen may warn; NOT public-CA/EV/Store. Host Authenticode UnknownError is retained; disposable guest managed trust was removed by checkpoint restore. Do not disable protections or install roots to suppress warnings.
+Cleanup manager/probe/fresh independent host readback native0: temporary trust/users/tasks/AutoLogon/files/processes absent; VM Off/offline, valid unattached VHD, baseline/video Default1920x1200 restored. Unavailable original outer tool sessions are not fabricated.
 
-Independent published reference-only Online knowledge1.37 is preserved; no new EXE Online UI acceptance transferred. Updates require explicit user action. Full source359 and raw QA remain PRIVATE. Public source is the approved proprietary12-file partial subset, not open source. Run VERIFY-PACKAGING.ps1. Publication/download/CI/Pages/local promotion verification is separate and not yet asserted.
+Official Self-Signed / ManagedSigned: self-issued pinned signer; SmartScreen may warn; NOT public-CA/EV/Store. Host Authenticode UnknownError retained. Do not disable protections or install roots to suppress warnings.
+
+Independent reference-only Online knowledge1.37.0 preserved; no predecessor Online UI evidence transferred. Updates require explicit user action. Full source364, keys and raw QA remain PRIVATE. Public proprietary controlled partial-source17 is 16 exact final-bundle files plus curated README, not open source; license unchanged. Run VERIFY-PACKAGING.ps1. Publication/download/CI/Pages/Online/local promotion are recorded separately and not yet asserted.

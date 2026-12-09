@@ -19,7 +19,7 @@
                                        "hashes":  [
                                                       {
                                                           "alg":  "SHA-256",
-                                                          "content":  "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D"
+                                                          "content":  "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768"
                                                       }
                                                   ],
                                        "licenses":  [
@@ -32,11 +32,11 @@
                                        "properties":  [
                                                           {
                                                               "name":  "tool:buildId",
-                                                              "value":  "5.0-production-20261209-r5"
+                                                              "value":  "5.0-production-20261209-r6"
                                                           },
                                                           {
                                                               "name":  "tool:sourceSnapshotCommit",
-                                                              "value":  "2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5"
+                                                              "value":  "41ff86c3ef090cb089ca83bdf7cd4e2bf202816c"
                                                           },
                                                           {
                                                               "name":  "tool:releaseStatus",

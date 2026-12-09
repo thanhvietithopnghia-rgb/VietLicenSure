@@ -1,10 +1,10 @@
 {
   "SchemaVersion": "1.0",
-  "ArtifactSha256": "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D",
+  "ArtifactSha256": "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
   "ArtifactSize": 996544,
-  "BuildId": "5.0-production-20261209-r5",
-  "SourceSnapshot": "2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5",
-  "BundleCommit": "6b625a08913f944c0fba539c549f03dcecf05e01",
+  "BuildId": "5.0-production-20261209-r6",
+  "SourceSnapshot": "41ff86c3ef090cb089ca83bdf7cd4e2bf202816c",
+  "BundleCommit": "75261f922b1d5cdf17d5838f2f7dd02f7fa54b43",
   "ExactHashStatus": "ScopedPassed",
   "All21Acceptance": "Partial",
   "FullRuntimePass": false,
@@ -15,7 +15,7 @@
     "Errors": 0,
     "Warnings": 3,
     "ActualElevatedChild": true,
-    "Scope": "Accepted owner r3 build; no rerun"
+    "Scope": "Accepted owner r2 build; no rerun"
   },
   "BasicQa": {
     "Platform": "W11 24H2",
@@ -26,17 +26,45 @@
       "vi-VN",
       "en-US"
     ],
-    "Accepted": "Dashboard, Assistant 2 cycles, Result Center 4 integrity cases, GUI Stop and normal report;18 UI frames,62 PDF pages,28760 typed nodes;fresh lab cleanup",
-    "SourceReceiptSha256": "4CC57D48AAF8F48B037B82EF1E8DEA13ED3E233015AFE14F3A878B952EFE4633"
+    "UiFrames": 18,
+    "PdfPages": 62,
+    "TypedNodes": 28760,
+    "SourceReceiptSha256": "A00339D124D8A9FE7B7B9E8A9BB98E76E9F8FB57EAAB9380B8EE66CEF4B05298",
+    "KnownVisualFindings": [
+      {
+        "Id": "BasicPdfViBrandBadgeAdjacency",
+        "Severity": "LowCosmetic",
+        "Scope": "Vietnamese PDF page1 branding line only",
+        "Observation": "End of the long small-uppercase Vietnamese brand line touches/partly intersects the Offline badge border. Main report title, report identity, body tables, scope warnings and footer remain readable. No zero-overlap claim is made.",
+        "Disposition": "Recorded as non-blocking for this scoped Basic100 gate; carry into release limitations/follow-up. No source change or new artifact was made to conceal it."
+      }
+    ]
   },
   "InertMachineFolderQa": {
-    "ProductCasesExecutedOnce": [],
-    "CompleteProcessGraphAccepted": [],
+    "ProductCasesExecutedOnce": [
+      "Missing",
+      "Exact",
+      "Mismatch",
+      "Partial",
+      "Extra",
+      "WrongType"
+    ],
+    "CompleteProcessGraphAccepted": [
+      "Missing",
+      "Exact",
+      "Mismatch",
+      "Partial",
+      "Extra",
+      "WrongType"
+    ],
     "CompleteProcessGraphIncomplete": [],
-    "ObservationStatus": "NotRunForThisArtifact",
-    "FullSixCaseProcessGraphPass": false,
+    "ObservationStatus": "OwnArtifactAuthenticatedInertFolderMachineSixCasesScopedPassed",
+    "FullSixCaseProcessGraphPass": true,
+    "InitialAndFinalGraphCount": 12,
     "OriginalFailuresPreserved": true,
-    "NoProductReplay": true
+    "NoProductReplay": true,
+    "EvidenceSha256": "9C3085EAE3775A782F980C5F8C69363714C1160AAEF23635F33AF6E553516EFC",
+    "Scope": "Authenticated privileged Machine-scope inert folder only; no real licensing or full-machine inventory acceptance"
   },
   "Cleanup": {
     "GuestProbeNativeExit": 0,
@@ -47,14 +75,24 @@
     "VhdValidUnattached": true,
     "TemporaryTrustUsersTasksAutologonFilesProcessesAbsent": true,
     "Video": "Default1920x1200",
-    "FinalReadbackSha256": "853B35B7227B8F990B88FAE4129BBDCFB570DC147525F243D328A9DE3CA62F6B"
+    "FinalReadbackSha256": "A8DA445352B527C24C3748358DBE49C866380A20E754B66367838331EE73AE51"
   },
   "Online": {
     "PublishedKnowledgeVersion": "1.37.0",
     "PreservePublishedKnowledge": true,
     "NoPredecessorOnlineUiEvidenceTransferred": true
   },
-  "Unaccepted": "No new-hash restore/enterprise-UI/LAN/all-OS/theme/Medium125/mixed-DPI/packaged Online UI/crash/diskfull/powerloss/atomic rollback/field accuracy or independent review acceptance. P1 recovery inspector is read-only/source-only and never replays or authenticates a journal; measurement uses supplied labels, not verified ground truth. No prior 0C0D restore evidence transferred.",
+  "Unaccepted": "No full-runtime, atomic rollback, fleet/field accuracy, verified entitlement, topology matrix, all-OS/theme/DPI/account matrix, packaged Online UI, real licensing change, crash/power-loss/disk-full or external security review acceptance. Cosmetic Vietnamese PDF brand/badge adjacency retained. Source-only recovery inspector never authenticates or replays a journal.",
   "Trust": "Official Self-Signed / ManagedSigned; self-issued; SmartScreen may warn; not public-CA/EV/Store.",
-  "Utc": "2026-12-09T03:01:04.471464+00:00"
+  "PrivateReceiptHashes": {
+    "owner-build-r2\\status.json": "7AAC0E925C2B975393900D6C216A790BFD305EB58FFF2573D4D7F87B065C35A4",
+    "build-r2-independent\\identity.json": "645D431BA1B682D04FD669F410A4B00A7BCB7D586A845CA79C6AD173293F5DB1",
+    "artifact-qa-c273-r1\\BASIC100-SCOPED-ACCEPTED.json": "A00339D124D8A9FE7B7B9E8A9BB98E76E9F8FB57EAAB9380B8EE66CEF4B05298",
+    "priv-restore-c273-r1\\independent-review-r2.json": "5A56608E73776ABB16BF17266F54C57080741587A28346BAFF0589A98D07DB01",
+    "priv-restore-c273-r1\\full-processgraphs-independent-r2.json": "6F9805A873E8930C5D9D8754D473977FD694B2762A9874E7840AD2541282A263",
+    "priv-restore-c273-r1\\cleanup-host-independent-r2.json": "A8DA445352B527C24C3748358DBE49C866380A20E754B66367838331EE73AE51",
+    "priv-restore-c273-r1\\postcase-adapter-audit-r2.json": "A43771258C70C80A1A4A396A49E565ED1C635A62233FE5D026E1B58B3504D61E"
+  },
+  "Published": false,
+  "Utc": "2026-12-09T12:31:35.345104+00:00"
 }

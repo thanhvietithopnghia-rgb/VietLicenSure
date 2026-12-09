@@ -3,7 +3,7 @@
     "ToolVersion":  "5.0",
     "ReleaseVersion":  "5.0",
     "ReleaseBuildDate":  "2026.12.09",
-    "ReleaseLabel":  "5.0-official-self-signed-20261209-r5",
+    "ReleaseLabel":  "5.0-official-self-signed-20261209-r6",
     "ReleaseStatus":  "OfficialSelfSigned",
     "PrimaryFileName":  "VietLicenSure-v5.0.exe",
     "RuntimeArchitecture":  "Auto: x64 on Windows 64-bit; x86 on Windows 32-bit",
@@ -12,7 +12,7 @@
                           "FileName":  "VietLicenSure-v5.0.exe",
                           "Architecture":  "AnyCPU",
                           "RuntimeArchitecture":  "Auto: x64 on Windows 64-bit; x86 on Windows 32-bit",
-                          "Sha256":  "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D",
+                          "Sha256":  "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
                           "AuthenticodeStatus":  "UnknownError",
                           "AuthenticodeSigner":  "CN=Thanh Viet - VietLicenSure Code Signing",
                           "AuthenticodeThumbprint":  "575AFB8891CD8505DB9D0A733A6E5D1CEEE3FA62",
@@ -40,7 +40,7 @@
                  "FileName":  "SBOM.cdx.json",
                  "Format":  "CycloneDX",
                  "SpecVersion":  "1.5",
-                 "Sha256":  "E40F5AEE52429235B91B8A96B5B8686CA6AAB506EE7556C410AAF564DB051875"
+                 "Sha256":  "8C42F64DBAE39D889BD83FA5AD2F20DD448EC5B40FA16AF7D75098881F543344"
              },
     "PayloadCount":  76,
     "IntegrityFileCount":  74,
@@ -51,10 +51,10 @@
                                "ResourceCount":  1,
                                "PayloadCount":  76,
                                "HeaderBytes":  632,
-                               "SourceBytes":  4407986,
-                               "BundleBytes":  4408618,
-                               "EmbeddedBytes":  882046,
-                               "SavedBytes":  3525940,
+                               "SourceBytes":  4407480,
+                               "BundleBytes":  4408112,
+                               "EmbeddedBytes":  881770,
+                               "SavedBytes":  3525710,
                                "SavingsPercent":  79.99,
                                "MaximumPayloadBytes":  8388608,
                                "MaximumPayloadDataBytes":  16777216,
@@ -116,7 +116,7 @@
     "ApplicationUpdateVerification":  "Pinned detached-CMS manifest + fixed GitHub HTTPS allowlist + declared size + SHA-256 + mandatory pinned Authenticode signer for stable + rollback",
     "OfficialBuildProvenance":  {
                                     "State":  "Official",
-                                    "BuildId":  "5.0-production-20261209-r5",
+                                    "BuildId":  "5.0-production-20261209-r6",
                                     "ManifestFile":  "OFFICIAL-PROVENANCE-v1.json",
                                     "SignatureFile":  "OFFICIAL-PROVENANCE-v1.json.p7s",
                                     "VerificationUrl":  "https://thanhvietithopnghia-rgb.github.io/VietLicenSure/#verify-official-build",
@@ -134,7 +134,7 @@
     "CompatibilityCatalogSchemaVersion":  "1.1",
     "CompatibilityCatalogVersion":  "1.1.5.0",
     "CompatibilityCatalogReviewedAtUtc":  "2026-11-10T06:57:02.0000000Z",
-    "CompatibilityCatalogAgeDays":  28,
+    "CompatibilityCatalogAgeDays":  29,
     "CompatibilityCatalogHealth":  "Fresh",
     "CompatibilityCatalogFresh":  true,
     "CompatibilityCatalogReviewWarningAgeDays":  30,
@@ -179,7 +179,7 @@
     "SoftwareLicenseCatalogGeneratedAtUtc":  "2026-11-27T06:17:31Z",
     "SoftwareLicenseCatalogFreshnessStatus":  "Fresh",
     "SoftwareLicenseCatalogFreshForDecisiveEvidence":  true,
-    "SoftwareLicenseCatalogAgeDays":  11.781,
+    "SoftwareLicenseCatalogAgeDays":  12.083,
     "SoftwareLicenseCatalogFreshnessWarningAgeDays":  30,
     "SoftwareLicenseCatalogFreshnessMaximumAgeDays":  45,
     "SoftwareLicenseCatalogProductRules":  96,
@@ -450,5 +450,5 @@
                              "Status":  "NotClaimed",
                              "Reason":  "Launcher la managed IL; CSC khong tao CFG instrumentation/load-config native. Khong gan co GUARD_CF gia."
                          },
-    "BuiltAtUtc":  "2026-12-09T01:02:51.2358152Z"
+    "BuiltAtUtc":  "2026-12-09T08:17:10.0671756Z"
 }

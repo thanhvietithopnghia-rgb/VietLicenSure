@@ -1,4 +1,12 @@
-﻿Current publication: 2026-12-08, EXE SHA-256 0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7. Its scoped acceptance is recorded by CURRENT-RELEASE.json and QA-EVIDENCE.json. The new compliance-fix source is not built, signed or released and receives no transferred acceptance. Older maintenance notes and version headings below are historical.
+﻿# VietLicenSure — Lịch sử / Version history
+
+CURRENT-RELEASE.json and RELEASE-STATUS-v5.0.md define the current release identity and accepted scope.
+QA-EVIDENCE.json applies only to the exact executable hash it names.
+Các mục dưới đây là lịch sử, không thay thế hồ sơ hiện hành. First v5.0: 08/09/2026.
+
+## Archived predecessor documentation
+
+The following archived entries are historical records, not current artifact authority.
 
 ## Published predecessor and packaging dates
 
@@ -6,14 +14,14 @@ First v5.0 release date: 08/09/2026. Packaging metadata correction: 29/11/2026. 
 
 # VietLicenSure — System License Inspection and Management Software Version History
 
-This document summarizes the core changes in every recorded version, from the first release through the current v5.0 technical release. The current published v5.0 artifact is dated December 8, 2026 (08/12/2026); the public version remains v5.0.
+This document summarizes the core changes in every recorded version, from the first release through the current v5.0 technical release. The published maintenance entry records December 9, 2026 (09/12/2026); the public version remains v5.0.
 
 November 8 maintenance: overlapping restore-target rejection and honest service-failure reporting; Windows SID authorization at Enterprise boundaries and protected-policy provisioning; durable asset document content with integrity-checked export; isolated plugin-audit worker with a hard parent deadline. A general delegated-user broker and full 21-function/fleet acceptance are not enabled or claimed. Administration still requires the appropriate Windows token. New runtime claims require evidence bound to the new EXE hash.
 
 Public product page:
 <https://thanhvietithopnghia-rgb.github.io/VietLicenSure/>
 
-## v5.0 — updated December 8, 2026 (first released September 8, 2026)
+## v5.0 — updated December 9, 2026 (first released September 8, 2026)
 
 - The v5.0 maintenance published on November 21, 2026 includes authenticated whole-plan recovery preflight, service/job authorization, conservative evidence lineage, bounded traversal/plugins, asset history and concurrent-write guards, semantic exports, installation-linked ResultCenter and grounded read-only VI/EN explanations. ALL21 remains PARTIAL: actual license/subscription ground truth, durable attachment content, individual RBAC, production LAN scale, full UI E2E and broad DPI/multi-monitor acceptance remain unestablished. Independent review is NotReviewed; public trust and zero Critical/High findings are not inferred.
 - The UI/Assistant maintenance adds card reflow, role/screen/Build ID context, cancellable background knowledge and licensing loads, window recovery and pinned Enterprise actions. Release status follows the exact EXE manifest/signature and artifact-bound QA, not the knowledge date; broad physical DPI/multi-monitor acceptance remains NotEstablished.

@@ -85,3 +85,5 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\VERIFY-RELEASE-H
 ```
 
 Verifier phải dừng phát hành nếu tên, URL, phiên bản, ngày, file chính, tài liệu bắt buộc hoặc phạm vi ngoại lệ legacy bị lệch.
+
+Current publication 09/12/2026. CURRENT-RELEASE.json defines exact artifact authority, not historical branch prose.

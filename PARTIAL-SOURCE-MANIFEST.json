@@ -5,85 +5,118 @@
   "OpenSource": false,
   "License": "PARTIAL-SOURCE-LICENSE.txt",
   "ProductVersion": "v5.0",
-  "ArtifactSha256": "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D",
-  "TestedSourceSnapshot": "2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5",
-  "ProvenanceBundle": "6b625a08913f944c0fba539c549f03dcecf05e01",
+  "ArtifactSha256": "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
+  "TestedSourceSnapshot": "41ff86c3ef090cb089ca83bdf7cd4e2bf202816c",
+  "ProvenanceBundle": "75261f922b1d5cdf17d5838f2f7dd02f7fa54b43",
   "IndependentReviewStatus": "NotReviewed",
   "ExternalValidity": "NotEstablished",
-  "FileCount": 12,
+  "FileCount": 17,
+  "PublicMetadataBaseCommit": "c135d8bd7e913e2286e533493634a70f27b59d6c",
+  "DisclosureState": "BoundVerifiedStagingNotPublished",
+  "ArtifactBindingScope": "Current signed artifact identity; scoped QA only; publication verified separately",
+  "SourceMemberMap": {
+    "partial-source/compliance/Tool-ComplianceEvidence.ps1": "Tool-ComplianceEvidence.ps1",
+    "partial-source/compliance/VERIFY-COMPLIANCE-EVIDENCE.ps1": "VERIFY-COMPLIANCE-EVIDENCE.ps1",
+    "partial-source/measurement/ACCURACY-DATASET-CONTRACT.md": "maintenance/ACCURACY-DATASET-CONTRACT.md",
+    "partial-source/measurement/Measure-LicenseAccuracy.ps1": "maintenance/Measure-LicenseAccuracy.ps1",
+    "partial-source/measurement/fixtures/synthetic-example.json": "test/fixtures/accuracy-synthetic-example.json",
+    "partial-source/reporting/REPORT-SCHEMA-v1.6.md": "REPORT-SCHEMA-v1.6.md",
+    "partial-source/reporting/REPORT-VIEWER-POLICY-v1.md": "REPORT-VIEWER-POLICY-v1.md",
+    "partial-source/reporting/Tool-OfflinePolicy.ps1": "Tool-OfflinePolicy.ps1",
+    "partial-source/reporting/Tool-ReportSchema.ps1": "Tool-ReportSchema.ps1",
+    "partial-source/schemas/asset-registry-schema-v1.0.json": "asset-registry-schema-v1.0.json",
+    "partial-source/schemas/detection-finding-schema-v1.0.json": "detection-finding-schema-v1.0.json",
+    "partial-source/verifiers/SYNC-RELEASE-PAGES.ps1": "SYNC-RELEASE-PAGES.ps1",
+    "partial-source/verifiers/VERIFY-NO-SIGNING-SECRETS.ps1": "VERIFY-NO-SIGNING-SECRETS.ps1",
+    "partial-source/verifiers/VERIFY-PAGES-RESPONSIVE.mjs": "VERIFY-PAGES-RESPONSIVE.mjs",
+    "partial-source/verifiers/VERIFY-PAGES.ps1": "VERIFY-PAGES.ps1",
+    "partial-source/verifiers/VERIFY-REPORT-SCHEMA.ps1": "VERIFY-REPORT-SCHEMA.ps1"
+  },
   "Files": [
     {
       "Path": "partial-source/README.md",
-      "Size": 3131,
-      "Sha256": "494353DE2EFDE5F9FD2F7B537E7062962032DD06A8577DB923A04F8C47EF3CF2",
-      "Category": "DisclosureDocumentation"
+      "Size": 1621,
+      "Sha256": "8D461D23B1A70B3C0AAD02E3381C8A69465F0777BB4DABC47CBC3D48B49EF393"
+    },
+    {
+      "Path": "partial-source/compliance/Tool-ComplianceEvidence.ps1",
+      "Size": 16681,
+      "Sha256": "A5954E736E16263D9A129D589EF160B32B94A8354C3E3F7E12C13298B8663CC8"
+    },
+    {
+      "Path": "partial-source/compliance/VERIFY-COMPLIANCE-EVIDENCE.ps1",
+      "Size": 6442,
+      "Sha256": "3627E5C56E38446ED0622C5500C416F4E3372EA3D3CD52523DE3F7AB34B293FD"
+    },
+    {
+      "Path": "partial-source/measurement/ACCURACY-DATASET-CONTRACT.md",
+      "Size": 1897,
+      "Sha256": "00B8CE5633AF257CD357B5D2D801FC9047AF67DBE4F3AA1F5DEC965F95EA537E"
+    },
+    {
+      "Path": "partial-source/measurement/Measure-LicenseAccuracy.ps1",
+      "Size": 4078,
+      "Sha256": "F4276F6FB5A37CD0F4DFE7BABBF40D9D8E7AE58BF8E04E4550BF6DF1D2A6CA8D"
+    },
+    {
+      "Path": "partial-source/measurement/fixtures/synthetic-example.json",
+      "Size": 4987,
+      "Sha256": "439F63F945A07994726E17D2D6476DF48408D004550A78824FC35562FFDC9D1D"
     },
     {
       "Path": "partial-source/reporting/REPORT-SCHEMA-v1.6.md",
       "Size": 14156,
-      "Sha256": "0B612B0CBD7844DB7566F9F238E51AE8F778CB0A8F6E058A87154198C61E51C9",
-      "Category": "ReportingPolicy"
+      "Sha256": "0B612B0CBD7844DB7566F9F238E51AE8F778CB0A8F6E058A87154198C61E51C9"
     },
     {
       "Path": "partial-source/reporting/REPORT-VIEWER-POLICY-v1.md",
       "Size": 1310,
-      "Sha256": "0034ADB471F96497EA5C88D73EA7FC1A8E69A280AF240B305F97E27797F7F87B",
-      "Category": "ReportingPolicy"
+      "Sha256": "0034ADB471F96497EA5C88D73EA7FC1A8E69A280AF240B305F97E27797F7F87B"
     },
     {
       "Path": "partial-source/reporting/Tool-OfflinePolicy.ps1",
       "Size": 7125,
-      "Sha256": "EA4918D09B665453B1312493652E554EDBA0DCF07263EE2D1FAB6E702B8B0210",
-      "Category": "ReportingPolicy"
+      "Sha256": "EA4918D09B665453B1312493652E554EDBA0DCF07263EE2D1FAB6E702B8B0210"
     },
     {
       "Path": "partial-source/reporting/Tool-ReportSchema.ps1",
       "Size": 12343,
-      "Sha256": "A3DBAB1C6C0A17FDD89F17CA726955262370467FCC7A8483C38C10E6618F227A",
-      "Category": "ReportingPolicy"
+      "Sha256": "A3DBAB1C6C0A17FDD89F17CA726955262370467FCC7A8483C38C10E6618F227A"
     },
     {
       "Path": "partial-source/schemas/asset-registry-schema-v1.0.json",
       "Size": 7174,
-      "Sha256": "8ABDED2018698B533A217FB7BEB9D2DFA387A1DE7760DE13A8B636D3D676ED51",
-      "Category": "PublicSchema"
+      "Sha256": "8ABDED2018698B533A217FB7BEB9D2DFA387A1DE7760DE13A8B636D3D676ED51"
     },
     {
       "Path": "partial-source/schemas/detection-finding-schema-v1.0.json",
       "Size": 1734,
-      "Sha256": "1DCFF8D7DFA2D5C7488F81C3B3127344CD84523E97D5C0EBB36313CA95E44EB7",
-      "Category": "PublicSchema"
+      "Sha256": "1DCFF8D7DFA2D5C7488F81C3B3127344CD84523E97D5C0EBB36313CA95E44EB7"
     },
     {
       "Path": "partial-source/verifiers/SYNC-RELEASE-PAGES.ps1",
       "Size": 3555,
-      "Sha256": "E532D6123FD2D387A16C1A8888396B5A054B412E6FF3A97C24CADC5A424B2007",
-      "Category": "DocumentationVerifier"
+      "Sha256": "E532D6123FD2D387A16C1A8888396B5A054B412E6FF3A97C24CADC5A424B2007"
     },
     {
       "Path": "partial-source/verifiers/VERIFY-NO-SIGNING-SECRETS.ps1",
       "Size": 2582,
-      "Sha256": "35E209F8FF9A6525527F8E6007816E689609B145C91116F16BFCE40EA260B0D6",
-      "Category": "DocumentationVerifier"
-    },
-    {
-      "Path": "partial-source/verifiers/VERIFY-PAGES.ps1",
-      "Size": 13632,
-      "Sha256": "2855D6C99E6F57CC02FF6310BD1EC8CA37ECE110F2FB4D51ADE3E09C198F186B",
-      "Category": "DocumentationVerifier"
+      "Sha256": "35E209F8FF9A6525527F8E6007816E689609B145C91116F16BFCE40EA260B0D6"
     },
     {
       "Path": "partial-source/verifiers/VERIFY-PAGES-RESPONSIVE.mjs",
       "Size": 4783,
-      "Sha256": "C8EF9C2FC12EBDD0CE76CB8213D9269128D9293B5F6FB59238ECC341B1FE8C71",
-      "Category": "DocumentationVerifier"
+      "Sha256": "C8EF9C2FC12EBDD0CE76CB8213D9269128D9293B5F6FB59238ECC341B1FE8C71"
+    },
+    {
+      "Path": "partial-source/verifiers/VERIFY-PAGES.ps1",
+      "Size": 13632,
+      "Sha256": "2855D6C99E6F57CC02FF6310BD1EC8CA37ECE110F2FB4D51ADE3E09C198F186B"
     },
     {
       "Path": "partial-source/verifiers/VERIFY-REPORT-SCHEMA.ps1",
       "Size": 54590,
-      "Sha256": "4D4C77DF867489FBAB917846D545C7C39BC1C56CC8361D5DC2745446F774AFD3",
-      "Category": "DocumentationVerifier"
+      "Sha256": "4D4C77DF867489FBAB917846D545C7C39BC1C56CC8361D5DC2745446F774AFD3"
     }
-  ],
-  "PublicMetadataBaseCommit": "9df9212ff0940f72bb219317099e5bf005eb048a"
+  ]
 }

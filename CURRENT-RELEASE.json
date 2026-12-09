@@ -10,11 +10,11 @@
   "ReleaseBuildDate": "2026-12-09",
   "PublicUpdateDate": "2026-12-09",
   "ArtifactBuildDate": "2026-12-09",
-  "BuildId": "5.0-production-20261209-r5",
+  "BuildId": "5.0-production-20261209-r6",
   "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
   "Artifact": {
     "FileName": "VietLicenSure-v5.0.exe",
-    "Sha256": "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D",
+    "Sha256": "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
     "SizeBytes": 996544,
     "AuthenticodeStatus": "OfficialSelfSigned",
     "HostAuthenticodeObservation": "UnknownError",
@@ -26,8 +26,8 @@
     "TimestampThumbprintSha1": "51D9ABDA034973D84F4266ACA48248E6B369C439"
   },
   "Source": {
-    "SourceCommit": "2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5",
-    "BundleCommit": "6b625a08913f944c0fba539c549f03dcecf05e01"
+    "SourceCommit": "41ff86c3ef090cb089ca83bdf7cd4e2bf202816c",
+    "BundleCommit": "75261f922b1d5cdf17d5838f2f7dd02f7fa54b43"
   },
   "ContentCmsSigner": {
     "SignerType": "ContentCMS",
@@ -36,7 +36,7 @@
   },
   "QualityAssurance": {
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "E16A90B334B3CE4744B3EBC0EE65657AE600983BAA685A8E04C0BA24755EA72D",
+    "EvidenceSha256": "D14801EE487D3D06AC69EC6AC6F0BF69C6BA1260B9A33696CC1BB5922B61E102",
     "ExactHashStatus": "ScopedPassed",
     "All21Acceptance": "Partial",
     "FullRuntimePass": false,
@@ -48,18 +48,18 @@
       "vi-VN",
       "en-US"
     ],
-    "RestoreObservationStatus": "NotRunForThisArtifact"
+    "RestoreObservationStatus": "OwnArtifactAuthenticatedInertFolderMachineSixCasesScopedPassed"
   },
   "IndependentSecurityReview": {
     "Status": "NotReviewed",
     "CriticalHighClaimAllowed": false
   },
   "Packaging": {
-    "Revision": "20261209-compliance-c95c-scoped-notes-r1",
+    "Revision": "20261209-reviewfix-c273-scoped-r1",
     "ContextFile": "PACKAGING-CONTEXT.json",
     "SignatureFile": "PACKAGING-CONTEXT.json.p7s"
   },
   "PublicationState": "VerificationRecordedSeparately",
   "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed.",
-  "PreviousPublicUpdateDate": "2026-12-08"
+  "PreviousPublicUpdateDate": "2026-12-09"
 }

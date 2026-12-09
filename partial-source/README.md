@@ -1,19 +1,13 @@
-# VietLicenSure v5.0 - Official Self-Signed
+# VietLicenSure v5.0 controlled source-available review kit
 
-Maintenance update 2026-12-09. Build 5.0-production-20261209-r5.
-EXE SHA-256 C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D; 996544 bytes.
-Tested source 2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5; signed bundle 6b625a08913f944c0fba539c549f03dcecf05e01.
+17 disclosed members. Proprietary source-available, NOT open source. The existing PARTIAL-SOURCE-LICENSE.txt is unchanged; no new integration, modification or redistribution rights are added.
 
-Compliance fix: report age/future timestamps fail closed; complete coverage requires actual source evidence, not Administrator status. Registry/Appx/profile/shortcut/portable and bounded native-process observations are retained; missing or bounded scope is Partial with unknown counters null. Windows/Office provider observations do not prove all installations or legal entitlement. Client/fleet conversion rejects incomplete evidence. New read-only recovery inspector supports schema1/2 but never authenticates or replays a journal. Supplied-label accuracy tooling is not measured field accuracy. Module extraction retains contracts; further refactoring remains a roadmap.
+Manifest binds current C273 executable, tested source and signed bundle. All 16 code/schema/contract/fixture members are exact bytes from the final bundle; this README is publication metadata. Full source, signing/broker/LAN core, private keys, credentials and raw QA remain private.
 
-Scoped NEW-hash QA: W11 24H2 offline AdminElevated100 VI/EN Dashboard, Assistant two cycles, Result Center four integrity cases, GUI Stop and normal JSON/XML/HTML/PDF reports.18 UI frames and62 PDF pages inspected;28760 typed JSON/XML nodes compared. Root traversal and inventory coverage remain limited. Source regressions and synthetic P1 controls remain source-only. No predecessor runtime or restore QA transferred.
+Inspection (Windows PowerShell, from this root):
 
-All21 Partial; FullRuntimePass=false; AtomicRestore=false; independent security review NotReviewed. No new-hash restore/enterprise UI/LAN/all-OS/theme/Medium125/mixed-DPI/packaged Online UI/full backup selection/real licensing change/diskfull/crash/powerloss/atomic rollback/entitlement-ground-truth or field accuracy acceptance. No zero Critical/High claim. Not every PDF cell/string or licensing estate was reviewed.
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ./VERIFY-PARTIAL-SOURCE.ps1 -Root .
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ./partial-source/compliance/VERIFY-COMPLIANCE-EVIDENCE.ps1 -SourceDirectory ./partial-source/compliance
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ./partial-source/measurement/Measure-LicenseAccuracy.ps1 -DatasetPath ./partial-source/measurement/fixtures/synthetic-example.json
 
-Actual elevated build r3 native0/full verifier0errors3warnings; immutable accepted EXE, runtime, signature and timestamp. Metadata-only UpdateNotesOverlay regroups all22 original notes into20 perlocale, retaining every original text in order; only Changes and detached CMS differ. Original signed pair is embedded in the new pinned signed outer context. Immutable private source/as-built inputs are unchanged.
-
-Fresh cleanup perlocale and independent host readback: temporary trust/users/tasks/taskcache/AutoLogon/files/processes absent; VM Off/offline, valid unattached VHD, Default1920x1200.
-
-Official Self-Signed / ManagedSigned: self-issued pinned signer; SmartScreen may warn; NOT public-CA/EV/Store. Host Authenticode UnknownError is retained; disposable guest managed trust was removed by checkpoint restore. Do not disable protections or install roots to suppress warnings.
-
-Independent published reference-only Online knowledge1.37 is preserved; no new EXE Online UI acceptance transferred. Updates require explicit user action. Full source359 and raw QA remain PRIVATE. Public source is the approved proprietary12-file partial subset, not open source. Run VERIFY-PACKAGING.ps1. Publication/download/CI/Pages/local promotion verification is separate and not yet asserted.
+Synthetic accuracy arithmetic is not field accuracy or independently verified entitlement/ground truth. Policy and bounded telemetry do not establish complete host coverage. Actual same-hash QA is scoped: bilingual offline Basic100 plus authenticated inert Machine folder six outcomes; not full-runtime or atomic restore. External security review remains NotReviewed. One low cosmetic Vietnamese PDF header brand/badge adjacency is recorded. No predecessor QA is transferred. This staged kit is not yet published; publication receipts are separate.

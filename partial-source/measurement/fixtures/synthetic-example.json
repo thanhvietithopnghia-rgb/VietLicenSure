@@ -1,0 +1,152 @@
+{
+  "SchemaVersion": "1.0",
+  "DatasetId": "public-synthetic-example",
+  "DatasetKind": "Synthetic",
+  "TrainingCaseIds": [],
+  "Rows": [
+    {
+      "CaseId": "Activation-0",
+      "Dimension": "Activation",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": true,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Activation-1",
+      "Dimension": "Activation",
+      "Partition": "Evaluation",
+      "GroundTruth": false,
+      "Prediction": false,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Activation-2",
+      "Dimension": "Activation",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": false,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Activation-3",
+      "Dimension": "Activation",
+      "Partition": "Evaluation",
+      "GroundTruth": false,
+      "Prediction": true,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Activation-4",
+      "Dimension": "Activation",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": null,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Activation-5",
+      "Dimension": "Activation",
+      "Partition": "Evaluation",
+      "GroundTruth": null,
+      "Prediction": null,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Tampering-0",
+      "Dimension": "Tampering",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": true,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Tampering-1",
+      "Dimension": "Tampering",
+      "Partition": "Evaluation",
+      "GroundTruth": false,
+      "Prediction": false,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Tampering-2",
+      "Dimension": "Tampering",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": false,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Tampering-3",
+      "Dimension": "Tampering",
+      "Partition": "Evaluation",
+      "GroundTruth": false,
+      "Prediction": true,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Tampering-4",
+      "Dimension": "Tampering",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": null,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Tampering-5",
+      "Dimension": "Tampering",
+      "Partition": "Evaluation",
+      "GroundTruth": null,
+      "Prediction": null,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Entitlement-0",
+      "Dimension": "Entitlement",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": true,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Entitlement-1",
+      "Dimension": "Entitlement",
+      "Partition": "Evaluation",
+      "GroundTruth": false,
+      "Prediction": false,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Entitlement-2",
+      "Dimension": "Entitlement",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": false,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Entitlement-3",
+      "Dimension": "Entitlement",
+      "Partition": "Evaluation",
+      "GroundTruth": false,
+      "Prediction": true,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Entitlement-4",
+      "Dimension": "Entitlement",
+      "Partition": "Evaluation",
+      "GroundTruth": true,
+      "Prediction": null,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    },
+    {
+      "CaseId": "Entitlement-5",
+      "Dimension": "Entitlement",
+      "Partition": "Evaluation",
+      "GroundTruth": null,
+      "Prediction": null,
+      "GroundTruthReference": "Synthetic fixture, not a real installation or legal entitlement"
+    }
+  ]
+}

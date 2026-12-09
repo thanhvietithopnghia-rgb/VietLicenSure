@@ -109,3 +109,5 @@ Báo cáo được lưu cục bộ trong `Desktop\BaoCao-VietLicenSure`. Bản c
 - Email và yêu cầu truy cập mã nguồn: `thanhvietit.hopnghia@gmail.com`
 
 Đọc thêm: `FAQ-NGUOI-DUNG-MOI-v5.0.md`, `HUONG-DAN.txt`, `KNOWN-LIMITATIONS-v5.0.md`, `RELEASE-NOTES-v5.0.md`, `RELEASE-VERIFICATION-v5.0.md`, `DOCUMENTATION-MAP-v5.0.md` và `LICH-SU-PHIEN-BAN.txt`. Trạng thái nghiệm thu mới nhất chỉ được duy trì tại `RELEASE-STATUS-v5.0.md`.
+
+Nguồn điều phối trạng thái phát hành chính thức: CURRENT-RELEASE.json / RELEASE-STATUS-v5.0.md; bản công khai 09/12/2026.
