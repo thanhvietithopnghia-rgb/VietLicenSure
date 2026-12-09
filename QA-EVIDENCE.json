@@ -1,10 +1,10 @@
 {
   "SchemaVersion": "1.0",
-  "ArtifactSha256": "0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7",
-  "ArtifactSize": 995008,
-  "BuildId": "5.0-production-20261208-r2",
-  "SourceSnapshot": "0cbeeff39a182945e6076ab7c8bfbbaa64dfacee",
-  "BundleCommit": "f89550791d7b64fcbe9cd00565e5aedcb80ff13f",
+  "ArtifactSha256": "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D",
+  "ArtifactSize": 996544,
+  "BuildId": "5.0-production-20261209-r5",
+  "SourceSnapshot": "2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5",
+  "BundleCommit": "6b625a08913f944c0fba539c549f03dcecf05e01",
   "ExactHashStatus": "ScopedPassed",
   "All21Acceptance": "Partial",
   "FullRuntimePass": false,
@@ -15,7 +15,7 @@
     "Errors": 0,
     "Warnings": 3,
     "ActualElevatedChild": true,
-    "Scope": "Previously accepted build r3, not re-executed during packaging"
+    "Scope": "Accepted owner r3 build; no rerun"
   },
   "BasicQa": {
     "Platform": "W11 24H2",
@@ -26,33 +26,17 @@
       "vi-VN",
       "en-US"
     ],
-    "Accepted": "Dashboard/Assistant/Result Center, GUI Stop and normal report;18 UI frames,62 PDF pages,28760 typed JSON/XML nodes;fresh lab cleanup",
-    "SourceReceiptSha256": "C3EEA3F9C2F88B736CD3F020D2D22B494ED7BDAF5B13F54F5D3975A34150CC5B"
+    "Accepted": "Dashboard, Assistant 2 cycles, Result Center 4 integrity cases, GUI Stop and normal report;18 UI frames,62 PDF pages,28760 typed nodes;fresh lab cleanup",
+    "SourceReceiptSha256": "4CC57D48AAF8F48B037B82EF1E8DEA13ED3E233015AFE14F3A878B952EFE4633"
   },
   "InertMachineFolderQa": {
-    "ProductCasesExecutedOnce": [
-      "Missing",
-      "Exact",
-      "Mismatch",
-      "Partial",
-      "Extra",
-      "WrongType"
-    ],
-    "Outcomes": "Missing restored2 inert files;Exact skipped equal folder;Mismatch/Partial/Extra/WrongType native4 failed-closed and preserved targets;schema2journal/source/coreprocessbindings verified",
-    "CompleteProcessGraphAccepted": [
-      "Missing",
-      "Exact",
-      "Partial",
-      "WrongType"
-    ],
-    "CompleteProcessGraphIncomplete": [
-      "Mismatch",
-      "Extra"
-    ],
-    "ObservationStatus": "Partial;original wrapper/native failures and unknown image/environment capture retained",
-    "NoProductReplay": true,
+    "ProductCasesExecutedOnce": [],
+    "CompleteProcessGraphAccepted": [],
+    "CompleteProcessGraphIncomplete": [],
+    "ObservationStatus": "NotRunForThisArtifact",
     "FullSixCaseProcessGraphPass": false,
-    "OriginalFailuresPreserved": true
+    "OriginalFailuresPreserved": true,
+    "NoProductReplay": true
   },
   "Cleanup": {
     "GuestProbeNativeExit": 0,
@@ -63,15 +47,14 @@
     "VhdValidUnattached": true,
     "TemporaryTrustUsersTasksAutologonFilesProcessesAbsent": true,
     "Video": "Default1920x1200",
-    "FailedGuestCheckpointRetainedPrivately": true,
-    "FinalReadbackSha256": "1B89F44882414E33367C22ABCC5C76BDB53872F8930572DE3200EF89100BF6BF"
+    "FinalReadbackSha256": "853B35B7227B8F990B88FAE4129BBDCFB570DC147525F243D328A9DE3CA62F6B"
   },
   "Online": {
     "PublishedKnowledgeVersion": "1.37.0",
     "PreservePublishedKnowledge": true,
     "NoPredecessorOnlineUiEvidenceTransferred": true
   },
-  "Unaccepted": "No all-OS/theme/LAN/DPI125/Medium/mixed-DPI/new packaged Online UI/full backup selection/real licensing changes/diskfull/crash/powerloss/atomicrollback/entitlement ground truth or independent security review acceptance. Source-only fault/regression results remain source-only.",
-  "Trust": "Official Self-Signed / ManagedSigned; self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store-signed.",
-  "Utc": "2026-12-08T09:17:50.808534+00:00"
+  "Unaccepted": "No new-hash restore/enterprise-UI/LAN/all-OS/theme/Medium125/mixed-DPI/packaged Online UI/crash/diskfull/powerloss/atomic rollback/field accuracy or independent review acceptance. P1 recovery inspector is read-only/source-only and never replays or authenticates a journal; measurement uses supplied labels, not verified ground truth. No prior 0C0D restore evidence transferred.",
+  "Trust": "Official Self-Signed / ManagedSigned; self-issued; SmartScreen may warn; not public-CA/EV/Store.",
+  "Utc": "2026-12-09T03:01:04.471464+00:00"
 }

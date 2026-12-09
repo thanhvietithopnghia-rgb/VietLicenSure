@@ -3,7 +3,7 @@
   "Channel": "stable",
   "LatestVersion": "5.0",
   "MinimumUpdaterVersion": "4.6.1.0",
-  "PublishedAtUtc": "2026-12-08T00:00:00Z",
+  "PublishedAtUtc": "2026-12-09T00:00:00Z",
   "Title": {
     "vi-VN": "v5.0 - Chính sách mã nguồn rõ ràng và kênh phản hồi hai chiều",
     "en-US": "v5.0 - Clear source policy and two-way feedback channels"
@@ -56,8 +56,8 @@
   },
   "ReleasePageUrl": "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0",
   "DownloadUrl": "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe",
-  "DownloadSha256": "0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7",
-  "DownloadSize": 995008,
+  "DownloadSha256": "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D",
+  "DownloadSize": 996544,
   "AuthenticodeRequired": true,
   "SignerThumbprints": [
     "575AFB8891CD8505DB9D0A733A6E5D1CEEE3FA62"

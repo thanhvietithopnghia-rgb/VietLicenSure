@@ -16,7 +16,7 @@ function Assert-VlsUpdateNotesFields($Original,$Corrected){
 function Assert-VlsSignedUpdateNotesOverlay([string]$Root,$Record){
  if($Record.UpdateManifestMode-cne'PostQaHumanReadableUpdateNotesOnly'){throw 'UnknownUpdateManifestMode'}
  $overlay=$Record.UpdateNotesOverlay
- if($overlay.OriginalManifestSha256-cne'7D0C127E3AD02BE287BDA5C91A436B832D26605204813660795BFA1944359DFC'-or$overlay.OriginalSignatureSha256-cne'228D972325CB913CB0183B319F11ECD89903B6BE92BA4CE449FE4B143C60E427'){throw 'OriginalAcceptedUpdatePinsDiffer'}
+ if($overlay.OriginalManifestSha256-cne'1AB4EDBF7CA298BFDB34473FF76E518B5A8DBD7196304887A4BA01B942074EDE'-or$overlay.OriginalSignatureSha256-cne'1098150D843B7C0621C67D848E17F24B4F68F7DA5AF0C71D4455390D1138BB59'){throw 'OriginalAcceptedUpdatePinsDiffer'}
  if($overlay.Role-cne'PostQaHumanReadableUpdateNotesOnly'-or$overlay.OriginalArtifactSha256-cne$Record.ArtifactSha256){throw 'Wrong update overlay role/artifact'}
  [byte[]]$original=[Convert]::FromBase64String($overlay.OriginalManifestBase64)
  [byte[]]$sig=[Convert]::FromBase64String($overlay.OriginalSignatureBase64)
@@ -46,7 +46,7 @@ try {
  if($cms.SignerInfos[0].DigestAlgorithm.Value -cne '2.16.840.1.101.3.4.2.1'){throw 'Packaging signature must use SHA256'}
  $cms.CheckSignature($true)
  $record=Get-Content -LiteralPath $path -Raw -Encoding UTF8|ConvertFrom-Json
- if($record.PackagingRevision -cne '20261208-roadmap-0c0d-scoped-notes-r2' -or -not $record.ExecutableUnchanged){throw 'Unexpected packaging revision'}
+ if($record.PackagingRevision -cne '20261209-compliance-c95c-scoped-notes-r1' -or -not $record.ExecutableUnchanged){throw 'Unexpected packaging revision'}
  $listed=New-Object 'Collections.Generic.HashSet[string]' ([StringComparer]::OrdinalIgnoreCase)
  foreach($row in @($record.StableDistributionFiles)+@($record.PackagingFiles)){
   $name=[string]$row.Path
@@ -63,7 +63,7 @@ try {
  if((Get-FileHash -LiteralPath (Join-Path $root 'VietLicenSure-v5.0.exe')).Hash -cne $record.ArtifactSha256){throw 'Executable changed'}
  if($record.UpdateManifestMode-ceq'UnchangedAcceptedBuild'){
   if($record.PSObject.Properties['UpdateNotesOverlay']){throw 'UnexpectedUpdateOverlay'}
-  foreach($pair in @(@('update-manifest-v1.json','7D0C127E3AD02BE287BDA5C91A436B832D26605204813660795BFA1944359DFC'),@('update-manifest-v1.json.p7s','228D972325CB913CB0183B319F11ECD89903B6BE92BA4CE449FE4B143C60E427'))){
+  foreach($pair in @(@('update-manifest-v1.json','1AB4EDBF7CA298BFDB34473FF76E518B5A8DBD7196304887A4BA01B942074EDE'),@('update-manifest-v1.json.p7s','1098150D843B7C0621C67D848E17F24B4F68F7DA5AF0C71D4455390D1138BB59'))){
    $binding=@($record.StableDistributionFiles|Where-Object Path -ceq $pair[0]);if($binding.Count-ne1-or$binding[0].Sha256-cne$pair[1]-or(Get-FileHash -LiteralPath (Join-Path $root $pair[0])).Hash-cne$pair[1]){throw 'AcceptedUpdateBytesChanged'}
   }
  }else{Assert-VlsSignedUpdateNotesOverlay $root $record}

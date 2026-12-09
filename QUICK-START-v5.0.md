@@ -1,7 +1,7 @@
 ﻿# VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống · v5.0
 
-Published predecessor: 07/12/2026 (2026-12-07); first v5.0 release: 08/09/2026.
-Published artifact SHA256: 341407503BAF8423E36F7F2280D41C6A0DC8245AB970214B03FAB9599EA0FDF7.
+Published predecessor: 08/12/2026 (2026-12-08); first v5.0 release: 08/09/2026.
+Published artifact SHA256: 0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7.
 CURRENT-RELEASE.json / QA-EVIDENCE.json bind that predecessor only.
 This development branch has no new executable acceptance. ALL21 Partial;
 IndependentSecurityReview=NotReviewed; AtomicRestore=false; FullRuntimePass=false.

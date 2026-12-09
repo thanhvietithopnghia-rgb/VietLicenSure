@@ -1,21 +1,21 @@
 {
   "SchemaVersion": "1.0",
-  "PublicationDate": "2026-12-08",
+  "PublicationDate": "2026-12-09",
   "DisclosureClass": "ProprietarySourceAvailable",
   "OpenSource": false,
   "License": "PARTIAL-SOURCE-LICENSE.txt",
   "ProductVersion": "v5.0",
-  "ArtifactSha256": "0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7",
-  "TestedSourceSnapshot": "0cbeeff39a182945e6076ab7c8bfbbaa64dfacee",
-  "ProvenanceBundle": "f89550791d7b64fcbe9cd00565e5aedcb80ff13f",
+  "ArtifactSha256": "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D",
+  "TestedSourceSnapshot": "2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5",
+  "ProvenanceBundle": "6b625a08913f944c0fba539c549f03dcecf05e01",
   "IndependentReviewStatus": "NotReviewed",
   "ExternalValidity": "NotEstablished",
   "FileCount": 12,
   "Files": [
     {
       "Path": "partial-source/README.md",
-      "Size": 2795,
-      "Sha256": "79B348ECE29799D83597690DE3910393B42CCC7D62F4BD0DF228486FB1D3BD3A",
+      "Size": 3131,
+      "Sha256": "494353DE2EFDE5F9FD2F7B537E7062962032DD06A8577DB923A04F8C47EF3CF2",
       "Category": "DisclosureDocumentation"
     },
     {
@@ -85,5 +85,5 @@
       "Category": "DocumentationVerifier"
     }
   ],
-  "PublicMetadataBaseCommit": "4cb4b2acaaa5edfdb68c23938d0d80f852a626e0"
+  "PublicMetadataBaseCommit": "9df9212ff0940f72bb219317099e5bf005eb048a"
 }

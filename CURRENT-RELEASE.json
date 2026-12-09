@@ -7,15 +7,15 @@
   "ReleaseTag": "v5.0",
   "PublicChannel": "Official Self-Signed",
   "TechnicalTrustMode": "ManagedSigned",
-  "ReleaseBuildDate": "2026-12-08",
-  "PublicUpdateDate": "2026-12-08",
-  "ArtifactBuildDate": "2026-12-08",
-  "BuildId": "5.0-production-20261208-r2",
+  "ReleaseBuildDate": "2026-12-09",
+  "PublicUpdateDate": "2026-12-09",
+  "ArtifactBuildDate": "2026-12-09",
+  "BuildId": "5.0-production-20261209-r5",
   "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
   "Artifact": {
     "FileName": "VietLicenSure-v5.0.exe",
-    "Sha256": "0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7",
-    "SizeBytes": 995008,
+    "Sha256": "C95C60DE37F5A5F80DE2C5F02517EB4AD62B1ADD8B899D892BE3E2FAC23A957D",
+    "SizeBytes": 996544,
     "AuthenticodeStatus": "OfficialSelfSigned",
     "HostAuthenticodeObservation": "UnknownError",
     "AuthenticodeSigner": "CN=Thanh Viet - VietLicenSure Code Signing",
@@ -26,8 +26,8 @@
     "TimestampThumbprintSha1": "51D9ABDA034973D84F4266ACA48248E6B369C439"
   },
   "Source": {
-    "SourceCommit": "0cbeeff39a182945e6076ab7c8bfbbaa64dfacee",
-    "BundleCommit": "f89550791d7b64fcbe9cd00565e5aedcb80ff13f"
+    "SourceCommit": "2a270ddf32aa52bc8cf9d77046b0cdecaf62e8f5",
+    "BundleCommit": "6b625a08913f944c0fba539c549f03dcecf05e01"
   },
   "ContentCmsSigner": {
     "SignerType": "ContentCMS",
@@ -36,7 +36,7 @@
   },
   "QualityAssurance": {
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "A80817FF811904BA0457160CF370478E4E6BBE473EF769C79018B72422CAACCC",
+    "EvidenceSha256": "E16A90B334B3CE4744B3EBC0EE65657AE600983BAA685A8E04C0BA24755EA72D",
     "ExactHashStatus": "ScopedPassed",
     "All21Acceptance": "Partial",
     "FullRuntimePass": false,
@@ -48,18 +48,18 @@
       "vi-VN",
       "en-US"
     ],
-    "RestoreObservationStatus": "Partial: product outcomes6/6, complete process graphs4/6; Mismatch/Extra incomplete"
+    "RestoreObservationStatus": "NotRunForThisArtifact"
   },
   "IndependentSecurityReview": {
     "Status": "NotReviewed",
     "CriticalHighClaimAllowed": false
   },
   "Packaging": {
-    "Revision": "20261208-roadmap-0c0d-scoped-notes-r2",
+    "Revision": "20261209-compliance-c95c-scoped-notes-r1",
     "ContextFile": "PACKAGING-CONTEXT.json",
     "SignatureFile": "PACKAGING-CONTEXT.json.p7s"
   },
   "PublicationState": "VerificationRecordedSeparately",
   "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed.",
-  "PreviousPublicUpdateDate": "2026-12-07"
+  "PreviousPublicUpdateDate": "2026-12-08"
 }
