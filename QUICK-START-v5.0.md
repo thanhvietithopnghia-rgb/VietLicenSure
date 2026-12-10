@@ -1,19 +1,43 @@
-﻿# VietLicenSure — Phần mềm Kiểm tra và Quản lý Bản quyền Hệ thống · v5.0
+# VietLicenSure v5.0 — Quick Start / Bắt đầu nhanh
 
-Published predecessor: 08/12/2026 (2026-12-08); first v5.0 release: 08/09/2026.
-Published artifact SHA256: 0C0D5D4C790DD4F4D4296C39040DC9647E77D53F8714D0A35A0A1630102FB4B7.
-CURRENT-RELEASE.json / QA-EVIDENCE.json bind that predecessor only.
-This development branch has no new executable acceptance. ALL21 Partial;
-IndependentSecurityReview=NotReviewed; AtomicRestore=false; FullRuntimePass=false.
-Official Self-Signed / ManagedSigned is not public-CA/EV/Store trust.
+- **EXE:** VietLicenSure-v5.0.exe · 992,960 bytes
+- **Build:** 5.0-production-20261210-r6
+- **Build date / Ngày build:** 2026-12-10 (not a publication date / không phải ngày công bố)
+- **SHA-256:** 361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174
+- **Channel / Kênh:** Official Self-Signed (not public-CA, EV or Store / không phải CA công khai, EV hay Store)
 
-Release page: https://thanhvietithopnghia-rgb.github.io/VietLicenSure/
-Download: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe
-Bugs: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose
-Discussions: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/discussions
-Private security reports: https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new
+[Release / Bản phát hành](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0) · [Packaging / Đóng gói](README-PACKAGING-v5.0.md) · [Status / Trạng thái](RELEASE-STATUS-v5.0.md)
+
+## 1. Verify before running / Xác minh trước khi chạy
+
+Extract the official ZIP into an empty folder; run the command in that folder. Require ‘PACKAGING: PASS’ and exit code 0; stop on mismatch. The repository checkout is not the distribution.
+
+Giải nén ZIP chính thức vào thư mục trống rồi chạy lệnh trong thư mục đó. Yêu cầu ‘PACKAGING: PASS’ và mã thoát 0; dừng nếu không khớp. Không dùng cây repository thay cho gói phân phối.
+
+    powershell.exe -NoProfile -File .\VERIFY-PACKAGING.ps1
+
+For a standalone EXE, compare the exact SHA-256 above and check the Authenticode signer and timestamp. Consult the [English guide](https://thanhvietithopnghia-rgb.github.io/VietLicenSure/guide-en.html#verify-package) or [hướng dẫn tiếng Việt](https://thanhvietithopnghia-rgb.github.io/VietLicenSure/huong-dan.html#verify-package). SmartScreen may warn; do not disable protections, install a root certificate to suppress warnings, or bypass organizational policy.
+
+Nếu chỉ tải EXE, đối chiếu SHA-256 ở trên, kiểm tra người ký Authenticode và dấu thời gian theo hướng dẫn. SmartScreen có thể cảnh báo; không tắt bảo vệ, cài chứng thư gốc để bỏ cảnh báo hoặc bỏ qua chính sách của tổ chức.
+
+## 2. Start Offline / Bắt đầu Offline
+
+Use the Offline defaults. Choose Quick, Standard or Deep for the evidence you need. Preview and use Dry Run before any change; only accept an expected UAC prompt. Online requires your action for the session: signed catalog first, then a version check; no automatic installation. Assistant knowledge is a separate reference-only feed. LAN is separate.
+
+Giữ mặc định Offline. Chọn Quick, Standard hoặc Deep tùy bằng chứng cần thu thập. Xem trước và dùng Dry Run trước khi thay đổi; chỉ chấp nhận yêu cầu UAC đúng tác vụ. Online cần bật chủ động trong phiên: xác minh danh mục đã ký trước, rồi kiểm tra phiên bản; không tự cài. Tri thức Trợ lý là nguồn tham khảo riêng. LAN dùng công tắc riêng.
+
+## 3. Check scope and keep reports local / Xem phạm vi và giữ báo cáo cục bộ
+
+ALL21 Partial; independent security review: NotReviewed. Scoped Vietnamese and English Offline GUI/PDF and controlled privacy checks on this exact executable (elevated Windows 11 24H2 VM). No full runtime pass or product-restore test; restoring the test VM checkpoint is not product restore. Local masked reports are not anonymous: reports can still be linked to the same device and may contain sensitive information. Use the issue template with the version, steps to reproduce, and non-sensitive details. Check screenshots before sharing. Do not attach reports, logs, or support ZIPs to public issues.
+
+ALL21 Partial; đánh giá bảo mật độc lập: NotReviewed. Chỉ kiểm tra giao diện/PDF Offline Việt–Anh và mẫu riêng tư có kiểm soát trên đúng EXE này (VM Windows 11 24H2 chạy với quyền quản trị). Chưa nghiệm thu toàn bộ chức năng hoặc thử khôi phục bằng sản phẩm; việc trả VM thử nghiệm về checkpoint không phải khôi phục bằng sản phẩm. Báo cáo cục bộ đã che bớt thông tin không phải là báo cáo ẩn danh: vẫn có thể liên hệ các báo cáo với cùng một thiết bị và vẫn có thể chứa thông tin nhạy cảm. Dùng mẫu báo lỗi, ghi phiên bản, bước tái hiện và thông tin không nhạy cảm. Kiểm tra ảnh chụp trước khi chia sẻ. Không đính kèm báo cáo, nhật ký hoặc ZIP hỗ trợ lên Issues công khai.
 
 ## Archived predecessor documentation
+
+The original text below is historical, including its download guidance; it does not describe this build or supersede the Quick Start above.
+
+Phần dưới là tài liệu lưu trữ, kể cả hướng dẫn tải; không mô tả build này và không thay cho hướng dẫn ở trên.
+
 
 Dates and acceptance statements below describe historical artifacts, not this branch.
 

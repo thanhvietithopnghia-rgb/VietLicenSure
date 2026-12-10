@@ -1,21 +1,14 @@
 # VietLicenSure v5.0 - Official Self-Signed
 
-Maintenance update 2026-12-09; Build 5.0-production-20261209-r6.
-EXE SHA-256 C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768; 996544 bytes.
-Tested source 41ff86c3ef090cb089ca83bdf7cd4e2bf202816c; signed bundle 75261f922b1d5cdf17d5838f2f7dd02f7fa54b43.
+Build 5.0-production-20261210-r6, 2026-12-10. Exact EXE SHA-256 361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174; 992960 bytes.
+Source snapshot 5f3e5ad83ebb3e281d9b8a829a126f90b9846403; signed source bundle ba50b9d8991cdecf37f32db996e25b1cbfadd328.
 
-ReviewFix: critical compliance freshness and evidence contracts fail closed; bounded source coverage remains Partial with unknown counters null. Supplied-label synthetic accuracy tools are not field accuracy or verified entitlement. The source-only recovery inspector never authenticates or replays a journal.
+This update brings clearer report progress, catalog performance work, and a concise bilingual About and version history. The PDF print path uses dedicated-profile cleanup and no-overwrite staged export; all pages of the four fresh GUI/controlled Vietnamese and English PDFs were visually inspected by Luna (AI, not an independent human review). The exact-hash parent receipt covers the scoped VI/EN real GUI cases and the exact-payload controlled privacy writer cases, with clean QA VM checkpoint restoration for both locales. This cleanup is not product restore QA. The controlled privacy companion is not a real collection run. No predecessor inert restore, PDF findings, timing or other runtime acceptance is transferred.
 
-Own-hash scoped QA only: W11 24H2 offline AdminElevated100 VI/EN, 18 UI frames, 62 PDF pages, 28760 typed JSON/XML nodes; authenticated inert Machine Folder Missing/Exact/Mismatch/Partial/Extra/WrongType six outcomes and 12 initial/final full process graphs. This does not establish real licensing changes or full-machine inventory. Earlier startup and graph-reader failures remain preserved privately, followed by corrected observation review; no product-case replay or predecessor QA transfer.
+Local masked reports are not anonymous, can retain machine correlation and may contain sensitive information. Support ZIP output is minimized to a typed summary and optional warning/error counts, not the original reports or raw logs. Review before sharing. No guarantee of general sanitization, anonymity, or safe external sharing.
 
-Low cosmetic finding retained: Vietnamese PDF page1 long small-uppercase branding line touches/partly intersects the Offline badge border. Main title, identity, body, scope warnings and footer remain readable. No zero-overlap claim.
+ALL21 Partial; FullRuntimePass=false; AtomicRestore=false; independent security review NotReviewed. No fleet/field accuracy, licensing entitlement, all-platform or Online UI acceptance. No atomic rollback, product restore or external security review claim.
 
-All21 Partial; FullRuntimePass=false; AtomicRestore=false; independent security review NotReviewed. No fleet/field accuracy, ground truth, all-OS/theme/DPI/account matrix, packaged Online UI, real licensing change, crash/power-loss/disk-full, atomic rollback, zero Critical/High or all-cell review claim.
+Native build and full verifier: exit 0, 0 errors, 3 warnings; production Distribution: exit 0, 0 errors, 1 warning(s). Exactly 14 r6 native-zero build steps were retained; older failed builds are history, not acceptance. Original EXE, embedded payload, Authenticode, provenance, and production signed update pair are unchanged. The detached CMS signs outer metadata only.
 
-Actual elevated owner build r2 native0/full verifier0 errors3 warnings retained. EXE, embedded payload, runtime, Authenticode/timestamp and original signed update pair are byte-identical. Each locale has 6 original update notes within production limits (20 entries/400 characters); NO UpdateNotesOverlay or update re-signing. Metadata-only signed outer wrapper, not a new runtime test.
-
-Cleanup manager/probe/fresh independent host readback native0: temporary trust/users/tasks/AutoLogon/files/processes absent; VM Off/offline, valid unattached VHD, baseline/video Default1920x1200 restored. Unavailable original outer tool sessions are not fabricated.
-
-Official Self-Signed / ManagedSigned: self-issued pinned signer; SmartScreen may warn; NOT public-CA/EV/Store. Host Authenticode UnknownError retained. Do not disable protections or install roots to suppress warnings.
-
-Independent reference-only Online knowledge1.37.0 preserved; no predecessor Online UI evidence transferred. Updates require explicit user action. Full source364, keys and raw QA remain PRIVATE. Public proprietary controlled partial-source17 is 16 exact final-bundle files plus curated README, not open source; license unchanged. Run VERIFY-PACKAGING.ps1. Publication/download/CI/Pages/Online/local promotion are recorded separately and not yet asserted.
+Self-issued pinned signer; SmartScreen may warn; not public-CA, EV or Store signed. Host Authenticode observation: UnknownError. Run VERIFY-PACKAGING.ps1 for the complete extracted distribution. Publication/CI/Pages/download validation is separate. Full source and raw QA are private; The selected open-components publication has a separate reviewed scope, matching source-byte and fresh distribution checks; previous partial-source metadata is not a proof of this release.

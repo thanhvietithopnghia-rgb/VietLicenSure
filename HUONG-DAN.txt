@@ -42,7 +42,7 @@ Tệp một-EXE của kênh `Official Self-Signed` dùng trust mode kỹ thuật
 
 ### Xử lý cảnh báo SmartScreen an toàn
 
-Không tắt Defender/SmartScreen, không thêm ngoại lệ và không hạ policy để ép chạy. Trước tiên hãy xác nhận đúng kênh tải, chạy `VERIFY-RELEASE.cmd` nếu có gói đầy đủ, đối chiếu SHA-256, signer và timestamp. Dừng lại nếu hash sai, trạng thái là `HashMismatch`/`NotSigned`, signer không khớp, thiếu timestamp hoặc CMS lỗi.
+Không tắt Defender/SmartScreen, không thêm ngoại lệ và không hạ policy để ép chạy. Trước tiên hãy xác nhận đúng kênh tải, giải nén ZIP chính thức vào thư mục trống rồi chạy powershell.exe -NoProfile -File .\VERIFY-PACKAGING.ps1 trong thư mục đó nếu có gói đầy đủ (yêu cầu PACKAGING: PASS, mã thoát 0), đối chiếu SHA-256, signer và timestamp. Dừng lại nếu hash sai, trạng thái là `HashMismatch`/`NotSigned`, signer không khớp, thiếu timestamp hoặc CMS lỗi.
 
 Nếu mọi kiểm tra đều đạt nhưng máy cá nhân vẫn cảnh báo vì chứng thư OfficialSelfSigned tự ký, bạn có thể chủ động chọn **More info → Run anyway**. Trên máy doanh nghiệp, nếu không có tùy chọn này hoặc AppLocker/WDAC chặn, hãy liên hệ quản trị viên. Không cài chứng thư vào Trusted Root chỉ để làm mất cảnh báo. Xem quy trình đầy đủ trong `RELEASE-VERIFICATION-v5.0.md` và câu trả lời ngắn trong `FAQ-NGUOI-DUNG-MOI-v5.0.md`.
 
@@ -452,7 +452,7 @@ Trung tâm có tám lựa chọn:
 5. Mở thư mục plugin được bảo vệ.
 6. Mở hướng dẫn sử dụng bằng HTML/PDF.
 7. Xem Phiên bản và cập nhật.
-8. Tạo gói hỗ trợ đã che định danh.
+8. Tạo ZIP hỗ trợ tối giản.
 
 Cách dùng chính:
 
@@ -461,7 +461,7 @@ Cách dùng chính:
 - Timeline: xác minh chuỗi nhật ký do công cụ tạo trên máy này.
 - Hướng dẫn: mở chính tài liệu này thành HTML và tạo PDF trên Desktop.
 - Phiên bản và cập nhật: xem lịch sử thay đổi và thông tin cập nhật của VietLicenSure.
-- Gói hỗ trợ: chỉ lấy báo cáo đã che định danh, cho xem trước danh sách tệp và cảnh báo riêng tư trước khi tạo ZIP.
+- Báo cáo cục bộ đã che bớt thông tin không phải là báo cáo ẩn danh: vẫn có thể liên hệ các báo cáo với cùng một thiết bị và vẫn có thể chứa thông tin nhạy cảm. Tệp ZIP hỗ trợ tối giản gồm bản tóm tắt có cấu trúc và số lượng cảnh báo/lỗi nếu có, không gồm báo cáo gốc hay nhật ký thô. Điều này không bảo đảm an toàn khi chia sẻ ra ngoài. Kiểm tra từng tệp và chỉ gửi khi cần qua kênh hỗ trợ hạn chế truy cập đã được phê duyệt. Không đăng báo cáo hoặc ZIP lên Issues hay Discussions công khai.
 
 ## Cách đọc trạng thái phần mềm
 

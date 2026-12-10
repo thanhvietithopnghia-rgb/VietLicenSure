@@ -47,7 +47,7 @@ No. An organization may legitimately operate an authorized internal KMS. Do not 
 
 ## What should I do about a PowerShell or permission error?
 
-Read which data source failed and retry only with the rights appropriate to that task. Execution Policy, AppLocker/WDAC, Windows services, file locks, or organizational policy can make a result incomplete. Do not lower machine-wide security policy. On a managed device, provide the administrator with a redacted support bundle.
+Read which data source failed and retry only with the rights appropriate to that task. Execution Policy, AppLocker/WDAC, Windows services, file locks, or organizational policy can make a result incomplete. Do not lower machine-wide security policy. On a managed device, contact the administrator through the approved support channel.
 
 ## Should I select Remediate immediately?
 
@@ -55,4 +55,4 @@ No. Review the evidence, run **Preview/Dry Run**, create and verify a backup, co
 
 ## What should I include in a bug report?
 
-Include the version, reproduction steps, a screenshot of the warning, and a **Redacted** support bundle. Do not publish complete product keys, unredacted serial numbers or UUIDs, credentials, or internal organizational data. Use [GitHub Issues](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose) for ordinary bugs and a [Private Security Advisory](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new) for security issues.
+Use the issue template with the version, steps to reproduce, and non-sensitive details. Check screenshots before sharing. Do not attach reports, logs, or support ZIPs to public issues. The minimized support ZIP contains a structured summary and optional warning/error counts, not original reports or raw logs. That does not make it safe to share externally. Check every file and send only if necessary through an approved restricted support channel. Do not post reports or the ZIP in public Issues or Discussions. Use [GitHub Issues](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose) for ordinary bugs and a [Private Security Advisory](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new) for security issues.

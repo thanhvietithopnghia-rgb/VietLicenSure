@@ -1,98 +1,35 @@
 {
   "SchemaVersion": "1.0",
-  "ArtifactSha256": "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
-  "ArtifactSize": 996544,
-  "BuildId": "5.0-production-20261209-r6",
-  "SourceSnapshot": "41ff86c3ef090cb089ca83bdf7cd4e2bf202816c",
-  "BundleCommit": "75261f922b1d5cdf17d5838f2f7dd02f7fa54b43",
-  "ExactHashStatus": "ScopedPassed",
+  "Result": "ScopedRuntimeAndPrivacyQaAccepted",
+  "ArtifactSha256": "361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174",
+  "ArtifactSize": 992960,
+  "BuildId": "5.0-production-20261210-r6",
+  "SourceSnapshot": "5f3e5ad83ebb3e281d9b8a829a126f90b9846403",
+  "BundleCommit": "ba50b9d8991cdecf37f32db996e25b1cbfadd328",
+  "RuntimeReceiptSha256": "71F34D3F4717F60D1D1AA9E9AC4CF292BFD59A5639C4CBB8A469282CFE0F0C67",
+  "NativeTerminalSha256": "F46C194C16E5D12F75CC0F4ABA22060DE17758B670BF811803880A574483C419",
+  "NativePinsSha256": "B56854ADD4736D7BD97597AD0DCD368ACC41FAC15CBCBFF88A2DE60DFA87E1FA",
+  "PredecessorEvidenceTransferred": false,
+  "FullVerifier": {
+    "NativeExit": 0,
+    "Errors": 0,
+    "Warnings": 3
+  },
+  "DistributionVerifier": {
+    "NativeExit": 0,
+    "Errors": 0,
+    "Warnings": 1
+  },
   "All21Acceptance": "Partial",
   "FullRuntimePass": false,
   "AtomicRestore": false,
   "IndependentReview": "NotReviewed",
-  "FullVerifier": {
-    "NativeExit": 0,
-    "Errors": 0,
-    "Warnings": 3,
-    "ActualElevatedChild": true,
-    "Scope": "Accepted owner r2 build; no rerun"
-  },
-  "BasicQa": {
-    "Platform": "W11 24H2",
-    "Offline": true,
-    "Account": "AdminElevated",
-    "DpiPercent": 100,
-    "Locales": [
-      "vi-VN",
-      "en-US"
-    ],
-    "UiFrames": 18,
-    "PdfPages": 62,
-    "TypedNodes": 28760,
-    "SourceReceiptSha256": "A00339D124D8A9FE7B7B9E8A9BB98E76E9F8FB57EAAB9380B8EE66CEF4B05298",
-    "KnownVisualFindings": [
-      {
-        "Id": "BasicPdfViBrandBadgeAdjacency",
-        "Severity": "LowCosmetic",
-        "Scope": "Vietnamese PDF page1 branding line only",
-        "Observation": "End of the long small-uppercase Vietnamese brand line touches/partly intersects the Offline badge border. Main report title, report identity, body tables, scope warnings and footer remain readable. No zero-overlap claim is made.",
-        "Disposition": "Recorded as non-blocking for this scoped Basic100 gate; carry into release limitations/follow-up. No source change or new artifact was made to conceal it."
-      }
-    ]
-  },
-  "InertMachineFolderQa": {
-    "ProductCasesExecutedOnce": [
-      "Missing",
-      "Exact",
-      "Mismatch",
-      "Partial",
-      "Extra",
-      "WrongType"
-    ],
-    "CompleteProcessGraphAccepted": [
-      "Missing",
-      "Exact",
-      "Mismatch",
-      "Partial",
-      "Extra",
-      "WrongType"
-    ],
-    "CompleteProcessGraphIncomplete": [],
-    "ObservationStatus": "OwnArtifactAuthenticatedInertFolderMachineSixCasesScopedPassed",
-    "FullSixCaseProcessGraphPass": true,
-    "InitialAndFinalGraphCount": 12,
-    "OriginalFailuresPreserved": true,
-    "NoProductReplay": true,
-    "EvidenceSha256": "9C3085EAE3775A782F980C5F8C69363714C1160AAEF23635F33AF6E553516EFC",
-    "Scope": "Authenticated privileged Machine-scope inert folder only; no real licensing or full-machine inventory acceptance"
-  },
-  "Cleanup": {
-    "GuestProbeNativeExit": 0,
-    "ManagerNativeExit": 0,
-    "IndependentHostReadbackNativeExit": 0,
-    "VmOff": true,
-    "Offline": true,
-    "VhdValidUnattached": true,
-    "TemporaryTrustUsersTasksAutologonFilesProcessesAbsent": true,
-    "Video": "Default1920x1200",
-    "FinalReadbackSha256": "A8DA445352B527C24C3748358DBE49C866380A20E754B66367838331EE73AE51"
-  },
-  "Online": {
-    "PublishedKnowledgeVersion": "1.37.0",
-    "PreservePublishedKnowledge": true,
-    "NoPredecessorOnlineUiEvidenceTransferred": true
-  },
-  "Unaccepted": "No full-runtime, atomic rollback, fleet/field accuracy, verified entitlement, topology matrix, all-OS/theme/DPI/account matrix, packaged Online UI, real licensing change, crash/power-loss/disk-full or external security review acceptance. Cosmetic Vietnamese PDF brand/badge adjacency retained. Source-only recovery inspector never authenticates or replays a journal.",
-  "Trust": "Official Self-Signed / ManagedSigned; self-issued; SmartScreen may warn; not public-CA/EV/Store.",
-  "PrivateReceiptHashes": {
-    "owner-build-r2\\status.json": "7AAC0E925C2B975393900D6C216A790BFD305EB58FFF2573D4D7F87B065C35A4",
-    "build-r2-independent\\identity.json": "645D431BA1B682D04FD669F410A4B00A7BCB7D586A845CA79C6AD173293F5DB1",
-    "artifact-qa-c273-r1\\BASIC100-SCOPED-ACCEPTED.json": "A00339D124D8A9FE7B7B9E8A9BB98E76E9F8FB57EAAB9380B8EE66CEF4B05298",
-    "priv-restore-c273-r1\\independent-review-r2.json": "5A56608E73776ABB16BF17266F54C57080741587A28346BAFF0589A98D07DB01",
-    "priv-restore-c273-r1\\full-processgraphs-independent-r2.json": "6F9805A873E8930C5D9D8754D473977FD694B2762A9874E7840AD2541282A263",
-    "priv-restore-c273-r1\\cleanup-host-independent-r2.json": "A8DA445352B527C24C3748358DBE49C866380A20E754B66367838331EE73AE51",
-    "priv-restore-c273-r1\\postcase-adapter-audit-r2.json": "A43771258C70C80A1A4A396A49E565ED1C635A62233FE5D026E1B58B3504D61E"
-  },
-  "Published": false,
-  "Utc": "2026-12-09T12:31:35.345104+00:00"
+  "ExactHashStatus": "ScopedPassed",
+  "CleanRestoreBoth": true,
+  "Locales": [
+    "vi-VN",
+    "en-US"
+  ],
+  "RestoreObservationStatus": "NotRunForThisArtifact",
+  "PrivacyScope": "ExactPayloadViEnMaskedLocalNotAnonymousAndMinimizedSupport"
 }

@@ -7,27 +7,27 @@
   "ReleaseTag": "v5.0",
   "PublicChannel": "Official Self-Signed",
   "TechnicalTrustMode": "ManagedSigned",
-  "ReleaseBuildDate": "2026-12-09",
-  "PublicUpdateDate": "2026-12-09",
-  "ArtifactBuildDate": "2026-12-09",
-  "BuildId": "5.0-production-20261209-r6",
+  "ReleaseBuildDate": "2026-12-10",
+  "PublicUpdateDate": "2026-12-10",
+  "ArtifactBuildDate": "2026-12-10",
+  "PreviousPublicUpdateDate": "2026-12-09",
+  "BuildId": "5.0-production-20261210-r6",
   "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
   "Artifact": {
     "FileName": "VietLicenSure-v5.0.exe",
-    "Sha256": "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
-    "SizeBytes": 996544,
+    "Sha256": "361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174",
+    "SizeBytes": 992960,
     "AuthenticodeStatus": "OfficialSelfSigned",
     "HostAuthenticodeObservation": "UnknownError",
     "AuthenticodeSigner": "CN=Thanh Viet - VietLicenSure Code Signing",
     "AuthenticodePublisher": "Thanh Viet - VietLicenSure Code Signing",
     "AuthenticodeThumbprintSha1": "575AFB8891CD8505DB9D0A733A6E5D1CEEE3FA62",
     "AuthenticodeCertificateSha256": "91092BAAA492A991AE99170B5005010B943A498696D94B7D260140CC4D6F3177",
-    "Timestamped": true,
-    "TimestampThumbprintSha1": "51D9ABDA034973D84F4266ACA48248E6B369C439"
+    "Timestamped": true
   },
   "Source": {
-    "SourceCommit": "41ff86c3ef090cb089ca83bdf7cd4e2bf202816c",
-    "BundleCommit": "75261f922b1d5cdf17d5838f2f7dd02f7fa54b43"
+    "SourceCommit": "5f3e5ad83ebb3e281d9b8a829a126f90b9846403",
+    "BundleCommit": "ba50b9d8991cdecf37f32db996e25b1cbfadd328"
   },
   "ContentCmsSigner": {
     "SignerType": "ContentCMS",
@@ -36,30 +36,29 @@
   },
   "QualityAssurance": {
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "D14801EE487D3D06AC69EC6AC6F0BF69C6BA1260B9A33696CC1BB5922B61E102",
-    "ExactHashStatus": "ScopedPassed",
+    "EvidenceSha256": "70F90984A8A041C39F1F33A5DFD79575E22FF6A62791937C5AA0888C3F8E82CE",
     "All21Acceptance": "Partial",
     "FullRuntimePass": false,
     "AtomicRestore": false,
     "IndependentReview": "NotReviewed",
-    "AccountType": "AdminElevated",
-    "DpiPercent": 100,
+    "ExactHashStatus": "ScopedPassed",
+    "CleanRestoreBoth": true,
     "Locales": [
       "vi-VN",
       "en-US"
     ],
-    "RestoreObservationStatus": "OwnArtifactAuthenticatedInertFolderMachineSixCasesScopedPassed"
+    "RestoreObservationStatus": "NotRunForThisArtifact",
+    "PrivacyScope": "ExactPayloadViEnMaskedLocalNotAnonymousAndMinimizedSupport"
   },
   "IndependentSecurityReview": {
     "Status": "NotReviewed",
     "CriticalHighClaimAllowed": false
   },
   "Packaging": {
-    "Revision": "20261209-reviewfix-c273-scoped-r1",
+    "Revision": "20261210-demo-r6-pdf-cleanup-scoped-r1",
     "ContextFile": "PACKAGING-CONTEXT.json",
     "SignatureFile": "PACKAGING-CONTEXT.json.p7s"
   },
   "PublicationState": "VerificationRecordedSeparately",
-  "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed.",
-  "PreviousPublicUpdateDate": "2026-12-09"
+  "TrustDisclosure": "Self-issued pinned signer; SmartScreen may warn; not public-CA/EV/Store signed."
 }

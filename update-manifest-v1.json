@@ -3,33 +3,33 @@
     "Channel":  "stable",
     "LatestVersion":  "5.0",
     "MinimumUpdaterVersion":  "4.6.1.0",
-    "PublishedAtUtc":  "2026-12-09T00:00:00Z",
+    "PublishedAtUtc":  "2026-12-10T00:00:00Z",
     "Title":  {
-                  "vi-VN":  "v5.0 - Chính sách mã nguồn rõ ràng và kênh phản hồi hai chiều",
-                  "en-US":  "v5.0 - Clear source policy and two-way feedback channels"
+                  "vi-VN":  "v5.0 - Kiểm tra rõ tiến độ, giới thiệu và lịch sử gọn hơn",
+                  "en-US":  "v5.0 - Clearer report progress, About and history"
               },
     "Changes":  {
                     "vi-VN":  [
-                                  "Đối soát chỉ xác nhận vượt giấy phép từ số liệu tiêu thụ mới và đủ bằng chứng; dữ liệu cũ hoặc thiếu chuyển NeedsReview.",
-                                  "Cảnh báo hết hạn hoặc phân bổ vượt mua có căn cứ độc lập vẫn được giữ, không bị dữ liệu kiểm kê cũ che khuất.",
-                                  "Kiểm kê giới hạn vẫn là Partial; không suy diễn quét đủ từ quyền Administrator hoặc biến số liệu chưa biết thành 0.",
-                                  "Lịch sử phát hành trỏ về hồ sơ current; snapshot và bằng chứng cũ giữ nguyên vai trò lịch sử.",
-                                  "Công cụ kiểm tra recovery và đo accuracy là hỗ trợ chỉ đọc/source-only; không xác lập khôi phục nguyên tử hay độ chính xác thực địa.",
-                                  "Official Self-Signed; SmartScreen có thể cảnh báo. Phạm vi QA theo đúng hash trong QA-EVIDENCE.json, không chuyển nghiệm thu giữa EXE. Ứng dụng bao phủ toàn bộ chức năng: 10 chức năng chính và tám tác vụ Reports, không chỉ riêng OEM; đây không phải nghiệm thu QA mới."
+                                  "Tối ưu bước đối chiếu danh mục dùng quy tắc đã xác thực, không thay đổi quy tắc, ngưỡng thời gian hay phạm vi quét.",
+                                  "Màn hình báo cáo hiển thị trạng thái đang chạy và thời gian đã qua, không suy diễn phần trăm quét từ đồng hồ.",
+                                  "Nội dung Giới thiệu Việt–Anh ngắn gọn: kiểm tra, báo cáo, Offline mặc định, ba vai trò và giới hạn kết luận.",
+                                  "Lịch sử v5.0 gom các mốc cốt lõi từ 08/09/2026; hồ sơ phát hành hiện hành vẫn là nguồn xác minh.",
+                                  "Báo cáo cục bộ chỉ che một số dữ liệu, không ẩn danh. ZIP hỗ trợ chỉ giữ bản tóm tắt và số lượt cảnh báo/lỗi; kiểm tra trước khi gửi.",
+                                  "Ứng dụng bao phủ toàn bộ chức năng: 10 chức năng chính và tám tác vụ Reports, không chỉ riêng OEM. Official Self-Signed; phạm vi QA theo đúng hash, không chuyển nghiệm thu giữa EXE."
                               ],
                     "en-US":  [
-                                  "Consumption excess is confirmed only from fresh, complete evidence; stale or incomplete inventory requires review.",
-                                  "Independent expiry or assignment-over-purchase findings remain visible and are not hidden by stale inventory.",
-                                  "Bounded inventory remains Partial; Administrator status does not prove completeness and unknown counts are not zero.",
-                                  "Version history delegates current authority to release records; immutable snapshots and old evidence remain historical.",
-                                  "Recovery inspection and accuracy measurement are read-only/source tools, not proof of atomic restore or measured field accuracy.",
-                                  "Official Self-Signed; SmartScreen may warn. QA scope follows the exact hash in QA-EVIDENCE.json; acceptance never transfers between executables. Application scope covers every function: ten main functions and eight Reports actions, not only OEM; this is not new QA acceptance."
+                                  "Catalog lookups now reuse validated name rules without changing scan coverage, matching rules, or timeouts.",
+                                  "Active reports show that work is still running and display elapsed time instead of inventing scan percentages.",
+                                  "Shorter bilingual About copy covers inspection, reporting, Offline by default, roles and limits.",
+                                  "The v5.0 history highlights core changes since September 8, 2026; current release records remain authoritative.",
+                                  "Local masking is not anonymity. The support ZIP omits original reports and logs, retaining a summary and optional warning/error counts. Review before sending.",
+                                  "Application scope covers every function: ten main functions and eight Reports actions, not only OEM. Official Self-Signed; QA is hash-bound and cannot transfer between executables."
                               ]
                 },
     "ReleasePageUrl":  "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0",
     "DownloadUrl":  "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe",
-    "DownloadSha256":  "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
-    "DownloadSize":  996544,
+    "DownloadSha256":  "361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174",
+    "DownloadSize":  992960,
     "AuthenticodeRequired":  true,
     "SignerThumbprints":  [
                               "575AFB8891CD8505DB9D0A733A6E5D1CEEE3FA62"

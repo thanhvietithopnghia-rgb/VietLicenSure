@@ -191,7 +191,11 @@ try {
         'foreach ($browser in $browsers)',
         'report-input.html',
         'report-output.pdf',
-        '[IO.File]::Copy($stagedPdfPath',
+        '[IO.File]::OpenRead($stagedPdfPath)',
+        '[IO.FileMode]::CreateNew',
+        '$source.CopyTo($output)',
+        'Remove-ToolPdfProfileDirectory -ProfilePath $profilePath -ProfileRoot $profileRoot',
+        'foundation.reportExport.pdfCleanupIncomplete',
         'Wait-ToolPdfFileComplete -PdfPath $stagedPdfPath',
         'Test-ToolReportRequiresBrowserPdf -HtmlPath $HtmlPath',
         'for ($browserAttempt = 1; $browserAttempt -le 2; $browserAttempt++)'
@@ -214,7 +218,17 @@ try {
             # Clean VM runners can be constrained to 1 GB while Chromium is
             # starting its first isolated profile. Keep this fixture tolerant
             # of that cold-start cost without changing the product default.
+            $fixtureProfileRoot = Get-ToolPdfProfileRoot
+            $profilesBefore = @(if ([IO.Directory]::Exists($fixtureProfileRoot)) {
+                Get-ChildItem -LiteralPath $fixtureProfileRoot -Force | ForEach-Object Name | Sort-Object
+            })
             $browserPdfResult = Convert-ToolHtmlToPdf -HtmlPath $pdfFixtureHtml -PdfPath $pdfFixturePath -TimeoutSeconds 90
+            $profilesAfter = @(if ([IO.Directory]::Exists($fixtureProfileRoot)) {
+                Get-ChildItem -LiteralPath $fixtureProfileRoot -Force | ForEach-Object Name | Sort-Object
+            })
+            if (($profilesBefore -join '|') -cne ($profilesAfter -join '|')) {
+                Add-Failure 'Browser PDF fixture changed the staged profile membership.'
+            }
             $expectedEngines = @($browserPaths | ForEach-Object { [IO.Path]::GetFileNameWithoutExtension([string]$_) })
             if (-not $browserPdfResult.Success -or
                 [string]$browserPdfResult.Engine -notin $expectedEngines -or

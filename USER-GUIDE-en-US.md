@@ -42,7 +42,7 @@ The `Official Self-Signed` single-file EXE uses the technical `OfficialSelfSigne
 
 ### Handle a SmartScreen warning safely
 
-Do not disable Defender or SmartScreen, add an exclusion, lower device policy, or install the certificate into Trusted Root merely to suppress a warning. Confirm the official download channel, SHA-256, signer, timestamp, and—when the full package is available—a `0 errors` result from `VERIFY-RELEASE.cmd`. Stop if the hash differs, Authenticode reports `HashMismatch` or `NotSigned`, the signer differs, the timestamp is missing, or CMS validation fails.
+Do not disable Defender or SmartScreen, add an exclusion, lower device policy, or install the certificate into Trusted Root merely to suppress a warning. Confirm the official download channel, SHA-256, signer, timestamp, and—when the full package is available—extract the official ZIP to an empty folder and require PACKAGING: PASS with exit code 0 from powershell.exe -NoProfile -File .\VERIFY-PACKAGING.ps1 there. Stop if the hash differs, Authenticode reports `HashMismatch` or `NotSigned`, the signer differs, the timestamp is missing, or CMS validation fails.
 
 When all checks pass, a self-signed OfficialSelfSigned certificate can still produce a warning on a new personal computer. Choosing **More info → Run anyway** is then an informed user decision. On a managed device, when that option is unavailable, or when AppLocker/WDAC blocks the file, stop and contact the administrator. See `RELEASE-VERIFICATION-v5.0.md` and `FIRST-RUN-FAQ-v5.0.md`.
 
@@ -385,11 +385,11 @@ The center contains eight actions:
 5. Open the protected plugin folder.
 6. Open the user guide as HTML/PDF.
 7. Open Version and updates.
-8. Create a redacted support bundle.
+8. Create a minimized support ZIP.
 
 A valid file signature does not by itself prove a valid license. Official builds install a read-only JSON plugin only when it has a CMS signature and an administrator has independently verified and pinned the publisher certificate SHA-256 in `trusted-plugin-publishers-v1.json`. A missing-policy notice is the intended security gate, not an application failure. Never copy a fingerprint from the plugin package itself to grant trust. The `v4.6` path segment is the compatible data-storage generation, not the running VietLicenSure version.
 
-The timeline covers records created by this tool on this computer; it is not a replacement for purchase records or a SIEM. A support bundle accepts only redacted reports, previews its files and privacy warnings, and creates the ZIP only after confirmation.
+The timeline covers records created by this tool on this computer; it is not a replacement for purchase records or a SIEM. Local masked reports are not anonymous: reports can still be linked to the same device and may contain sensitive information. The minimized support ZIP contains a structured summary and optional warning/error counts, not original reports or raw logs. That does not make it safe to share externally. Check every file and send only if necessary through an approved restricted support channel. Do not post reports or the ZIP in public Issues or Discussions.
 
 ## Software status meanings
 

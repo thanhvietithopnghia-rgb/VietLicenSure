@@ -1,6 +1,6 @@
 # Hỗ trợ VietLicenSure
 
-Tài liệu này áp dụng cho bản phát hành hiện hành **VietLicenSure v5.0**, phát hành lần đầu ngày `08/09/2026` và cập nhật đến `07/10/2026`.
+Tài liệu này áp dụng cho **VietLicenSure v5.0**. Xem [Bắt đầu nhanh](QUICK-START-v5.0.md) để biết danh tính build và cách xác minh.
 
 ## Chọn đúng kênh
 
@@ -16,10 +16,9 @@ Tài liệu này áp dụng cho bản phát hành hiện hành **VietLicenSure v
 2. Phiên bản Windows, kiến trúc máy và quyền chạy lúc xảy ra lỗi.
 3. Tên chức năng, bước tái hiện ngắn nhất, kết quả mong đợi và kết quả thực tế.
 4. Nguyên văn mã lỗi/thông báo và ảnh chụp đã che dữ liệu riêng tư.
-5. Gói hỗ trợ đã che định danh do VietLicenSure tạo, nếu cần.
+Báo cáo cục bộ đã che bớt thông tin không phải là báo cáo ẩn danh: vẫn có thể liên hệ các báo cáo với cùng một thiết bị và vẫn có thể chứa thông tin nhạy cảm. Tệp ZIP hỗ trợ tối giản gồm bản tóm tắt có cấu trúc và số lượng cảnh báo/lỗi nếu có, không gồm báo cáo gốc hay nhật ký thô. Điều này không bảo đảm an toàn khi chia sẻ ra ngoài. Kiểm tra từng tệp và chỉ gửi khi cần qua kênh hỗ trợ hạn chế truy cập đã được phê duyệt. Không đăng báo cáo hoặc ZIP lên Issues hay Discussions công khai.
 
-Không gửi product key đầy đủ, mật khẩu, token, mã ghép nối, bí mật Enterprise,
-tên máy/IP thật hoặc báo cáo `FullInternal` lên Issues/Discussions.
+Không đăng khóa sản phẩm đầy đủ, mật khẩu, token, mã ghép nối hoặc thông tin nội bộ.
 
 ## Phạm vi hỗ trợ
 

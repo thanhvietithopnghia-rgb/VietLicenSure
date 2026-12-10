@@ -10,11 +10,17 @@
 - `ToolVersion`: phiên bản VietLicenSure tạo báo cáo, hiện tại `5.0`
 - `ToolName`
 - `CreatedAt`: ISO 8601
-- `ComputerName` hoặc `AN_DANH` khi redact
+- `ComputerName`: tên máy hoặc giá trị thay thế theo ngôn ngữ/module (ví dụ `AN_DANH` hoặc `REDACTED`) khi bật chế độ che; giá trị thay thế không có nghĩa báo cáo đã được ẩn danh
 - `ModuleResult`: module result schema 1.0
 - `Export`: format, privacy mode và output path
 
 VietLicenSure có thể bổ sung các object `Capabilities`, `Compatibility`, `Localization` và `Offline`; consumer phải bỏ qua extension field không biết nhưng vẫn từ chối sai trường bắt buộc/schema.
+
+## Phạm vi che định danh của báo cáo cục bộ
+
+Với `InventoryAndLicense`, `Redacted=true` cho biết báo cáo cục bộ đã áp dụng chế độ che một số trường định danh; không phải xác nhận đã ẩn danh, đã quét hết bí mật hoặc có thể chia sẻ. Chế độ này lược trường lệnh của tác vụ theo lịch, dịch vụ và autorun, cũng như các trường hậu tố khóa Windows/Office đã biết. Báo cáo vẫn có thể chứa dữ liệu kiểm kê kỹ thuật và dữ liệu nhạy cảm từ nguồn khác. Nhãn thay thế của phát hiện chỉ có ý nghĩa trong một báo cáo, không dùng làm danh tính ổn định để so sánh từng phát hiện qua các lần quét. `MachineBinding` là tham chiếu ổn định có thể xuất hiện trong JSON/XML để kiểm tra các lần quét trên cùng máy và phục vụ lịch sử/kiểm kê gia tăng; nó cho phép liên kết báo cáo và không phải thông tin xác thực. `FullInternal` giữ chi tiết để sử dụng cục bộ. Không gửi nguyên báo cáo ở cả hai chế độ.
+
+ZIP hỗ trợ là artifact riêng, không phải report envelope: bản tóm tắt lấy số liệu tổng hợp và trường kỹ thuật trong danh sách cho phép, thay vì đóng gói nguyên JSON/XML/HTML/PDF của báo cáo cục bộ. Kiểm tra từng tệp trong ZIP trước khi gửi, chỉ dùng kênh hỗ trợ hạn chế truy cập được phê duyệt và không đính kèm ZIP, báo cáo, log hoặc bằng chứng gốc lên Issues/Discussions. Các cờ và quy tắc dành riêng cho Fleet export không áp dụng cho báo cáo cục bộ hoặc ZIP hỗ trợ.
 
 ## Chín ReportKind
 
@@ -64,8 +70,8 @@ legal entitlement: verified documents, assignments and metric evidence remain re
 
 - UTF-8.
 - Giữ kiểu boolean/number/array/object.
-- Không xuất full product key.
-- Redact trước khi serialize.
+- Không xuất trường chuyên biệt chứa khóa sản phẩm đầy đủ; quy tắc này không bảo đảm văn bản thu thập từ các nguồn khác không có dữ liệu nhạy cảm.
+- Khi bật chế độ che, áp dụng các quy tắc che đã định trước khi serialize.
 - Không chấp nhận `ReportKind` ngoài allowlist.
 
 ## XML
@@ -116,13 +122,13 @@ Các artifact dưới đây có hợp đồng riêng và **không** được g�
 
 Các format hỗ trợ là JSON, CSV, HTML và PDF. Redaction là mặc định; xuất dữ liệu nhạy cảm cần lựa chọn quản trị rõ ràng nhưng vẫn không bao gồm product key đầy đủ. CSV trung hòa ô có thể bị spreadsheet hiểu là công thức. HTML phải qua kiểm tra offline-safe. Nếu PDF nằm trong danh sách format mà converter không tạo được tệp, toàn bộ yêu cầu phải báo lỗi thay vì trả thành công giả. Manifest `*-SHA256SUMS.txt` chỉ liệt kê artifact đã được publish thành công.
 
-Chỉ fleet file có `Privacy.RedactSensitive=true` mới được thiết kế làm ứng viên chia sẻ ra ngoài, và vẫn phải được người quản trị đọc lại trước khi gửi. Bản không redact là artifact nội bộ. Object kết quả của hàm/CLI có thể chứa đường dẫn cục bộ nên không tự động là public-safe chỉ vì fleet payload đã redact.
+Trong quy trình Fleet riêng, chỉ xem xét gửi tệp fleet có `Privacy.RedactSensitive=true` tới người nhận được phép, sau khi quản trị viên kiểm tra nội dung và chọn kênh hạn chế truy cập được phê duyệt. Cờ này không xác nhận ẩn danh hay cho phép đăng công khai. Bản không redact là artifact nội bộ. Object kết quả của hàm/CLI có thể chứa đường dẫn cục bộ và không dùng thay tệp fleet đã kiểm tra.
 
 ### CLI headless
 
 `Tool-EnterpriseCli.ps1` ghi đúng một object JSON nén ra stdout. Thành công dùng `Success=true`, `Action` và trường kết quả tương ứng; lỗi dùng `Success=false`, `Action`, `Error` và exit code khác 0. Action được phép là `FleetExport`, `ServerStatus`, `ClientSnapshot`. `FleetExport` mặc định redact và chỉ bỏ redact khi quản trị viên truyền lựa chọn sensitive; `ServerStatus` không trả dữ liệu nhạy cảm; `ClientSnapshot` ghi file cục bộ và khai báo `FullProductKeysIncluded=false`. CLI không biến output presentation thành nguồn dữ liệu chuẩn thay cho JSON.
 
-Stdout CLI là control-plane output dành cho automation, không phải public report: nó có thể chứa output path hoặc thông báo lỗi môi trường. Consumer phải dùng file fleet đã redact khi cần chia sẻ và không công bố nguyên stdout theo mặc định.
+Stdout CLI là control-plane output dành cho automation, không phải public report: nó có thể chứa output path hoặc thông báo lỗi môi trường. Khi cần gửi dữ liệu Fleet cho người nhận được phép, dùng tệp fleet đã che và đã kiểm tra theo quy trình Fleet ở trên; không gửi nguyên stdout.
 
 ### Intune/MDM deployment manifest schema 1.0
 

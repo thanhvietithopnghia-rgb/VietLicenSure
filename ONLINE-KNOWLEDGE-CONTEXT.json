@@ -10,7 +10,7 @@
   "BaseKnowledgeVersion": "1.33.0",
   "BasePath": "online-knowledge/baseline.json",
   "BaseSignaturePath": "online-knowledge/baseline.json.p7s",
-  "PackageArtifactSha256": "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
+  "PackageArtifactSha256": "361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174",
   "CreatedAtUtc": "2026-12-08T02:15:25.598013Z",
   "Sources": [
     {

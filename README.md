@@ -1,21 +1,33 @@
-# VietLicenSure v5.0 - Official Self-Signed
+# VietLicenSure v5.0 — Official Self-Signed
 
-Maintenance update 2026-12-09; Build 5.0-production-20261209-r6.
-EXE SHA-256 C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768; 996544 bytes.
-Tested source 41ff86c3ef090cb089ca83bdf7cd4e2bf202816c; signed bundle 75261f922b1d5cdf17d5838f2f7dd02f7fa54b43.
+- **EXE:** VietLicenSure-v5.0.exe · 992,960 bytes
+- **Build:** 5.0-production-20261210-r6
+- **Build date / Ngày build:** 2026-12-10 (not a publication date / không phải ngày công bố)
+- **EXE SHA-256:** 361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174
+- **Official ZIP SHA-256:** ED81E94179A35AD2324EBED9DDF5BE0F7CBADCB9EDCFC04AB6F8995EC1FB7DEF
 
-ReviewFix: critical compliance freshness and evidence contracts fail closed; bounded source coverage remains Partial with unknown counters null. Supplied-label synthetic accuracy tools are not field accuracy or verified entitlement. The source-only recovery inspector never authenticates or replays a journal.
+[Release / Bản phát hành](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0) · [Quick Start / Bắt đầu nhanh](QUICK-START-v5.0.md) · [English documentation](https://thanhvietithopnghia-rgb.github.io/VietLicenSure/documentation-en.html) · [Tài liệu tiếng Việt](https://thanhvietithopnghia-rgb.github.io/VietLicenSure/tai-lieu.html)
 
-Own-hash scoped QA only: W11 24H2 offline AdminElevated100 VI/EN, 18 UI frames, 62 PDF pages, 28760 typed JSON/XML nodes; authenticated inert Machine Folder Missing/Exact/Mismatch/Partial/Extra/WrongType six outcomes and 12 initial/final full process graphs. This does not establish real licensing changes or full-machine inventory. Earlier startup and graph-reader failures remain preserved privately, followed by corrected observation review; no product-case replay or predecessor QA transfer.
+## Scope / Phạm vi
 
-Low cosmetic finding retained: Vietnamese PDF page1 long small-uppercase branding line touches/partly intersects the Offline badge border. Main title, identity, body, scope warnings and footer remain readable. No zero-overlap claim.
+**EN:** ALL21 Partial; independent security review: NotReviewed. Scoped Vietnamese and English Offline GUI/PDF and controlled privacy checks on this exact executable (elevated Windows 11 24H2 VM). No full runtime pass or product-restore test; restoring the test VM checkpoint is not product restore. The change addresses Offline PDF layout and browser print-profile cleanup. No fleet accuracy or licensing entitlement claim. Availability, public download, CI and Pages verification are separate from build and QA evidence.
 
-All21 Partial; FullRuntimePass=false; AtomicRestore=false; independent security review NotReviewed. No fleet/field accuracy, ground truth, all-OS/theme/DPI/account matrix, packaged Online UI, real licensing change, crash/power-loss/disk-full, atomic rollback, zero Critical/High or all-cell review claim.
+**VI:** ALL21 Partial; đánh giá bảo mật độc lập: NotReviewed. Chỉ kiểm tra giao diện/PDF Offline Việt–Anh và mẫu riêng tư có kiểm soát trên đúng EXE này (VM Windows 11 24H2 chạy với quyền quản trị). Chưa nghiệm thu toàn bộ chức năng hoặc thử khôi phục bằng sản phẩm; việc trả VM thử nghiệm về checkpoint không phải khôi phục bằng sản phẩm. Bản này sửa bố cục PDF Offline và việc dọn hồ sơ in của trình duyệt. Không kết luận độ chính xác trên nhiều máy hay quyền sử dụng phần mềm. Việc công bố, tải công khai, CI và Pages được xác minh riêng.
 
-Actual elevated owner build r2 native0/full verifier0 errors3 warnings retained. EXE, embedded payload, runtime, Authenticode/timestamp and original signed update pair are byte-identical. Each locale has 6 original update notes within production limits (20 entries/400 characters); NO UpdateNotesOverlay or update re-signing. Metadata-only signed outer wrapper, not a new runtime test.
+## Verification and privacy / Xác minh và quyền riêng tư
 
-Cleanup manager/probe/fresh independent host readback native0: temporary trust/users/tasks/AutoLogon/files/processes absent; VM Off/offline, valid unattached VHD, baseline/video Default1920x1200 restored. Unavailable original outer tool sessions are not fabricated.
+**EN:** Extract the official ZIP into an empty folder; run the command below there and require ‘PACKAGING: PASS’ with exit code 0. See the [verification guide](https://thanhvietithopnghia-rgb.github.io/VietLicenSure/guide-en.html#verify-package) for the standalone EXE check. Official Self-Signed is not public-CA, EV or Store signing; SmartScreen may warn. Do not bypass security policy.
 
-Official Self-Signed / ManagedSigned: self-issued pinned signer; SmartScreen may warn; NOT public-CA/EV/Store. Host Authenticode UnknownError retained. Do not disable protections or install roots to suppress warnings.
+Local masked reports are not anonymous: reports can still be linked to the same device and may contain sensitive information. Keep reports on the device. The minimized support ZIP contains a structured summary and optional warning/error counts, not original reports or raw logs. That does not make it safe to share externally. Check every file and send only if necessary through an approved restricted support channel. Do not post reports or the ZIP in public Issues or Discussions.
 
-Independent reference-only Online knowledge1.37.0 preserved; no predecessor Online UI evidence transferred. Updates require explicit user action. Full source364, keys and raw QA remain PRIVATE. Public proprietary controlled partial-source17 is 16 exact final-bundle files plus curated README, not open source; license unchanged. Run VERIFY-PACKAGING.ps1. Publication/download/CI/Pages/Online/local promotion are recorded separately and not yet asserted.
+**VI:** Giải nén ZIP chính thức vào thư mục trống; chạy lệnh dưới đây trong thư mục đó và yêu cầu ‘PACKAGING: PASS’ với mã thoát 0. Xem [hướng dẫn xác minh](https://thanhvietithopnghia-rgb.github.io/VietLicenSure/huong-dan.html#verify-package) để kiểm tra EXE tải riêng. Official Self-Signed là chữ ký tự ký, không phải CA công khai, EV hoặc Store; SmartScreen có thể cảnh báo. Không bỏ qua chính sách bảo mật.
+
+Báo cáo cục bộ đã che bớt thông tin không phải là báo cáo ẩn danh: vẫn có thể liên hệ các báo cáo với cùng một thiết bị và vẫn có thể chứa thông tin nhạy cảm. Giữ báo cáo trên thiết bị. Tệp ZIP hỗ trợ tối giản gồm bản tóm tắt có cấu trúc và số lượng cảnh báo/lỗi nếu có, không gồm báo cáo gốc hay nhật ký thô. Điều này không bảo đảm an toàn khi chia sẻ ra ngoài. Kiểm tra từng tệp và chỉ gửi khi cần qua kênh hỗ trợ hạn chế truy cập đã được phê duyệt. Không đăng báo cáo hoặc ZIP lên Issues hay Discussions công khai.
+
+    powershell.exe -NoProfile -File .\VERIFY-PACKAGING.ps1
+
+## Online knowledge and selected source / Tri thức Online và mã nguồn chọn lọc
+
+The separate Online Assistant knowledge feed (1.37.0) is reference-only and not evidence of Online UI acceptance for this executable. Updates require explicit user action. The [selected-source kit](partial-source/README.md) consists of 16 selected files and its README; it is proprietary source-available, not open source. Dated ZIPs are historical.
+
+Bộ tri thức riêng của Trợ lý Online (1.37.0) chỉ để tham khảo và không phải bằng chứng nghiệm thu giao diện Online cho EXE này. Cập nhật cần thao tác chủ động của người dùng. [Bộ mã nguồn chọn lọc](partial-source/README.md) gồm 16 tệp chọn lọc và README; đây là mã nguồn sở hữu riêng được phép xem theo điều khoản, không phải mã nguồn mở. Các ZIP mang ngày là bản lưu trữ.

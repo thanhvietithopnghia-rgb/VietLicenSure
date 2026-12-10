@@ -1,19 +1,23 @@
 {
   "SchemaVersion": "1.0",
-  "PublicationDate": "2026-12-09",
+  "PublicationDate": null,
   "DisclosureClass": "ProprietarySourceAvailable",
   "OpenSource": false,
   "License": "PARTIAL-SOURCE-LICENSE.txt",
   "ProductVersion": "v5.0",
-  "ArtifactSha256": "C2732454E84B24F0319EF06E29DB2184C82048A287C95ACEC3C92B777D884768",
-  "TestedSourceSnapshot": "41ff86c3ef090cb089ca83bdf7cd4e2bf202816c",
-  "ProvenanceBundle": "75261f922b1d5cdf17d5838f2f7dd02f7fa54b43",
+  "BuildId": "5.0-production-20261210-r6",
+  "ArtifactSha256": "361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174",
+  "TestedSourceSnapshot": "5f3e5ad83ebb3e281d9b8a829a126f90b9846403",
+  "ProvenanceBundle": "ba50b9d8991cdecf37f32db996e25b1cbfadd328",
+  "PublicMetadataBaseCommit": "99f84e308517a0d7efb2086d9eda5709a2771d31",
   "IndependentReviewStatus": "NotReviewed",
   "ExternalValidity": "NotEstablished",
+  "DisclosureState": "ApprovedForMainAfterVerifiedRelease",
+  "DisclosureComplete": true,
+  "ArtifactBindingScope": "Candidate identity and exact selected bytes only; all 16 selected members byte-identical to the vetted r5 selection; runtime QA and publication are separate",
+  "ApprovedSelectionCount": 16,
+  "IncludedSelectionCount": 16,
   "FileCount": 17,
-  "PublicMetadataBaseCommit": "c135d8bd7e913e2286e533493634a70f27b59d6c",
-  "DisclosureState": "BoundVerifiedStagingNotPublished",
-  "ArtifactBindingScope": "Current signed artifact identity; scoped QA only; publication verified separately",
   "SourceMemberMap": {
     "partial-source/compliance/Tool-ComplianceEvidence.ps1": "Tool-ComplianceEvidence.ps1",
     "partial-source/compliance/VERIFY-COMPLIANCE-EVIDENCE.ps1": "VERIFY-COMPLIANCE-EVIDENCE.ps1",
@@ -35,8 +39,8 @@
   "Files": [
     {
       "Path": "partial-source/README.md",
-      "Size": 1621,
-      "Sha256": "8D461D23B1A70B3C0AAD02E3381C8A69465F0777BB4DABC47CBC3D48B49EF393"
+      "Size": 805,
+      "Sha256": "C6A5E57DD3B91A1AD60FB3937D21198EFFA1E1C00055771B9E00E346C1C00B70"
     },
     {
       "Path": "partial-source/compliance/Tool-ComplianceEvidence.ps1",
@@ -65,8 +69,8 @@
     },
     {
       "Path": "partial-source/reporting/REPORT-SCHEMA-v1.6.md",
-      "Size": 14156,
-      "Sha256": "0B612B0CBD7844DB7566F9F238E51AE8F778CB0A8F6E058A87154198C61E51C9"
+      "Size": 16455,
+      "Sha256": "CC98E6E0585DCDC6493524717C3CF733520242DB4C327D7236F85A3BD810BE00"
     },
     {
       "Path": "partial-source/reporting/REPORT-VIEWER-POLICY-v1.md",
@@ -115,8 +119,11 @@
     },
     {
       "Path": "partial-source/verifiers/VERIFY-REPORT-SCHEMA.ps1",
-      "Size": 54590,
-      "Sha256": "4D4C77DF867489FBAB917846D545C7C39BC1C56CC8361D5DC2745446F774AFD3"
+      "Size": 55476,
+      "Sha256": "00F488AE48968EFDCF03E1A5FF310A6F0AF44A7DC945AD6B6E9D48523AF895D0"
     }
-  ]
+  ],
+  "UnchangedSelectedCount": 16,
+  "ChangedSelectedCount": 0,
+  "ReleaseAssetApproved": false
 }

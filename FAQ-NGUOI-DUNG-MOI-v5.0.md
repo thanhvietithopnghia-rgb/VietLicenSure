@@ -47,7 +47,7 @@ Không. KMS nội bộ được tổ chức ủy quyền có thể hợp lệ. K
 
 ## Lỗi PowerShell hoặc thiếu quyền nên xử lý thế nào?
 
-Đọc tên nguồn dữ liệu bị lỗi và thử lại bằng quyền phù hợp. Execution Policy, AppLocker/WDAC, dịch vụ Windows, file lock hoặc policy doanh nghiệp có thể làm kết quả chưa đầy đủ. Không hạ chính sách bảo mật toàn máy; trên máy được quản trị, gửi support bundle đã che định danh cho quản trị viên.
+Đọc tên nguồn dữ liệu bị lỗi và thử lại bằng quyền phù hợp. Execution Policy, AppLocker/WDAC, dịch vụ Windows, file lock hoặc policy doanh nghiệp có thể làm kết quả chưa đầy đủ. Không hạ chính sách bảo mật toàn máy; trên máy được quản trị, liên hệ quản trị viên qua kênh hỗ trợ đã được phê duyệt.
 
 ## Có nên bấm Khắc phục ngay không?
 
@@ -55,4 +55,4 @@ Không nên. Hãy đọc bằng chứng, chạy **Preview/Dry Run**, tạo và k
 
 ## Cần gửi gì khi báo lỗi?
 
-Gửi phiên bản, bước tái hiện, ảnh chụp cảnh báo và support bundle **Redacted**. Không đăng product key đầy đủ, serial/UUID chưa che, dữ liệu đăng nhập hoặc thông tin nội bộ. Dùng [GitHub Issues](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose) cho lỗi thông thường và [Private Security Advisory](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new) cho vấn đề bảo mật.
+Dùng mẫu báo lỗi, ghi phiên bản, bước tái hiện và thông tin không nhạy cảm. Kiểm tra ảnh chụp trước khi chia sẻ. Không đính kèm báo cáo, nhật ký hoặc ZIP hỗ trợ lên Issues công khai. Tệp ZIP hỗ trợ tối giản gồm bản tóm tắt có cấu trúc và số lượng cảnh báo/lỗi nếu có, không gồm báo cáo gốc hay nhật ký thô. Điều này không bảo đảm an toàn khi chia sẻ ra ngoài. Kiểm tra từng tệp và chỉ gửi khi cần qua kênh hỗ trợ hạn chế truy cập đã được phê duyệt. Không đăng báo cáo hoặc ZIP lên Issues hay Discussions công khai. Dùng [GitHub Issues](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/issues/new/choose) cho lỗi thông thường và [Private Security Advisory](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/security/advisories/new) cho vấn đề bảo mật.
