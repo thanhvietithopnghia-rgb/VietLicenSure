@@ -1,49 +1,16 @@
-function Assert-VlsLocales($Value){
- if($Value -isnot [array] -or $Value.Count-ne2 -or @($Value|Where-Object {$_ -is [string] -and $_ -ceq 'vi-VN'}).Count-ne1 -or @($Value|Where-Object {$_ -is [string] -and $_ -ceq 'en-US'}).Count-ne1){throw 'Expected exact VI/EN locale set'}
-}
-function Assert-VlsLimitedScope($Value){
- if($Value.All21Acceptance-cne'Partial'-or$Value.FullRuntimePass-isnot[bool]-or$Value.FullRuntimePass-or$Value.AtomicRestore-isnot[bool]-or$Value.AtomicRestore-or$Value.IndependentReview-cne'NotReviewed'){throw 'Overstated scoped QA'}
-}
-function Assert-VlsTrue($Value,[string]$Name){
- if($Value.$Name -isnot [bool] -or -not $Value.$Name){throw ('Missing true QA gate: '+$Name)}
-}
-function Assert-VlsFalse($Value,[string]$Name){
- if($Value.$Name -isnot [bool] -or $Value.$Name){throw ('Overstated or missing false QA field: '+$Name)}
-}
-function Assert-VlsExactIdentity($Value){
- if($Value.SchemaVersion-cne'1.0'-or$Value.Result-cne'ScopedRuntimeAndPrivacyQaAccepted'-or$Value.ArtifactSha256-cne'361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174'-or$Value.ArtifactSize-isnot[int]-or$Value.ArtifactSize-ne992960-or$Value.BuildId-cne'5.0-production-20261210-r6'-or$Value.SourceSnapshot-cne'5f3e5ad83ebb3e281d9b8a829a126f90b9846403'-or$Value.BundleCommit-cne'ba50b9d8991cdecf37f32db996e25b1cbfadd328'){throw 'Exact QA identity differs'}
- Assert-VlsLimitedScope $Value
- Assert-VlsLocales $Value.Locales
- Assert-VlsTrue $Value CleanRestoreBoth
- Assert-VlsFalse $Value PredecessorEvidenceTransferred
- if($Value.NativeTerminalSha256-isnot[string]-or$Value.NativeTerminalSha256-cne'F46C194C16E5D12F75CC0F4ABA22060DE17758B670BF811803880A574483C419'){throw 'Native terminal digest missing'}
-}
-function Assert-VlsKeys($Value,[string[]]$Keys){
- if($null-eq$Value-or@(Compare-Object $Keys @($Value.PSObject.Properties.Name) -CaseSensitive).Count){throw 'QA fields differ from fixed contract'}
-}
-function Assert-VlsScopedReceipt($Value){
- Assert-VlsKeys $Value @('SchemaVersion','Result','ArtifactSha256','ArtifactSize','BuildId','SourceSnapshot','BundleCommit','NativeTerminalSha256','CleanRestoreBoth','RealGuiViEnPassed','ExactPayloadPrivacyViEnPassed','SealedCasesAudited','VisualAndAllPdfPagesReviewed','LocalReportsAnonymous','PredecessorEvidenceTransferred','All21Acceptance','FullRuntimePass','AtomicRestore','IndependentReview','Locales','PrivateEvidenceIndexSha256')
- Assert-VlsExactIdentity $Value
- foreach($n in 'RealGuiViEnPassed','ExactPayloadPrivacyViEnPassed','SealedCasesAudited','VisualAndAllPdfPagesReviewed'){Assert-VlsTrue $Value $n}
- Assert-VlsFalse $Value LocalReportsAnonymous
- if($Value.PrivateEvidenceIndexSha256-isnot[string]-or$Value.PrivateEvidenceIndexSha256-cnotmatch'^[A-F0-9]{64}$'){throw 'Private evidence index digest missing'}
-}
-function Assert-VlsNativeSummary($Value,[int[]]$Warnings){
- Assert-VlsKeys $Value @('NativeExit','Errors','Warnings')
- if($Value.NativeExit-isnot[int]-or$Value.Errors-isnot[int]-or$Value.Warnings-isnot[int]-or$Value.NativeExit-ne0-or$Value.Errors-ne0-or$Value.Warnings -notin $Warnings){throw 'Recovered native verification evidence differs'}
-}
 function Assert-VlsCurrentScope($Qa,$Current){
- Assert-VlsKeys $Qa @('SchemaVersion','Result','ArtifactSha256','ArtifactSize','BuildId','SourceSnapshot','BundleCommit','ExactHashStatus','All21Acceptance','FullRuntimePass','AtomicRestore','IndependentReview','CleanRestoreBoth','Locales','RuntimeReceiptSha256','RestoreObservationStatus','PredecessorEvidenceTransferred','PrivacyScope','NativeTerminalSha256','NativePinsSha256','FullVerifier','DistributionVerifier')
- Assert-VlsExactIdentity $Qa
- if($Qa.ExactHashStatus-cne'ScopedPassed'-or$Qa.RuntimeReceiptSha256-isnot[string]-or$Qa.RuntimeReceiptSha256-cnotmatch'^[A-F0-9]{64}$'-or$Qa.NativePinsSha256-isnot[string]-or$Qa.NativePinsSha256-cnotmatch'^[A-F0-9]{64}$'-or$Qa.RestoreObservationStatus-cne'NotRunForThisArtifact'-or$Qa.PrivacyScope-cne'ExactPayloadViEnMaskedLocalNotAnonymousAndMinimizedSupport'){throw 'Invalid cleanup, privacy or product-restore scope'}
- $summary=$Current.QualityAssurance
- Assert-VlsLimitedScope $summary
- Assert-VlsLocales $summary.Locales
- Assert-VlsTrue $summary CleanRestoreBoth
- if($summary.ExactHashStatus-cne$Qa.ExactHashStatus-or$summary.PrivacyScope-cne$Qa.PrivacyScope-or$summary.RestoreObservationStatus-cne$Qa.RestoreObservationStatus-or$summary.EvidenceFile-cne'QA-EVIDENCE.json'){throw 'Current QA scope differs'}
- Assert-VlsTrue $Current EligibleForCurrentRelease
- Assert-VlsFalse $Current.IndependentSecurityReview CriticalHighClaimAllowed
- if($Current.EvidenceClass-cne'Current'-or$Current.Artifact.Sha256-cne$Qa.ArtifactSha256-or$Current.Artifact.SizeBytes-ne$Qa.ArtifactSize-or$Current.BuildId-cne$Qa.BuildId-or$Current.Source.SourceCommit-cne$Qa.SourceSnapshot-or$Current.Source.BundleCommit-cne$Qa.BundleCommit-or$Current.IndependentSecurityReview.Status-cne'NotReviewed'){throw 'Current scope/source/review differs'}
- Assert-VlsNativeSummary $Qa.FullVerifier @(3)
- Assert-VlsNativeSummary $Qa.DistributionVerifier @(0,1)
+ $id='2E21914837C56D799E302027BE9B90FE4AD1AF0734A854EF7AD4AD7EC2CB0C55';$src='f63a76f6152504632451cb0a66a1f4a395c020e5';$bundle='cdf1e3b0b29d4c402dcbd07cf07ff3a47fe7d9ee';$build='5.0-production-20261211-r2'
+ $expected=@('SchemaVersion','Result','ArtifactSha256','ArtifactSize','BuildId','SourceSnapshot','BundleCommit','WinForms','CentralDashboard','Update','FullVerifier','All21Acceptance','FullRuntimePass','AtomicRestore','PredecessorEvidenceTransferred','IndependentReview','EvidencePins')
+ if(@(Compare-Object $expected @($Qa.PSObject.Properties.Name) -CaseSensitive).Count){throw 'Unexpected P0 evidence schema'}
+ if($Qa.SchemaVersion-cne'1.0'-or$Qa.Result-cne'ScopedP0LocalQaVerified'-or$Qa.ArtifactSha256-cne$id-or$Qa.ArtifactSize-isnot[int]-or$Qa.ArtifactSize-ne993984-or$Qa.SourceSnapshot-cne$src-or$Qa.BundleCommit-cne$bundle-or$Qa.BuildId-cne$build-or$Qa.All21Acceptance-cne'Partial'-or$Qa.IndependentReview-cne'NotReviewed'){throw 'Unexpected P0 identity or scope'}
+ foreach($n in 'FullRuntimePass','AtomicRestore','PredecessorEvidenceTransferred'){if($Qa.$n -isnot [bool] -or $Qa.$n){throw ('Unsupported P0 claim '+$n)}}
+ if($Qa.WinForms.Windows-cne'Windows 11 25H2 26200.6584'-or$Qa.WinForms.LocalePass-isnot[int]-or$Qa.WinForms.LocalePass-ne2-or$Qa.WinForms.NormalCloseVerified-isnot[bool]-or-not$Qa.WinForms.NormalCloseVerified-or$Qa.WinForms.GuestCleanupVerified-isnot[bool]-or-not$Qa.WinForms.GuestCleanupVerified-or$Qa.WinForms.OriginalVisualsReviewed-isnot[int]-or$Qa.WinForms.OriginalVisualsReviewed-ne4){throw 'Missing scoped WinForms evidence'}
+ if($Qa.CentralDashboard.Scope-cne'WindowsHostEdgeSyntheticAPI'-or$Qa.CentralDashboard.CasesPassed-isnot[int]-or$Qa.CentralDashboard.CasesPassed-ne8){throw 'Wrong Dashboard scope'}
+ foreach($n in 'GuestBrowserPassed','LiveLanTested'){if($Qa.CentralDashboard.$n-isnot[bool]-or$Qa.CentralDashboard.$n){throw ('Unsupported Dashboard claim '+$n)}}
+ if($Qa.Update.Scope-cne'NativeLocalSignedManifestOnly'-or$Qa.Update.LocalesPassed-isnot[int]-or$Qa.Update.LocalesPassed-ne2-or$Qa.Update.OnlineUiOrApplyTested-isnot[bool]-or$Qa.Update.OnlineUiOrApplyTested){throw 'Wrong updater scope'}
+ if($Qa.FullVerifier.NativeExit-isnot[int]-or$Qa.FullVerifier.NativeExit-ne0-or$Qa.FullVerifier.Errors-isnot[int]-or$Qa.FullVerifier.Errors-ne0-or$Qa.FullVerifier.Warnings-isnot[int]-or$Qa.FullVerifier.Warnings-ne3){throw 'Wrong full verifier receipt'}
+ $pins=@{Build='AB0BAE976807F5EC45B2ACA10E705F55AEE84D5D1C2ECAB97B4CEA7017FE1F9E';WinForms='CD6254FF45BC33D0FB08DD82A19A3569650C3668153353E9E27F9AFCB46C9029';Sandbox='F9C73F0E57B4F00E43C920FCBCA6FF3F5C980C40C38689F88F4A252CEF83934C';Edge='16D340971B8FA22D458E54CB2323E676F6FB28C79820B68C2A816A2C0E7B55E1';Update='82A93C7CFE08C9A1F3E2B6F2369FA2165BD7E5920ADC87025714EF1D692F37AD'}
+ if(@(Compare-Object @($pins.Keys) @($Qa.EvidencePins.PSObject.Properties.Name) -CaseSensitive).Count){throw 'Wrong evidence pin membership'}
+ foreach($n in $pins.Keys){if($Qa.EvidencePins.$n-cne$pins[$n]){throw ('Changed receipt '+$n)}}
+ if($Current.EvidenceClass-cne'Current'-or$Current.PublicationState-cne'VerificationRecordedSeparately'-or$Current.EligibleForCurrentRelease-isnot[bool]-or-not$Current.EligibleForCurrentRelease-or$Current.PublicUpdateDate-cne'2026-12-11'-or$Current.ReleaseTag-cne'v5.0'-or$Current.ReleaseVersion-cne'5.0'-or$Current.Artifact.Sha256-cne$id-or$Current.Source.SourceCommit-cne$src-or$Current.Source.BundleCommit-cne$bundle-or$Current.BuildId-cne$build-or$Current.IndependentSecurityReview.Status-cne'NotReviewed'-or$Current.IndependentSecurityReview.CriticalHighClaimAllowed-isnot[bool]-or$Current.IndependentSecurityReview.CriticalHighClaimAllowed-or$Current.PublicChannel-cne'Official Self-Signed'){throw 'Current record broadens QA or publication state'}
 }

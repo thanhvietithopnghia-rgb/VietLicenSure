@@ -3,7 +3,7 @@
     "Channel":  "stable",
     "LatestVersion":  "5.0",
     "MinimumUpdaterVersion":  "4.6.1.0",
-    "PublishedAtUtc":  "2026-12-10T00:00:00Z",
+    "PublishedAtUtc":  "2026-12-11T00:00:00Z",
     "Title":  {
                   "vi-VN":  "v5.0 - Kiểm tra rõ tiến độ, giới thiệu và lịch sử gọn hơn",
                   "en-US":  "v5.0 - Clearer report progress, About and history"
@@ -28,8 +28,8 @@
                 },
     "ReleasePageUrl":  "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0",
     "DownloadUrl":  "https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/download/v5.0/VietLicenSure-v5.0.exe",
-    "DownloadSha256":  "361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174",
-    "DownloadSize":  992960,
+    "DownloadSha256":  "2E21914837C56D799E302027BE9B90FE4AD1AF0734A854EF7AD4AD7EC2CB0C55",
+    "DownloadSize":  993984,
     "AuthenticodeRequired":  true,
     "SignerThumbprints":  [
                               "575AFB8891CD8505DB9D0A733A6E5D1CEEE3FA62"

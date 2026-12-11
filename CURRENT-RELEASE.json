@@ -7,27 +7,28 @@
   "ReleaseTag": "v5.0",
   "PublicChannel": "Official Self-Signed",
   "TechnicalTrustMode": "ManagedSigned",
-  "ReleaseBuildDate": "2026-12-10",
-  "PublicUpdateDate": "2026-12-10",
-  "ArtifactBuildDate": "2026-12-10",
-  "PreviousPublicUpdateDate": "2026-12-09",
-  "BuildId": "5.0-production-20261210-r6",
+  "ReleaseBuildDate": "2026-12-11",
+  "PublicUpdateDate": "2026-12-11",
+  "ArtifactBuildDate": "2026-12-11",
+  "PreviousPublicUpdateDate": "2026-12-10",
+  "BuildId": "5.0-production-20261211-r2",
   "ArtifactRelativePath": "VietLicenSure-v5.0.exe",
   "Artifact": {
     "FileName": "VietLicenSure-v5.0.exe",
-    "Sha256": "361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174",
-    "SizeBytes": 992960,
+    "Sha256": "2E21914837C56D799E302027BE9B90FE4AD1AF0734A854EF7AD4AD7EC2CB0C55",
+    "SizeBytes": 993984,
     "AuthenticodeStatus": "OfficialSelfSigned",
     "HostAuthenticodeObservation": "UnknownError",
     "AuthenticodeSigner": "CN=Thanh Viet - VietLicenSure Code Signing",
     "AuthenticodePublisher": "Thanh Viet - VietLicenSure Code Signing",
     "AuthenticodeThumbprintSha1": "575AFB8891CD8505DB9D0A733A6E5D1CEEE3FA62",
     "AuthenticodeCertificateSha256": "91092BAAA492A991AE99170B5005010B943A498696D94B7D260140CC4D6F3177",
-    "Timestamped": true
+    "Timestamped": true,
+    "TimestampThumbprintSha1": "51D9ABDA034973D84F4266ACA48248E6B369C439"
   },
   "Source": {
-    "SourceCommit": "5f3e5ad83ebb3e281d9b8a829a126f90b9846403",
-    "BundleCommit": "ba50b9d8991cdecf37f32db996e25b1cbfadd328"
+    "SourceCommit": "f63a76f6152504632451cb0a66a1f4a395c020e5",
+    "BundleCommit": "cdf1e3b0b29d4c402dcbd07cf07ff3a47fe7d9ee"
   },
   "ContentCmsSigner": {
     "SignerType": "ContentCMS",
@@ -36,26 +37,29 @@
   },
   "QualityAssurance": {
     "EvidenceFile": "QA-EVIDENCE.json",
-    "EvidenceSha256": "70F90984A8A041C39F1F33A5DFD79575E22FF6A62791937C5AA0888C3F8E82CE",
+    "EvidenceSha256": "DD2ED2F4998A87112B0F2A1F59A5830EA20FBCB965EA9B9CF26652602F467026",
     "All21Acceptance": "Partial",
     "FullRuntimePass": false,
     "AtomicRestore": false,
     "IndependentReview": "NotReviewed",
     "ExactHashStatus": "ScopedPassed",
-    "CleanRestoreBoth": true,
     "Locales": [
       "vi-VN",
       "en-US"
     ],
+    "Windows": "Windows 11 25H2 26200.6584",
+    "WinFormsOfflineAndNormalClose": true,
+    "TestGuestCheckpointRestored": true,
     "RestoreObservationStatus": "NotRunForThisArtifact",
-    "PrivacyScope": "ExactPayloadViEnMaskedLocalNotAnonymousAndMinimizedSupport"
+    "CentralDashboard": "WindowsHostEdgeSyntheticAPI",
+    "OnlineUiTested": false
   },
   "IndependentSecurityReview": {
     "Status": "NotReviewed",
     "CriticalHighClaimAllowed": false
   },
   "Packaging": {
-    "Revision": "20261210-demo-r6-pdf-cleanup-scoped-r1",
+    "Revision": "20261211-p0-2e219148-scoped-final-r1",
     "ContextFile": "PACKAGING-CONTEXT.json",
     "SignatureFile": "PACKAGING-CONTEXT.json.p7s"
   },

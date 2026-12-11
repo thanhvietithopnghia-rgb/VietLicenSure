@@ -1,35 +1,44 @@
 {
   "SchemaVersion": "1.0",
-  "Result": "ScopedRuntimeAndPrivacyQaAccepted",
-  "ArtifactSha256": "361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174",
-  "ArtifactSize": 992960,
-  "BuildId": "5.0-production-20261210-r6",
-  "SourceSnapshot": "5f3e5ad83ebb3e281d9b8a829a126f90b9846403",
-  "BundleCommit": "ba50b9d8991cdecf37f32db996e25b1cbfadd328",
-  "RuntimeReceiptSha256": "71F34D3F4717F60D1D1AA9E9AC4CF292BFD59A5639C4CBB8A469282CFE0F0C67",
-  "NativeTerminalSha256": "F46C194C16E5D12F75CC0F4ABA22060DE17758B670BF811803880A574483C419",
-  "NativePinsSha256": "B56854ADD4736D7BD97597AD0DCD368ACC41FAC15CBCBFF88A2DE60DFA87E1FA",
-  "PredecessorEvidenceTransferred": false,
+  "Result": "ScopedP0LocalQaVerified",
+  "ArtifactSha256": "2E21914837C56D799E302027BE9B90FE4AD1AF0734A854EF7AD4AD7EC2CB0C55",
+  "ArtifactSize": 993984,
+  "BuildId": "5.0-production-20261211-r2",
+  "SourceSnapshot": "f63a76f6152504632451cb0a66a1f4a395c020e5",
+  "BundleCommit": "cdf1e3b0b29d4c402dcbd07cf07ff3a47fe7d9ee",
+  "WinForms": {
+    "Windows": "Windows 11 25H2 26200.6584",
+    "LocalePass": 2,
+    "NormalCloseVerified": true,
+    "GuestCleanupVerified": true,
+    "OriginalVisualsReviewed": 4
+  },
+  "CentralDashboard": {
+    "Scope": "WindowsHostEdgeSyntheticAPI",
+    "CasesPassed": 8,
+    "GuestBrowserPassed": false,
+    "LiveLanTested": false
+  },
+  "Update": {
+    "Scope": "NativeLocalSignedManifestOnly",
+    "LocalesPassed": 2,
+    "OnlineUiOrApplyTested": false
+  },
   "FullVerifier": {
     "NativeExit": 0,
     "Errors": 0,
     "Warnings": 3
   },
-  "DistributionVerifier": {
-    "NativeExit": 0,
-    "Errors": 0,
-    "Warnings": 1
-  },
   "All21Acceptance": "Partial",
   "FullRuntimePass": false,
   "AtomicRestore": false,
+  "PredecessorEvidenceTransferred": false,
   "IndependentReview": "NotReviewed",
-  "ExactHashStatus": "ScopedPassed",
-  "CleanRestoreBoth": true,
-  "Locales": [
-    "vi-VN",
-    "en-US"
-  ],
-  "RestoreObservationStatus": "NotRunForThisArtifact",
-  "PrivacyScope": "ExactPayloadViEnMaskedLocalNotAnonymousAndMinimizedSupport"
+  "EvidencePins": {
+    "Build": "AB0BAE976807F5EC45B2ACA10E705F55AEE84D5D1C2ECAB97B4CEA7017FE1F9E",
+    "WinForms": "CD6254FF45BC33D0FB08DD82A19A3569650C3668153353E9E27F9AFCB46C9029",
+    "Sandbox": "F9C73F0E57B4F00E43C920FCBCA6FF3F5C980C40C38689F88F4A252CEF83934C",
+    "Edge": "16D340971B8FA22D458E54CB2323E676F6FB28C79820B68C2A816A2C0E7B55E1",
+    "Update": "82A93C7CFE08C9A1F3E2B6F2369FA2165BD7E5920ADC87025714EF1D692F37AD"
+  }
 }

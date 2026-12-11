@@ -1,18 +1,18 @@
 # VietLicenSure v5.0 — Official Self-Signed
 
-- **EXE:** VietLicenSure-v5.0.exe · 992,960 bytes
-- **Build:** 5.0-production-20261210-r6
-- **Build date / Ngày build:** 2026-12-10 (not a publication date / không phải ngày công bố)
-- **EXE SHA-256:** 361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174
-- **Official ZIP SHA-256:** ED81E94179A35AD2324EBED9DDF5BE0F7CBADCB9EDCFC04AB6F8995EC1FB7DEF
+- **EXE:** VietLicenSure-v5.0.exe · 993,984 bytes
+- **Build:** 5.0-production-20261211-r2
+- **Build date / Ngày build:** 2026-12-11 (not a publication date / không phải ngày công bố)
+- **EXE SHA-256:** 2E21914837C56D799E302027BE9B90FE4AD1AF0734A854EF7AD4AD7EC2CB0C55
+- **Official ZIP SHA-256:** 7369D8234A460169E545C05748F51A673A830E36B588AFB7C4025604411DA0E4
 
 [Release / Bản phát hành](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0) · [Quick Start / Bắt đầu nhanh](QUICK-START-v5.0.md) · [English documentation](https://thanhvietithopnghia-rgb.github.io/VietLicenSure/documentation-en.html) · [Tài liệu tiếng Việt](https://thanhvietithopnghia-rgb.github.io/VietLicenSure/tai-lieu.html)
 
 ## Scope / Phạm vi
 
-**EN:** ALL21 Partial; independent security review: NotReviewed. Scoped Vietnamese and English Offline GUI/PDF and controlled privacy checks on this exact executable (elevated Windows 11 24H2 VM). No full runtime pass or product-restore test; restoring the test VM checkpoint is not product restore. The change addresses Offline PDF layout and browser print-profile cleanup. No fleet accuracy or licensing entitlement claim. Availability, public download, CI and Pages verification are separate from build and QA evidence.
+**EN:** ALL21 Partial; independent security review: NotReviewed. The exact executable was verified for Offline startup and normal close in VI/EN (Windows 11 25H2). Central Dashboard rendering was checked in host Edge with synthetic data only. No full runtime, product-restore, guest-browser, live LAN or Online UI pass. The Vietnamese Office tile still displays “Not detected”. The reconciliation update distinguishes unknown values from zero and flags overlapping device groups without assigning them. No fleet accuracy or licensing entitlement claim. Availability, public download, CI and Pages verification are separate from build and QA evidence.
 
-**VI:** ALL21 Partial; đánh giá bảo mật độc lập: NotReviewed. Chỉ kiểm tra giao diện/PDF Offline Việt–Anh và mẫu riêng tư có kiểm soát trên đúng EXE này (VM Windows 11 24H2 chạy với quyền quản trị). Chưa nghiệm thu toàn bộ chức năng hoặc thử khôi phục bằng sản phẩm; việc trả VM thử nghiệm về checkpoint không phải khôi phục bằng sản phẩm. Bản này sửa bố cục PDF Offline và việc dọn hồ sơ in của trình duyệt. Không kết luận độ chính xác trên nhiều máy hay quyền sử dụng phần mềm. Việc công bố, tải công khai, CI và Pages được xác minh riêng.
+**VI:** ALL21 Partial; đánh giá bảo mật độc lập: NotReviewed. Đã kiểm tra mở Offline và đóng bình thường trên đúng EXE ở hai ngôn ngữ Việt–Anh (Windows 11 25H2). Central Dashboard chỉ được kiểm tra hiển thị bằng Edge trên máy chủ thử nghiệm với dữ liệu mô phỏng. Chưa nghiệm thu toàn bộ chức năng, thử khôi phục bằng sản phẩm, trình duyệt trong máy ảo, LAN thực hay giao diện Online. Ô Office tiếng Việt còn chữ “Not detected”. Bản này phân biệt chưa xác định với số 0 và đánh dấu nhóm thiết bị chồng lấn mà không tự phân bổ. Không kết luận độ chính xác trên nhiều máy hay quyền sử dụng phần mềm. Việc công bố, tải công khai, CI và Pages được xác minh riêng.
 
 ## Verification and privacy / Xác minh và quyền riêng tư
 
@@ -28,6 +28,6 @@ Báo cáo cục bộ đã che bớt thông tin không phải là báo cáo ẩn 
 
 ## Online knowledge and selected source / Tri thức Online và mã nguồn chọn lọc
 
-The separate Online Assistant knowledge feed (1.37.0) is reference-only and not evidence of Online UI acceptance for this executable. Updates require explicit user action. The [selected-source kit](partial-source/README.md) consists of 16 selected files and its README; it is proprietary source-available, not open source. Dated ZIPs are historical.
+The separate Online Assistant knowledge feed (1.37.0) is reference-only and not evidence of Online UI acceptance for this executable. Updates require explicit user action. The [selected-source kit](partial-source/README.md) consists of 16 selected files and its README; it is proprietary source-available, not open source. The selected kit and dated ZIPs retain their original artifact bindings; they are not the P0 build source.
 
-Bộ tri thức riêng của Trợ lý Online (1.37.0) chỉ để tham khảo và không phải bằng chứng nghiệm thu giao diện Online cho EXE này. Cập nhật cần thao tác chủ động của người dùng. [Bộ mã nguồn chọn lọc](partial-source/README.md) gồm 16 tệp chọn lọc và README; đây là mã nguồn sở hữu riêng được phép xem theo điều khoản, không phải mã nguồn mở. Các ZIP mang ngày là bản lưu trữ.
+Bộ tri thức riêng của Trợ lý Online (1.37.0) chỉ để tham khảo và không phải bằng chứng nghiệm thu giao diện Online cho EXE này. Cập nhật cần thao tác chủ động của người dùng. [Bộ mã nguồn chọn lọc](partial-source/README.md) gồm 16 tệp chọn lọc và README; đây là mã nguồn sở hữu riêng được phép xem theo điều khoản, không phải mã nguồn mở. Bộ tệp chọn lọc và các ZIP mang ngày giữ định danh bản dựng gốc; không phải mã nguồn dựng bản P0.

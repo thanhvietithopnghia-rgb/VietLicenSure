@@ -1,9 +1,9 @@
 # VietLicenSure v5.0 — Quick Start / Bắt đầu nhanh
 
-- **EXE:** VietLicenSure-v5.0.exe · 992,960 bytes
-- **Build:** 5.0-production-20261210-r6
-- **Build date / Ngày build:** 2026-12-10 (not a publication date / không phải ngày công bố)
-- **SHA-256:** 361BD31087467989A04013D082A6508EA086119F7C91B544D7919EF133CCB174
+- **EXE:** VietLicenSure-v5.0.exe · 993,984 bytes
+- **Build:** 5.0-production-20261211-r2
+- **Build date / Ngày build:** 2026-12-11 (not a publication date / không phải ngày công bố)
+- **SHA-256:** 2E21914837C56D799E302027BE9B90FE4AD1AF0734A854EF7AD4AD7EC2CB0C55
 - **Channel / Kênh:** Official Self-Signed (not public-CA, EV or Store / không phải CA công khai, EV hay Store)
 
 [Release / Bản phát hành](https://github.com/thanhvietithopnghia-rgb/VietLicenSure/releases/tag/v5.0) · [Packaging / Đóng gói](README-PACKAGING-v5.0.md) · [Status / Trạng thái](RELEASE-STATUS-v5.0.md)
@@ -28,9 +28,9 @@ Giữ mặc định Offline. Chọn Quick, Standard hoặc Deep tùy bằng ch�
 
 ## 3. Check scope and keep reports local / Xem phạm vi và giữ báo cáo cục bộ
 
-ALL21 Partial; independent security review: NotReviewed. Scoped Vietnamese and English Offline GUI/PDF and controlled privacy checks on this exact executable (elevated Windows 11 24H2 VM). No full runtime pass or product-restore test; restoring the test VM checkpoint is not product restore. Local masked reports are not anonymous: reports can still be linked to the same device and may contain sensitive information. Use the issue template with the version, steps to reproduce, and non-sensitive details. Check screenshots before sharing. Do not attach reports, logs, or support ZIPs to public issues.
+ALL21 Partial; independent security review: NotReviewed. The exact executable was verified for Offline startup and normal close in VI/EN (Windows 11 25H2). Central Dashboard rendering was checked in host Edge with synthetic data only. No full runtime, product-restore, guest-browser, live LAN or Online UI pass. The Vietnamese Office tile still displays “Not detected”. Local masked reports are not anonymous: reports can still be linked to the same device and may contain sensitive information. Use the issue template with the version, steps to reproduce, and non-sensitive details. Check screenshots before sharing. Do not attach reports, logs, or support ZIPs to public issues.
 
-ALL21 Partial; đánh giá bảo mật độc lập: NotReviewed. Chỉ kiểm tra giao diện/PDF Offline Việt–Anh và mẫu riêng tư có kiểm soát trên đúng EXE này (VM Windows 11 24H2 chạy với quyền quản trị). Chưa nghiệm thu toàn bộ chức năng hoặc thử khôi phục bằng sản phẩm; việc trả VM thử nghiệm về checkpoint không phải khôi phục bằng sản phẩm. Báo cáo cục bộ đã che bớt thông tin không phải là báo cáo ẩn danh: vẫn có thể liên hệ các báo cáo với cùng một thiết bị và vẫn có thể chứa thông tin nhạy cảm. Dùng mẫu báo lỗi, ghi phiên bản, bước tái hiện và thông tin không nhạy cảm. Kiểm tra ảnh chụp trước khi chia sẻ. Không đính kèm báo cáo, nhật ký hoặc ZIP hỗ trợ lên Issues công khai.
+ALL21 Partial; đánh giá bảo mật độc lập: NotReviewed. Đã kiểm tra mở Offline và đóng bình thường trên đúng EXE ở hai ngôn ngữ Việt–Anh (Windows 11 25H2). Central Dashboard chỉ được kiểm tra hiển thị bằng Edge trên máy chủ thử nghiệm với dữ liệu mô phỏng. Chưa nghiệm thu toàn bộ chức năng, thử khôi phục bằng sản phẩm, trình duyệt trong máy ảo, LAN thực hay giao diện Online. Ô Office tiếng Việt còn chữ “Not detected”. Báo cáo cục bộ đã che bớt thông tin không phải là báo cáo ẩn danh: vẫn có thể liên hệ các báo cáo với cùng một thiết bị và vẫn có thể chứa thông tin nhạy cảm. Dùng mẫu báo lỗi, ghi phiên bản, bước tái hiện và thông tin không nhạy cảm. Kiểm tra ảnh chụp trước khi chia sẻ. Không đính kèm báo cáo, nhật ký hoặc ZIP hỗ trợ lên Issues công khai.
 
 ## Archived predecessor documentation
 

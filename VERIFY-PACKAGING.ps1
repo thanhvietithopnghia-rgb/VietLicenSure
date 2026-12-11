@@ -13,7 +13,7 @@ try {
  if($cms.SignerInfos[0].DigestAlgorithm.Value -cne '2.16.840.1.101.3.4.2.1'){throw 'Packaging signature must use SHA256'}
  $cms.CheckSignature($true)
  $record=Get-Content -LiteralPath $path -Raw -Encoding UTF8|ConvertFrom-Json
- if($record.PackagingRevision -cne '20261210-demo-r6-pdf-cleanup-scoped-r1' -or $record.ExecutableUnchanged -isnot [bool] -or -not $record.ExecutableUnchanged){throw 'Unexpected packaging revision'}
+ if($record.PackagingRevision -cne '20261211-p0-2e219148-scoped-final-r1' -or $record.ExecutableUnchanged -isnot [bool] -or -not $record.ExecutableUnchanged){throw 'Unexpected packaging revision'}
  if($record.StableDistributionFiles.Count-ne48-or$record.PackagingFiles.Count-ne7){throw 'Packaging member role count differs'}
  $listed=New-Object 'Collections.Generic.HashSet[string]' ([StringComparer]::OrdinalIgnoreCase)
  foreach($row in @($record.StableDistributionFiles)+@($record.PackagingFiles)){
@@ -31,7 +31,7 @@ try {
  if((Get-FileHash -LiteralPath (Join-Path $root 'VietLicenSure-v5.0.exe')).Hash -cne $record.ArtifactSha256){throw 'Executable changed'}
  if($record.UpdateManifestMode-ceq'UnchangedAcceptedBuild'){
   if($record.PSObject.Properties['UpdateNotesOverlay']){throw 'UnexpectedUpdateOverlay'}
-  foreach($pair in @(@('update-manifest-v1.json','1CEC7FE18A9888235EE3D01C11F7FCEFCA7CBA41C3EDE2655831714A119241EE'),@('update-manifest-v1.json.p7s','59A4167F56AB37E308105B5260827731CB5CD1ED7DB2D4843934050688A5FDC8'))){
+  foreach($pair in @(@('update-manifest-v1.json','1727D4E28E10B5A0A697BAF1289847C9D495246857002B7DEEBB5254C95F6964'),@('update-manifest-v1.json.p7s','05E083CE24D42596EAD783A9A2E0602108B6FD60E4785265F596A4FB7EE637A4'))){
    $binding=@($record.StableDistributionFiles|Where-Object Path -ceq $pair[0]);if($binding.Count-ne1-or$binding[0].Sha256-cne$pair[1]-or(Get-FileHash -LiteralPath (Join-Path $root $pair[0])).Hash-cne$pair[1]){throw 'AcceptedUpdateBytesChanged'}
   }
  }else{throw 'UnexpectedUpdateOverlay'}
