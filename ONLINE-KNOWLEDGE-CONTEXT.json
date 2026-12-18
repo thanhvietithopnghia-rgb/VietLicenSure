@@ -11,7 +11,7 @@
     "BasePath":  "online-knowledge/baseline.json",
     "BaseSignaturePath":  "online-knowledge/baseline.json.p7s",
     "PackageArtifactSha256":  "2E21914837C56D799E302027BE9B90FE4AD1AF0734A854EF7AD4AD7EC2CB0C55",
-    "CreatedAtUtc":  "2026-12-16T02:15:08.178322Z",
+    "CreatedAtUtc":  "2026-12-18T02:15:07.653516Z",
     "Sources":  [
                     {
                         "Id":  "windows-server",
@@ -53,7 +53,7 @@
                                   ],
                         "ContentSha256":  "5913C913423E3329E42854CB487AFCC25BC7025475D5963921497C61BA4284F4",
                         "CheckedAtUtc":  "2026-12-16T02:15:06.694857Z",
-                        "HtmlSha256":  "7949DD10442EDA7827A4BE05A14F32B478DA7D11CF22D9E167BF7EACCAD1A8BE"
+                        "HtmlSha256":  "4E5C5409173409E3696EC179A2D3EA833B4D3BA6A6F517FB11B9DDA17CC9DF61"
                     },
                     {
                         "Id":  "office-volume",
@@ -65,7 +65,7 @@
                                   ],
                         "ContentSha256":  "5DC614F55CFEDF37D76C792BF14390D6926B313B8DE5181DF2B99D6F01232DB7",
                         "CheckedAtUtc":  "2026-12-16T02:15:07.429656Z",
-                        "HtmlSha256":  "8828264B2F9891AF93F61DA97879434165BAF1279CF5F7395F45A605B709A0F6"
+                        "HtmlSha256":  "3A5B298FFD6B2D0E0E05A1581EE01ACCC34D81E696F5528DD8459DACA3B9101A"
                     },
                     {
                         "Id":  "windows-client",
@@ -120,9 +120,9 @@
                                       "0xC004FC03",
                                       "0xD0000272"
                                   ],
-                        "ContentSha256":  "4B55844B9D6D8D8C89F819774D775A0F2A0B386C9E689A049895E6DAAD5A548F",
-                        "CheckedAtUtc":  "2026-11-30T10:27:11.208283Z",
-                        "HtmlSha256":  "472DBA791D478A6BCD552E1CD2AEED03EE1C794A0E0770C7AAE127762F398350"
+                        "ContentSha256":  "98CCD89AEF959C58382A7A673687EB9D6B4660390FD9CCD8600DB579C1C57771",
+                        "CheckedAtUtc":  "2026-12-18T02:15:07.133726Z",
+                        "HtmlSha256":  "B039D146CDB2C767EBA1649E5474EBDEBA8DABD29AF025372DA008FD708139CC"
                     },
                     {
                         "Id":  "office-client",
@@ -134,13 +134,13 @@
                                   ],
                         "ContentSha256":  "B4F17B27A1D85754B51A2E7733357BD77F74D656E52EE9E01BDD9AA64165A358",
                         "CheckedAtUtc":  "2026-11-30T10:27:11.626226Z",
-                        "HtmlSha256":  "BEC98359DE558211A2E6D110AC368068613831AE00891CA8238E42DE235A12E4"
+                        "HtmlSha256":  "257AE4AE9032694BFE099CF4A98B192B8E9E260C6E4F4B9EAF3AEAE0C7091EC8"
                     }
                 ],
     "Knowledge":  {
-                      "Version":  "1.38.0",
-                      "Sha256":  "0551D2396A102E94A454F3987DDE279760ED3A24E3247763BB5F90B9E15EBAEB",
+                      "Version":  "1.39.0",
+                      "Sha256":  "00CAD34E776471C708F1CC7BE3C4DCFF2826AADC89F8B5DFE52EF4156A43D799",
                       "Size":  238233,
-                      "SignatureSha256":  "3A6119042564AC3512336B54A8CDAABE3CB757725AF60BA4407D15E4B0FC7EFD"
+                      "SignatureSha256":  "4A0C87B5FC18008D333B6C2E187FBAC23D8DD88434B96841267BB00A693E093D"
                   }
 }

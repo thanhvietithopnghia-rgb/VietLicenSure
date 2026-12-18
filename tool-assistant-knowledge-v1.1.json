@@ -1,7 +1,7 @@
 {
   "SchemaVersion": "1.1",
-  "KnowledgeVersion": "1.38.0",
-  "UpdatedAtUtc": "2026-12-16T02:15:08.170665Z",
+  "KnowledgeVersion": "1.39.0",
+  "UpdatedAtUtc": "2026-12-18T02:15:07.647569Z",
   "ToolVersionMin": "5.0",
   "ToolVersionMax": "5.0.65535.65535",
   "ReleasedWithToolVersion": "5.0",
@@ -1712,8 +1712,8 @@
         "Get help with Windows activation errors",
         "windows-client activation reference"
       ],
-      "AnswerVi": "Tham khảo Microsoft: Get help with Windows activation errors. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: Get help with Windows activation errors. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: Get help with Windows activation errors. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: Get help with Windows activation errors. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x80004005",
@@ -1723,8 +1723,8 @@
         "windows-client 0x80004005",
         "windows-client activation 0x80004005"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x80004005. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x80004005. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x80004005. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x80004005. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x8007007b",
@@ -1734,8 +1734,8 @@
         "windows-client 0x8007007B",
         "windows-client activation 0x8007007B"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x8007007B. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x8007007B. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x8007007B. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x8007007B. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x800704cf",
@@ -1745,8 +1745,8 @@
         "windows-client 0x800704CF",
         "windows-client activation 0x800704CF"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x800704CF. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x800704CF. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x800704CF. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x800704CF. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x80070652",
@@ -1756,8 +1756,8 @@
         "windows-client 0x80070652",
         "windows-client activation 0x80070652"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x80070652. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x80070652. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x80070652. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x80070652. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x8007232b",
@@ -1767,8 +1767,8 @@
         "windows-client 0x8007232B",
         "windows-client activation 0x8007232B"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x8007232B. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x8007232B. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x8007232B. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x8007232B. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x8007267c",
@@ -1778,8 +1778,8 @@
         "windows-client 0x8007267C",
         "windows-client activation 0x8007267C"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x8007267C. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x8007267C. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x8007267C. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x8007267C. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x80072f8f",
@@ -1789,8 +1789,8 @@
         "windows-client 0x80072F8F",
         "windows-client activation 0x80072F8F"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x80072F8F. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x80072F8F. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x80072F8F. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x80072F8F. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x803f7001",
@@ -1800,8 +1800,8 @@
         "windows-client 0x803F7001",
         "windows-client activation 0x803F7001"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x803F7001. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x803F7001. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x803F7001. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x803F7001. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x803fa071",
@@ -1811,8 +1811,8 @@
         "windows-client 0x803FA071",
         "windows-client activation 0x803FA071"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x803FA071. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x803FA071. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x803FA071. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x803FA071. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0x87e10bc6",
@@ -1822,8 +1822,8 @@
         "windows-client 0x87E10BC6",
         "windows-client activation 0x87E10BC6"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0x87E10BC6. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0x87E10BC6. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0x87E10BC6. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0x87E10BC6. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc0000272",
@@ -1833,8 +1833,8 @@
         "windows-client 0xC0000272",
         "windows-client activation 0xC0000272"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC0000272. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC0000272. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC0000272. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC0000272. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004b001",
@@ -1844,8 +1844,8 @@
         "windows-client 0xC004B001",
         "windows-client activation 0xC004B001"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004B001. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004B001. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004B001. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004B001. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c001",
@@ -1855,8 +1855,8 @@
         "windows-client 0xC004C001",
         "windows-client activation 0xC004C001"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C001. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C001. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C001. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C001. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c003",
@@ -1866,8 +1866,8 @@
         "windows-client 0xC004C003",
         "windows-client activation 0xC004C003"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C003. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C003. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C003. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C003. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c004",
@@ -1877,8 +1877,8 @@
         "windows-client 0xC004C004",
         "windows-client activation 0xC004C004"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C004. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C004. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C004. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C004. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c007",
@@ -1888,8 +1888,8 @@
         "windows-client 0xC004C007",
         "windows-client activation 0xC004C007"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C007. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C007. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C007. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C007. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c008",
@@ -1899,8 +1899,8 @@
         "windows-client 0xC004C008",
         "windows-client activation 0xC004C008"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C008. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C008. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C008. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C008. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c00e",
@@ -1910,8 +1910,8 @@
         "windows-client 0xC004C00E",
         "windows-client activation 0xC004C00E"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C00E. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C00E. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C00E. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C00E. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c00f",
@@ -1921,8 +1921,8 @@
         "windows-client 0xC004C00F",
         "windows-client activation 0xC004C00F"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C00F. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C00F. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C00F. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C00F. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c010",
@@ -1932,8 +1932,8 @@
         "windows-client 0xC004C010",
         "windows-client activation 0xC004C010"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C010. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C010. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C010. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C010. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c012",
@@ -1943,8 +1943,8 @@
         "windows-client 0xC004C012",
         "windows-client activation 0xC004C012"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C012. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C012. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C012. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C012. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c013",
@@ -1954,8 +1954,8 @@
         "windows-client 0xC004C013",
         "windows-client activation 0xC004C013"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C013. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C013. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C013. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C013. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c014",
@@ -1965,8 +1965,8 @@
         "windows-client 0xC004C014",
         "windows-client activation 0xC004C014"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C014. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C014. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C014. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C014. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c020",
@@ -1976,8 +1976,8 @@
         "windows-client 0xC004C020",
         "windows-client activation 0xC004C020"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C020. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C020. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C020. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C020. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c060",
@@ -1987,8 +1987,8 @@
         "windows-client 0xC004C060",
         "windows-client activation 0xC004C060"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C060. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C060. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C060. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C060. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c4a2",
@@ -1998,8 +1998,8 @@
         "windows-client 0xC004C4A2",
         "windows-client activation 0xC004C4A2"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C4A2. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C4A2. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C4A2. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C4A2. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c4a4",
@@ -2009,8 +2009,8 @@
         "windows-client 0xC004C4A4",
         "windows-client activation 0xC004C4A4"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C4A4. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C4A4. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C4A4. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C4A4. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c4a5",
@@ -2020,8 +2020,8 @@
         "windows-client 0xC004C4A5",
         "windows-client activation 0xC004C4A5"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C4A5. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C4A5. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C4A5. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C4A5. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004c770",
@@ -2031,8 +2031,8 @@
         "windows-client 0xC004C770",
         "windows-client activation 0xC004C770"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004C770. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004C770. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004C770. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004C770. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004e003",
@@ -2042,8 +2042,8 @@
         "windows-client 0xC004E003",
         "windows-client activation 0xC004E003"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004E003. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004E003. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004E003. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004E003. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004e016",
@@ -2053,8 +2053,8 @@
         "windows-client 0xC004E016",
         "windows-client activation 0xC004E016"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004E016. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004E016. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004E016. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004E016. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004e028",
@@ -2064,8 +2064,8 @@
         "windows-client 0xC004E028",
         "windows-client activation 0xC004E028"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004E028. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004E028. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004E028. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004E028. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f004",
@@ -2075,8 +2075,8 @@
         "windows-client 0xC004F004",
         "windows-client activation 0xC004F004"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F004. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F004. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F004. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F004. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f005",
@@ -2086,8 +2086,8 @@
         "windows-client 0xC004F005",
         "windows-client activation 0xC004F005"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F005. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F005. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F005. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F005. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f00f",
@@ -2097,8 +2097,8 @@
         "windows-client 0xC004F00F",
         "windows-client activation 0xC004F00F"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F00F. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F00F. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F00F. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F00F. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f010",
@@ -2108,8 +2108,8 @@
         "windows-client 0xC004F010",
         "windows-client activation 0xC004F010"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F010. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F010. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F010. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F010. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f034",
@@ -2119,8 +2119,8 @@
         "windows-client 0xC004F034",
         "windows-client activation 0xC004F034"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F034. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F034. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F034. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F034. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f038",
@@ -2130,8 +2130,8 @@
         "windows-client 0xC004F038",
         "windows-client activation 0xC004F038"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F038. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F038. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F038. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F038. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f050",
@@ -2141,8 +2141,8 @@
         "windows-client 0xC004F050",
         "windows-client activation 0xC004F050"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F050. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F050. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F050. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F050. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f074",
@@ -2152,8 +2152,8 @@
         "windows-client 0xC004F074",
         "windows-client activation 0xC004F074"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F074. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F074. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F074. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F074. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f210",
@@ -2163,8 +2163,8 @@
         "windows-client 0xC004F210",
         "windows-client activation 0xC004F210"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F210. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F210. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F210. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F210. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f211",
@@ -2174,8 +2174,8 @@
         "windows-client 0xC004F211",
         "windows-client activation 0xC004F211"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F211. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F211. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F211. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F211. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f212",
@@ -2185,8 +2185,8 @@
         "windows-client 0xC004F212",
         "windows-client activation 0xC004F212"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F212. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F212. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F212. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F212. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004f213",
@@ -2196,8 +2196,8 @@
         "windows-client 0xC004F213",
         "windows-client activation 0xC004F213"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004F213. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004F213. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004F213. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004F213. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xc004fc03",
@@ -2207,8 +2207,8 @@
         "windows-client 0xC004FC03",
         "windows-client activation 0xC004FC03"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xC004FC03. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xC004FC03. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xC004FC03. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xC004FC03. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-windows-client-0xd0000272",
@@ -2218,8 +2218,8 @@
         "windows-client 0xD0000272",
         "windows-client activation 0xD0000272"
       ],
-      "AnswerVi": "Tham khảo Microsoft: 0xD0000272. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-11-30. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
-      "AnswerEn": "Microsoft reference: 0xD0000272. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-11-30. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
+      "AnswerVi": "Tham khảo Microsoft: 0xD0000272. Phạm vi tài liệu: Windows client activation; check the edition and license channel. Nguồn: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Ngày đối chiếu nguồn: 2026-12-18. Đây chỉ là mục tham khảo tự động, không phải chẩn đoán đã xác nhận trên máy này. Cần đối chiếu sản phẩm, phiên bản, kênh bản quyền và báo cáo cục bộ; không suy ra máy vi phạm bản quyền chỉ từ mã lỗi. Không tự thực hiện sửa chữa.",
+      "AnswerEn": "Microsoft reference: 0xD0000272. Article scope: Windows client activation; check the edition and license channel. Source: https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors. Source checked: 2026-12-18. Automatically maintained reference only, not a confirmed diagnosis of this device. Check the product, version, license channel and local report; an error code alone does not prove a licensing violation. No repair is performed automatically."
     },
     {
       "Id": "msref-office-client-guide",
